@@ -3,18 +3,6 @@ name: Book CI
 on:
   pull_request:
     branches: [staging, main]
-    paths:
-      - 'manuscript/**'
-      - 'tools/**'
-      - 'tests/**'
-      - 'scripts/**'
-      - 'docker/**'
-      - '.github/**'
-      - 'pyproject.toml'
-      - 'Makefile'
-      - '.vale.ini'
-      - '.harper-dict.txt'
-      - 'styles/**'
   push:
     branches: [staging, main]
   workflow_dispatch:
@@ -142,16 +130,33 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
+      - id: changes
+        name: Detect manuscript changes
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="${{ github.event.pull_request.base.sha }}"
+          else
+            base="HEAD^1"
+          fi
+          if git diff --quiet "$base...HEAD" -- manuscript/ tools/build/ docker/ 2>/dev/null; then
+            echo "manuscript=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "manuscript=true" >> "$GITHUB_OUTPUT"
+          fi
       - id: image
         name: Lowercase the ghcr namespace
+        if: steps.changes.outputs.manuscript == 'true'
         run: echo "owner=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
       - uses: docker/setup-buildx-action@v3
+        if: steps.changes.outputs.manuscript == 'true'
       - uses: docker/login-action@v3
+        if: steps.changes.outputs.manuscript == 'true'
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ github.token }}
       - name: Build the slim TeX image (cached in ghcr)
+        if: steps.changes.outputs.manuscript == 'true'
         uses: docker/build-push-action@v6
         with:
           context: tools/ci
@@ -161,12 +166,14 @@ jobs:
           cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
           cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
       - name: Generate .tex and run chktex (report-only)
+        if: steps.changes.outputs.manuscript == 'true'
         continue-on-error: true
         run: |
           docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
             --env HOME=/tmp --volume "$PWD:/book" marco-polo-tex:ci \
             python3 tools/ci/build_edition.py tex
       - name: Upload chktex report
+        if: steps.changes.outputs.manuscript == 'true'
         continue-on-error: true
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
