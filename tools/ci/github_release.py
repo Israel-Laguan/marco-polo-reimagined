@@ -60,8 +60,17 @@ def proof_context(event):
         # First publication follows a bootstrap commit with no edition manifest.
         entry = "HEAD^1:manuscript/edition.json"
         base = run(("git", "show", entry), cwd=ROOT, text=True, capture_output=True)
-        if base.returncode == 0 and version_key(version) <= version_key(json.loads(base.stdout)["version"]):
-            raise ValueError("Bump the edition version before opening a release PR")
+        if base.returncode == 0:
+            base_version = json.loads(base.stdout)["version"]
+            if version_key(version) < version_key(base_version):
+                raise ValueError("Bump the edition version before opening a release PR")
+            # Allow retrying a failed publish of the same version, as long as it
+            # has not actually been published yet.
+            if version_key(version) == version_key(base_version) and (
+                any(r["tag_name"] == f"v{version}" for r in releases())
+                or git("ls-remote", "--tags", "origin", f"refs/tags/v{version}")
+            ):
+                raise ValueError(f"v{version} already has a release; choose a new version")
         if any(r["tag_name"] == f"v{version}" for r in releases()):
             raise ValueError(f"v{version} already has a release; choose a new version")
         if git("ls-remote", "--tags", "origin", f"refs/tags/v{version}"):
