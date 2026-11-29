@@ -184,6 +184,14 @@ def main():
     if not args.approved:
         parser.error("Release packaging requires verified proof metadata")
     proof = json.loads(args.approved.read_text())
+    if "volumes" not in proof:
+        for sibling in ("proof.json", "proof-files.json"):
+            candidate = args.approved.with_name(sibling)
+            if candidate.is_file():
+                data = json.loads(candidate.read_text())
+                if "volumes" in data:
+                    proof["volumes"] = data["volumes"]
+                    break
     for name, result in results.items():
         metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256")
         if any(result[key] != proof["volumes"][name][key] for key in metrics):

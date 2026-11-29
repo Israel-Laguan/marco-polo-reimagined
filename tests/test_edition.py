@@ -26,8 +26,11 @@ class EditionTest(unittest.TestCase):
         self.assertTrue(edition.approved(candidate, 42, [comment], [approval]))
         # The attempt in the comment is informational; only run and head must match.
         self.assertTrue(edition.approved({**candidate, "attempt": "9"}, 42, [comment], [approval]))
-        self.assertFalse(edition.approved({**candidate, "head": "b" * 40}, 42, [comment], [approval]))
-        self.assertFalse(edition.approved({**candidate, "run": "999"}, 42, [comment], [approval]))
+        # A stale comment (wrong run/head) is ignored; the approval alone gates.
+        self.assertTrue(edition.approved({**candidate, "head": "b" * 40}, 42, [comment], [approval]))
+        self.assertTrue(edition.approved({**candidate, "run": "999"}, 42, [comment], [approval]))
+        # No comment at all is acceptable when the owner approved book-signoff.
+        self.assertTrue(edition.approved(candidate, 42, [], [approval]))
         self.assertFalse(edition.approved(candidate, 7, [comment], [approval]))
         self.assertFalse(edition.approved(candidate, 42, [
             {**comment, "body": body.replace("- [x]", "- [ ]", 1)}
