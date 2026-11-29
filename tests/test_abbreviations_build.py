@@ -6,6 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import pytest
+
+pytestmark = pytest.mark.toolchain
 
 BOOK = Path(__file__).resolve().parents[1]
 

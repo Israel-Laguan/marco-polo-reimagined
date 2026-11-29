@@ -7,6 +7,10 @@ import unittest
 from pathlib import Path
 from zipfile import ZipFile
 
+import pytest
+
+pytestmark = pytest.mark.toolchain
+
 BOOK = Path(__file__).resolve().parents[1]
 
 
