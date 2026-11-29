@@ -24,6 +24,9 @@ jobs:
           persist-credentials: false
       - id: tag
         run: echo "sha=${{ hashFiles('docker/**') }}" >> "$GITHUB_OUTPUT"
+      - id: image
+        name: Lowercase the ghcr namespace
+        run: echo "owner=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
       - uses: docker/setup-buildx-action@v3
       - uses: docker/login-action@v3
         if: github.event_name != 'pull_request'
@@ -38,7 +41,7 @@ jobs:
           file: docker/Dockerfile.tex
           push: ${{ github.event_name != 'pull_request' }}
           tags: |
-            ghcr.io/${{ github.repository_owner }}/marco-polo-tex:${{ steps.tag.outputs.sha }}
-            ghcr.io/${{ github.repository_owner }}/marco-polo-tex:latest
-          cache-from: type=registry,ref=ghcr.io/${{ github.repository_owner }}/marco-polo-tex:buildcache
-          cache-to: type=registry,ref=ghcr.io/${{ github.repository_owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
+            ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:${{ steps.tag.outputs.sha }}
+            ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:latest
+          cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
+          cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
