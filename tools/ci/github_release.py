@@ -143,6 +143,13 @@ def select_approval(pr):
                     "--name", f"{APPROVAL_ARTIFACT}-{attempt}", "--dir", str(folder))
             path = folder / "approved.json"
             proof = json.loads(path.read_text())
+            # Older artifacts stored the proof without volumes; recover them from
+            # the sibling proof.json in the same artifact when present.
+            if "volumes" not in proof and (folder / "proof.json").is_file():
+                sibling = json.loads((folder / "proof.json").read_text())
+                if "volumes" in sibling:
+                    proof["volumes"] = sibling["volumes"]
+                    path.write_text(json.dumps(proof, indent=2) + "\\n")
             if (proof["pr"], proof["head"], proof["tree"], proof["version"]) == (
                 pr["number"], head, tree, load()["version"]
             ) and (proof["run"], proof["attempt"]) == (str(candidate["id"]), str(attempt)):
