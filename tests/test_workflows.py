@@ -15,19 +15,35 @@ def workflow(name):
 
 class WorkflowTest(unittest.TestCase):
     def test_signoff_lives_only_on_release_pull_requests(self):
-        release = workflow("book-checks.yml")
-        self.assertEqual(set(release["on"]), {"pull_request"})
-        self.assertEqual(release["on"]["pull_request"]["branches"], ["main"])
-        self.assertEqual(release["jobs"]["signoff"]["environment"], "book-signoff")
+        ci = workflow("ci.yml")
+        self.assertEqual(set(ci["on"]), {"pull_request", "push", "workflow_dispatch"})
+        self.assertEqual(ci["on"]["pull_request"]["branches"], ["staging", "main"])
+        self.assertEqual(ci["on"]["push"]["branches"], ["staging", "main"])
 
-        staging = workflow("staging-proofs.yml")
-        for trigger in ("pull_request", "push"):
-            self.assertEqual(staging["on"][trigger]["branches"], ["staging"])
-        signoff_name = release["jobs"]["signoff"]["name"]
-        for job in staging["jobs"].values():
+        signoff = ci["jobs"]["signoff"]
+        self.assertEqual(signoff["environment"], "book-signoff")
+        self.assertIn("main", signoff["if"])
+        self.assertEqual(signoff["needs"], "latex")
+
+        signoff_name = signoff["name"]
+        for name, job in ci["jobs"].items():
+            if name == "signoff":
+                continue
             self.assertNotIn("environment", job)
             self.assertNotEqual(job.get("name"), signoff_name)
 
+    def test_latex_check_runs_on_prs_and_full_proof_runs_after_signoff(self):
+        ci = workflow("ci.yml")
+        self.assertEqual(ci["jobs"]["latex"]["name"], "LaTeX checks")
+        build = ci["jobs"]["build"]
+        self.assertEqual(build["name"], "Manuscript checks and proof")
+        self.assertEqual(build["needs"], "signoff")
+        self.assertIn("main", build["if"])
+        for stage in ("content", "code", "editorial", "latex", "signoff", "build"):
+            self.assertIn(stage, ci["jobs"])
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_release_publishes_from_an_approved_proof(self):
+        release = workflow("book-release.yml")
+        publish = release["jobs"]["publish"]
+        self.assertIn("github_release.py publish", " ".join(
+            step.get("run", "") for step in publish["steps"]))

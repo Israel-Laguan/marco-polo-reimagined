@@ -15,7 +15,7 @@ from paths import ROOT
 
 OUTPUT = ROOT / "build"
 APPROVAL_ARTIFACT = "book-approved-proof"
-CHECKS_WORKFLOW = "book-checks.yml"
+CHECKS_WORKFLOW = "ci.yml"
 
 
 def execute(*args, **kwargs):

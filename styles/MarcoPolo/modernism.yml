@@ -1,0 +1,7 @@
+extends: existence
+message: "Prefer a period-appropriate phrasing over '%s'."
+level: warning
+tokens:
+  - 'okay'
+  - 'gonna'
+  - 'wanna'
