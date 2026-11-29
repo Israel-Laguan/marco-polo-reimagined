@@ -40,15 +40,22 @@ def version_key(version):
     return (*map(int, numbers.split(".")), not sep, int(candidate or 0))
 
 
+PROOF_LINE = re.compile(r"Proof: (\d+)\.\d+ (\S+)")
+
+
 def approved(proof, owner, comments, approvals):
-    proof_line = f"Proof: {proof['run']}.{proof['attempt']} {proof['head']}"
-    required = {proof_line, *(f"- [x] {item}" for item in REVIEW_ITEMS)}
+    required = {f"- [x] {item}" for item in REVIEW_ITEMS}
     for comment in reversed(comments):
-        lines = set(line.strip() for line in comment["body"].splitlines())
-        if comment["user"]["id"] == owner and proof_line in lines:
-            if not required <= lines or not any(re.fullmatch(r"Findings: \S.*", line) for line in lines):
-                return False
-            break
+        if comment["user"]["id"] != owner:
+            continue
+        lines = {line.strip() for line in comment["body"].splitlines()}
+        proof_lines = [match for line in lines if (match := PROOF_LINE.fullmatch(line))]
+        if not any(match.group(1) == proof["run"] and match.group(2) == proof["head"]
+                   for match in proof_lines):
+            continue
+        if not required <= lines or not any(re.fullmatch(r"Findings: \S.*", line) for line in lines):
+            return False
+        break
     else:
         return False
     for review in reversed(approvals):
