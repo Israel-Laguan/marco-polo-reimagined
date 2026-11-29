@@ -188,6 +188,7 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
+          fetch-depth: 2
           persist-credentials: false
       - name: Prepare the proof identity
         run: python3 tools/ci/github_release.py prepare
