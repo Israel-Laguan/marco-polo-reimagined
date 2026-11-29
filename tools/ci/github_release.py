@@ -60,8 +60,17 @@ def proof_context(event):
         # First publication follows a bootstrap commit with no edition manifest.
         entry = "HEAD^1:manuscript/edition.json"
         base = run(("git", "show", entry), cwd=ROOT, text=True, capture_output=True)
-        if base.returncode == 0 and version_key(version) <= version_key(json.loads(base.stdout)["version"]):
-            raise ValueError("Bump the edition version before opening a release PR")
+        if base.returncode == 0:
+            base_version = json.loads(base.stdout)["version"]
+            if version_key(version) < version_key(base_version):
+                raise ValueError("Bump the edition version before opening a release PR")
+            # Allow retrying a failed publish of the same version, as long as it
+            # has not actually been published yet.
+            if version_key(version) == version_key(base_version) and (
+                any(r["tag_name"] == f"v{version}" for r in releases())
+                or git("ls-remote", "--tags", "origin", f"refs/tags/v{version}")
+            ):
+                raise ValueError(f"v{version} already has a release; choose a new version")
         if any(r["tag_name"] == f"v{version}" for r in releases()):
             raise ValueError(f"v{version} already has a release; choose a new version")
         if git("ls-remote", "--tags", "origin", f"refs/tags/v{version}"):
@@ -143,6 +152,13 @@ def select_approval(pr):
                     "--name", f"{APPROVAL_ARTIFACT}-{attempt}", "--dir", str(folder))
             path = folder / "approved.json"
             proof = json.loads(path.read_text())
+            # Older artifacts stored the proof without volumes; recover them from
+            # the sibling proof.json in the same artifact when present.
+            if "volumes" not in proof and (folder / "proof.json").is_file():
+                sibling = json.loads((folder / "proof.json").read_text())
+                if "volumes" in sibling:
+                    proof["volumes"] = sibling["volumes"]
+                    path.write_text(json.dumps(proof, indent=2) + "\\n")
             if (proof["pr"], proof["head"], proof["tree"], proof["version"]) == (
                 pr["number"], head, tree, load()["version"]
             ) and (proof["run"], proof["attempt"]) == (str(candidate["id"]), str(attempt)):

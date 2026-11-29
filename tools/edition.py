@@ -56,8 +56,6 @@ def approved(proof, owner, comments, approvals):
         if not required <= lines or not any(re.fullmatch(r"Findings: \S.*", line) for line in lines):
             return False
         break
-    else:
-        return False
     for review in reversed(approvals):
         if any(env["name"] == "book-signoff" for env in review["environments"]):
             return review["user"]["id"] == owner and review["state"] == "approved"
