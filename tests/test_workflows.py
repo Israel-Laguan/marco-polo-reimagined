@@ -23,6 +23,7 @@ class WorkflowTest(unittest.TestCase):
         signoff = ci["jobs"]["signoff"]
         self.assertEqual(signoff["environment"], "book-signoff")
         self.assertIn("main", signoff["if"])
+        self.assertEqual(signoff["needs"], "latex")
 
         signoff_name = signoff["name"]
         for name, job in ci["jobs"].items():
@@ -31,10 +32,14 @@ class WorkflowTest(unittest.TestCase):
             self.assertNotIn("environment", job)
             self.assertNotEqual(job.get("name"), signoff_name)
 
-    def test_build_stage_is_the_required_proof_check(self):
+    def test_latex_check_runs_on_prs_and_full_proof_runs_after_signoff(self):
         ci = workflow("ci.yml")
-        self.assertEqual(ci["jobs"]["build"]["name"], "Manuscript checks and proof")
-        for stage in ("content", "code", "editorial", "build", "signoff"):
+        self.assertEqual(ci["jobs"]["latex"]["name"], "LaTeX checks")
+        build = ci["jobs"]["build"]
+        self.assertEqual(build["name"], "Manuscript checks and proof")
+        self.assertEqual(build["needs"], "signoff")
+        self.assertIn("main", build["if"])
+        for stage in ("content", "code", "editorial", "latex", "signoff", "build"):
             self.assertIn(stage, ci["jobs"])
 
     def test_release_publishes_from_an_approved_proof(self):

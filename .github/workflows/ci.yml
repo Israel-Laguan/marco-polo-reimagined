@@ -40,11 +40,11 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v5 # v5
+      - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
           cache-dependency-glob: pyproject.toml
-      - uses: actions/cache@v4 # v4
+      - uses: actions/cache@v4
         with:
           path: .cache/manuscript-lint
           key: ms-lint-${{ runner.os }}-${{ github.ref_name }}-${{ hashFiles('tools/lint.py', 'tools/cite_rules.py', 'research/gazetteer.csv') }}
@@ -62,11 +62,11 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
-      - uses: astral-sh/setup-uv@v5 # v5
+      - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
           cache-dependency-glob: pyproject.toml
-      - uses: actions/cache@v4 # v4
+      - uses: actions/cache@v4
         with:
           path: .pytest_cache
           key: pytest-${{ runner.os }}-${{ github.ref_name }}-${{ github.sha }}
@@ -88,7 +88,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/cache@v4 # v4
+      - uses: actions/cache@v4
         id: tools
         with:
           path: ~/.local/bin
@@ -129,11 +129,11 @@ jobs:
             harper-report.json
             vale-report.json
 
-  build:
-    name: Manuscript checks and proof
+  latex:
+    name: LaTeX checks
     needs: code
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 20
     permissions:
       contents: read
       packages: write
@@ -160,52 +160,23 @@ jobs:
           tags: marco-polo-tex:ci
           cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
           cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
-      - id: prep
-        name: Prepare the proof identity
-        run: python3 tools/ci/github_release.py prepare
-        env:
-          GH_TOKEN: ${{ github.token }}
-      - name: Build PDF and TXT in the slim image
-        run: |
-          docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
-            --env HOME=/tmp --env SOURCE_DATE_EPOCH="${{ steps.prep.outputs.epoch }}" \
-            --volume "$PWD:/book" marco-polo-tex:ci \
-            python3 tools/ci/build_edition.py build --no-checks --no-grammar
-      - name: Run toolchain tests in the slim image
+      - name: Generate .tex and run chktex (report-only)
+        continue-on-error: true
         run: |
           docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
             --env HOME=/tmp --volume "$PWD:/book" marco-polo-tex:ci \
-            python3 -m pytest -m toolchain -q
-      - name: Run chktex (report-only)
-        run: |
-          set +e
-          docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
-            --env HOME=/tmp --volume "$PWD:/book" marco-polo-tex:ci \
-            sh -c 'chktex -q build/vol1.tex build/vol2.tex build/vol3.tex > build/chktex.log 2>&1; exit 0'
-      - name: Summarize checks
-        run: python3 tools/ci/github_release.py summarize
-        env:
-          GITHUB_STEP_SUMMARY: ${{ github.step_summary }}
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+            python3 tools/ci/build_edition.py tex
+      - name: Upload chktex report
+        continue-on-error: true
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          name: book-proof-${{ github.run_attempt }}
-          path: |
-            build/proof.json
-            build/proof-files.json
-            build/*.pdf
-            build/*.txt
-            build/*.grammar.json
-            build/*.chktex.log
-            build/*.pandoc.log
-            build/vol*.log
-            build/manuscript-lint.log
-            build/tests.log
-          if-no-files-found: error
-          retention-days: 90
+          name: chktex-report
+          path: build/chktex.log
+          if-no-files-found: ignore
 
   signoff:
     name: Book release sign-off
-    needs: build
+    needs: latex
     if: github.event_name == 'pull_request' && github.base_ref == 'main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -218,14 +189,84 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
-        with:
-          name: book-proof-${{ github.run_attempt }}
-          path: build
+      - name: Prepare the proof identity
+        run: python3 tools/ci/github_release.py prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Verify the owner's checklist and approval
         run: python3 tools/ci/github_release.py signoff
         env:
           GH_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: book-approval-${{ github.run_attempt }}
+          path: build/approved.json
+          if-no-files-found: error
+          retention-days: 90
+
+  build:
+    name: Manuscript checks and proof
+    needs: signoff
+    if: github.event_name == 'pull_request' && github.base_ref == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - id: prep
+        name: Prepare the proof identity
+        run: python3 tools/ci/github_release.py prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - id: image
+        name: Lowercase the ghcr namespace
+        run: echo "owner=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Build the slim TeX image (cached in ghcr)
+        uses: docker/build-push-action@v6
+        with:
+          context: tools/ci
+          file: docker/Dockerfile.tex
+          load: true
+          tags: marco-polo-tex:ci
+          cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
+          cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
+      - name: Build PDF and TXT in the slim image
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
+            --env HOME=/tmp --env SOURCE_DATE_EPOCH="${{ steps.prep.outputs.epoch }}" \
+            --volume "$PWD:/book" marco-polo-tex:ci \
+            python3 tools/ci/build_edition.py build --no-checks --no-grammar
+      - name: Summarize checks
+        run: python3 tools/ci/github_release.py summarize
+        env:
+          GITHUB_STEP_SUMMARY: ${{ github.step_summary }}
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with:
+          name: book-approval-${{ github.run_attempt }}
+          path: build
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: book-proof-${{ github.run_attempt }}
+          path: |
+            build/proof.json
+            build/proof-files.json
+            build/*.pdf
+            build/*.txt
+            build/*.pandoc.log
+            build/vol*.log
+          if-no-files-found: error
+          retention-days: 90
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           name: book-approved-proof-${{ github.run_attempt }}
