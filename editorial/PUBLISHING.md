@@ -13,7 +13,7 @@ Manuscript lint is a required check. The print build also fails for LaTeX errors
 1. Set the next version in the manifest through a PR to `staging`. Use `1.0.0-rc.1` for the first public prerelease and `1.0.0` for the first stable edition. If another candidate is needed before the stable edition, use `1.0.0-rc.2`.
 2. Open a PR from this repository’s `staging` to `main` using the [release template](../.github/PULL_REQUEST_TEMPLATE/release.md). Describe the reader-facing changes.
 3. Download the proof from that PR’s **Book checks and proofs** run. Use the identifier in the run summary to post the completed checklist as the repository owner. Include the rationale for any findings you accept.
-4. In that run, select **Review deployments**, choose `book-signoff`, and approve. The check validates both the owner’s checklist and the environment review. For an updated candidate or a failed sign-off, rerun all jobs and use the new proof identifier.
+4. In that run, select **Review deployments**, choose `book-signoff`, and approve. The check validates both the owner’s checklist and the environment review. The checklist is matched on the run and head SHA, so rerunning jobs to refresh the proof keeps the same comment valid; only the ticked items and findings must be present.
 5. When the release PR has passed both checks, use **Create a merge commit**. GitHub Actions rebuilds and compares the rendered pages and text to the approved proof before uploading the release.
 
 The final job stages the uploads in a draft and checks their SHA-256 digests. Rerun failed jobs from the same merge run to retry delivery. Check **Releases** for the completed edition.
