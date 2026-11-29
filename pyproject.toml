@@ -1,0 +1,19 @@
+[project]
+name = "marco-polo-reimagined"
+version = "0.0.0"
+description = "Build and check the three-volume Book of the Million"
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6",
+    "pytest>=8",
+    "pytest-xdist>=3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "toolchain: tests that invoke pandoc, lualatex, poppler, or chktex",
+]
+
+[tool.uv]
+package = false

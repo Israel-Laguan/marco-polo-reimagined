@@ -62,7 +62,7 @@ def check_latex(name):
                for line in (OUTPUT / f"{name}.chktex.log").read_text().splitlines())
 
 
-def build_volume(name, lint):
+def build_volume(name, grammar):
     command(BUILD, name, env={**os.environ, "BOOK_STRICT": "1"})
     command(BUILD, "txt", name)
     pdf = OUTPUT / f"{name}.pdf"
@@ -75,9 +75,12 @@ def build_volume(name, lint):
     result["layout_warnings"] = sum(
         "Overfull " in line for line in (OUTPUT / f"{name}.log").read_text(errors="replace").splitlines()
     )
-    if lint:
+    if grammar:
         result["grammar_findings"] = check_grammar(name, text)
         result["latex_findings"] = check_latex(name)
+    else:
+        result["grammar_findings"] = 0
+        result["latex_findings"] = 0
     return name, result
 
 
@@ -115,10 +118,10 @@ def pack_latex(destination, names):
         )
 
 
-def build(lint):
+def build(checks, grammar):
     manifest = load()
     OUTPUT.mkdir(exist_ok=True)
-    if lint:
+    if checks:
         for log, arguments in (
             ("manuscript-lint.log", ("python3", "tools/lint.py", "-v")),
             ("tests.log", ("python3", "-m", "unittest", "discover", "-s", "tests", "-q")),
@@ -131,7 +134,7 @@ def build(lint):
     names = [volume["id"] for volume in manifest["volumes"]]
     # Limit parallel builds because both LuaLaTeX and LanguageTool use substantial memory.
     with ThreadPoolExecutor(max_workers=2) as pool:
-        results = dict(pool.map(lambda name: build_volume(name, lint), names))
+        results = dict(pool.map(lambda name: build_volume(name, grammar), names))
     return manifest["version"], results
 
 
@@ -147,14 +150,35 @@ def release_files(version, volumes):
     (directory / "SHA256SUMS").write_text("".join(f"{sha256(p)}  {p.name}\n" for p in assets))
 
 
+def build_tex():
+    manifest = load()
+    OUTPUT.mkdir(exist_ok=True)
+    names = [volume["id"] for volume in manifest["volumes"]]
+    for name in names:
+        command(BUILD, name, env={**os.environ, "BOOK_TEX_ONLY": "1"})
+    report = OUTPUT / "chktex.log"
+    with report.open("w") as stream:
+        subprocess.run(["chktex", "-q", *[str(OUTPUT / f"{name}.tex") for name in names]],
+                       stdout=stream, stderr=subprocess.STDOUT)
+    print(report.read_text(), end="", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["proof", "release"])
+    parser.add_argument("mode", choices=["proof", "build", "tex", "release"])
     parser.add_argument("--approved", type=Path)
+    parser.add_argument("--no-checks", action="store_true",
+                        help="skip the manuscript lint and unit tests (already run in earlier stages)")
+    parser.add_argument("--no-grammar", action="store_true",
+                        help="skip LanguageTool and chktex (editorial stage runs them report-only)")
     args = parser.parse_args()
-    lint = args.mode == "proof"
-    version, results = build(lint)
-    if lint:
+    if args.mode == "tex":
+        build_tex()
+        return
+    checks = args.mode == "proof" and not args.no_checks
+    grammar = args.mode == "proof" and not args.no_grammar
+    version, results = build(checks, grammar)
+    if args.mode in ("proof", "build"):
         (OUTPUT / "proof-files.json").write_text(json.dumps(results, indent=2) + "\n")
         return
     if not args.approved:

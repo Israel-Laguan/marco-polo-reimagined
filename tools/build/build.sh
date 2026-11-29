@@ -82,6 +82,10 @@ fi
 pandoc "${files[@]}" "${common[@]}" -t latex --template tools/build/book.latex \
     --lua-filter tools/build/book.lua --top-level-division=chapter --biblatex \
     -o "$out/$name.tex" 2>"$out/$name.pandoc.log" || { cat "$out/$name.pandoc.log" >&2; exit 1; }
+if [[ ${BOOK_TEX_ONLY:-0} == 1 ]]; then
+    echo "$out/$name.tex"
+    exit 0
+fi
 latexmk -lualatex -interaction=nonstopmode -halt-on-error -recorder -outdir="$out" "$out/$name.tex" \
     >"$out/$name.build.log" 2>&1 || { tail -60 "$out/$name.build.log" >&2; exit 1; }
 
