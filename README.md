@@ -2,7 +2,7 @@
 
 *A three-volume retelling of Marco Polo’s* Le Devisement dou monde*, researched, edited, illustrated, and published as an open-source book.*
 
-[Read the book](#read-the-book) · [How this book is made](#the-ai-assisted-book-pipeline) · [Repository map](#repository-map) · [Working locally](#working-locally)
+[Read the book](#read-the-book) · [How this book is made](#part-ii--the-ai-assisted-book-pipeline) · [Collaborate](#collaborate--contribute) · [Repository map](#repository-map) · [Working locally](#working-locally)
 
 ![The Book of the Million — from a Genoese prison across the Pamirs to Kublai Khan’s court and the ships of Zayton](materials/readme-banner.jpg)
 
@@ -123,7 +123,7 @@ Contributions target the `staging` branch and pass through the staged [Book CI w
 
 ### 5. Publish — gated, reproducible releases
 
-Publishing follows a two-branch release flow ([`editorial/PUBLISHING.md`](editorial/PUBLISHING.md), [`book-release.yml`](.github/workflows/book-release.yml)):
+Publishing follows a two-branch release flow ([`editorial/PUBLISHING.md`](editorial/PUBLISHING.md), [`book-release.yml`](.github/workflows/book-release.yml); see [`research/notes/ci-publishing-postmortem.md`](research/notes/ci-publishing-postmortem.md) for architecture notes and lessons learned):
 
 1. Bump the version in [`manuscript/edition.json`](manuscript/edition.json) on `staging` and open a release PR from `staging` to `main`.
 2. Approve the `book-signoff` environment review; CI builds the full PDF and TXT proof in the pinned TeX container and records the approved proof identity.
@@ -142,8 +142,24 @@ Publishing follows a two-branch release flow ([`editorial/PUBLISHING.md`](editor
 | [`tools/`](tools/) | Manuscript linter, citation & registry utilities, media generators, Pandoc/LaTeX build scripts, and CI helpers |
 | [`scripts/`](scripts/) | Cached manuscript-lint entrypoint used by CI |
 | [`tests/`](tests/) | `pytest` suite covering linting, citations, gazetteer, edition manifest, and release packaging |
+| [`.github/`](.github/) | CI/release workflows, [issue forms](.github/ISSUE_TEMPLATE/), and [PR templates](.github/pull_request_template.md) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributor rules, AI disclosure & trust policy, and review workflow |
 | [`docker/`](docker/) & [`styles/`](styles/) | Slim TeX CI image definition and Vale house-style rules |
 | [`archive/`](archive/) | Superseded drafts, early voice experiments, and retired artwork |
+
+---
+
+## Collaborate & contribute
+
+Readers, historians, copyeditors, illustrators, and developers are all welcome to contribute—full rules and checklists live in [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+- **Ways to help:** Audit historical claims and Note citations ([`manuscript/bibliography.bib`](manuscript/bibliography.bib)), polish narrative voice and British English copyediting ([`editorial/VOICE-GUIDE.md`](editorial/VOICE-GUIDE.md)), refine programmatic maps/diagrams or supply cleared artwork ([`manuscript/assets/ATTRIBUTIONS.md`](manuscript/assets/ATTRIBUTIONS.md)), or improve the lint and TeX build pipeline ([`tools/`](tools/)).
+- **Clear rules & workflow:**
+  1. Open an issue using our [issue templates](.github/ISSUE_TEMPLATE/) (for historical/editorial changes or media/tooling) or pick an open task on the [planning board](editorial/plans/README.md).
+  2. Branch from **`staging`** (never target `main` directly), pass `make lint` and `make test` locally, and open a PR to **`staging`** using [`.github/pull_request_template.md`](.github/pull_request_template.md).
+  3. Every historical claim or correction must resolve to a verifiable primary or peer-reviewed source—no invented speech, page numbers, or unverified citations.
+- **AI usage disclosure:** AI assistance is welcome when **explicitly disclosed** in the issue or PR template (naming the tool/model and its role). All AI outputs are treated as *leads, not sources*: a human must verify every cited work, DOI/catalogue record, locator, quotation, and modified prose line, and preserve raw research logs or plate YAML sidecars.
+- **How review works:** PRs to `staging` run automated gating checks (manuscript lint + Python tests) alongside advisory `harper-cli`, `vale`, and `chktex` typesetting checks, followed by maintainer review of sources, disclosure, and house voice. Releases from `staging` → `main` require owner `book-signoff` approval and deterministic PDF/TXT verification against the approved proof.
 
 ---
 
