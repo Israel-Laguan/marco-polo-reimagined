@@ -2,6 +2,8 @@
 ## Charchan, Lop, Tangut, Camul: Desert Voices and the Edge of Cathay
 
 > *“Even in the day-time one hears those spirits talking. And sometimes you shall hear the sound of a variety of musical instruments, and still more commonly the sound of drums.”*
+
+![The Singing Sand Dunes of Mingsha Shan near Dunhuang. The booming sound of shifting sand is the natural phenomenon behind the spirit drums of the Lop desert.](../assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg){#fig-i-11a width=65%}
 > — Marco Polo, Book 1, ch. 39 (Yule–Cordier)
 
 ---
@@ -24,6 +26,8 @@ Experienced guides carry practical insurance before stepping onto the dunes: han
 
 Out of the dunes, the road reaches Sachiu (Dunhuang) in Tangut, where Buddhists, Nestorian Christians, and Muslims share the oasis [9]. Close by stand the painted caves of Mogao, preserving centuries of Buddhist devotion, though the Book leaves no record of Marco stepping inside a single shrine [10]. After thirty days of sand, the sight of irrigated fields and monastery roofs tells a rider he has crossed into another world.
 
+![The cliff face of the Mogao Caves near Dunhuang. The Book mentions Buddhist houses at Sachiu but does not record a personal visit to Mogao.](../assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg){#fig-i-11b width=65%}
+
 When a family here seeks a blessing for its children, it brings a fattened sheep to the temple feast. Cooked and laid before the image while prayers go up, the meat is carried home to be shared among kinsfolk [11]—while the priests receive the head, feet, entrails, skin, and a generous share of the meat [12]. Someone has fed that lamb for months; the children watch it pass from the family pen to the altar and back to the supper table.
 
 Though the Book lumps all “idolaters” together as folk who burn their dead, its eye for a Tangut funeral is razor-sharp. Silk and cloth drape a wooden pavilion along the procession route, spread with food and wine. At the pyre, paper cut-outs of servants, horses, camels, and coin go into the flames so the dead arrive well furnished in the next world [13]. The mourners know exactly where both the body and its paper retinue are bound, and they pack the afterlife as carefully as a merchant packs a caravan for the road.
@@ -38,13 +42,19 @@ Camul (Hami) sits like a green island between two wastes, stocked with provision
 
 Ask about a stranger marvel along this frontier. In a mountain of Chingintalas—a province whose exact site remains unfixed [20]—veins of steel run beside a mineral called salamander. Marco’s acquaintance Zurficar spent three years mining it for the Great Kaan: asbestos, as we call the fibre today. European listeners knew “salamander” as a mythical lizard that lived in fire, so it took someone holding an actual woven cloth to shift the story. Once the rocky fibres are separated, beaten, and spun, the resulting napkin comes out of a blazing hearth whiter and cleaner than it went in [21]. A table-napkin pulled spotless from the coals gives a listener something far more tangible than a fire-lizard—something you can fold, weigh in your hand, and toss into the embers to prove it. Watch how a merchant dismantles a legend without losing the wonder: he keeps the miracle of fireproof cloth, swaps the mythical lizard for a quarryman’s pickaxe, and lets the Great Kaan’s own miner explain how stone turns into thread. The Book adds that the Kaan even sent one to Rome to wrap the Lord’s Sudarium, a gift that remains unverified [22].
 
+![Fibrous asbestos, whose hair-like threads can be spun and woven into cloth that survives fire. The Book’s “salamander” cloth is this mineral fibre.](../assets/public-domain/I-11c-fibrous-natural-asbestos-mineral.jpg){#fig-i-11c width=65%}
+
 ---
 
 Back on the main road east lies Sukchur (Jiuquan), where fine mountain rhubarb draws traders from afar, packing roots for apothecaries across Asia [23]. Yet a herdsman must watch his beasts’ mouths as closely as his purse: a poisonous plant on these slopes makes foreign horses and cattle shed their hooves, while native beasts know enough to leave it untouched—a warning to hire only local pack-animals here [24]. A merchant eyeing roots in a basket and a drover watching a mare crop grass are looking at two halves of the same mountain landscape, one worth carrying home and the other worth steering clear of.
 
+![Medicinal rhubarb (*Rheum palmatum*) and slices of the dried root, the apothecary’s drug the Book places at Sukchur (Jiuquan).](../assets/field-guide/I-11d-asian-medicinal-rhubarb-rheum.jpg){#fig-i-11d width=65%}
+
 Not far along this corridor stands the pass at Jiayuguan. The surviving Ming stone fortress dates to 1372, a full century after the Polos’ journey, leaving uncertain what stood on that exact spot in the 1270s [25]. Famously, the Book never mentions a Great Wall. Modern debate has pressed that silence hard, yet scattered thirteenth-century tamped-earth ramparts bore little resemblance to the continuous brick battlements later visitors expected a traveller to name [26]. For a reader standing at the pass today, the silence is a reminder not to project later stone battlements back onto a thirteenth-century caravan road.
 
 In Campichu (Zhangye), step inside the temples the Book separates from the city’s three Christian churches [27]. Wood, clay, and stone statues gleam under lacquer and gold leaf, chief among them huge reclining figures ringed by smaller images—and a colossal reclining Buddha still survives in the city today [28]. Even a hurried visitor remembers scale like that, when a single gilt figure fills half a hall and dwarfs every worshipper at its feet.
+
+![The reclining Buddha of Dafo Si at Zhangye, a gilt-clay figure 34.5 metres long, built about 1098 under the Western Xia. Whether it is the exact statue Polo saw remains open.](../assets/field-guide/I-11e-colossal-reclining-buddha-of.jpg){#fig-i-11e width=65%}
 
 Townsfolk here keep five fast days each month without meat or slaughter [29], and men take as many wives as their purses allow, with the first wife holding chief rank [30]. Understanding rules like those takes time—and the Book keeps Marco and Maffeo in Campichu for an entire year, though the manuscripts disagree on who stayed there and on what errand [31]. A whole year in one garrison town gives a traveller time to watch the fast days come round, learn who sits at the head of a household, and see caravans arrive from both ends of the road with news of the steppe and the court. After months of singing dunes, ghost-voices, and mountain rhubarb, Campichu feels like a city where a merchant can finally unpack his trunks and listen.
 

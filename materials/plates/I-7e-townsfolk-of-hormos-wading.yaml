@@ -1,0 +1,40 @@
+plate: I-7e
+subject: Townsfolk of Hormos shelter from the samum in water
+tradition: Ilkhanid Persian manuscript painting
+caption: >-
+  Polo reports that the people of Hormos sheltered in water from the scorching
+  wind. Modern illustration in the manner of Ilkhanid Persian manuscript
+  painting. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape book vignette in Ilkhanid
+  Persian manuscript painting, Jami' al-Tawarikh manner: flat mineral pigments,
+  fine contours, stacked landscape and lightly aged paper. At Hormos during
+  Polo's reported samum, townsfolk stand immersed in a shaded palm garden canal
+  with water reaching their chins, ONLY their heads and faces above the water;
+  their thin white linen clothes are submerged and not visible. Ochre dust blows
+  above the bending date palms. References are for style and palette only:
+  invent a new composition. No baked army, writing, lettering, pseudo-script,
+  inscriptions, seals, red stamps, signatures, modern objects or photography;
+  plain borders.
+negative: baked army, writing, lettering, pseudo-script, inscriptions, seals, red stamps, signatures, modern objects, photography
+inputs:
+  - file: manuscript/assets/plates/I-7-carauna-escape.png
+    role: Ilkhanid style and palette reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-6-saba-magi-tombs.png
+    role: Ilkhanid style reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified second-round PNG output; 1448 by 1086 pixels.
+review:
+  rounds: First candidate rejected because water was mostly chest-deep; recorded in materials/plates/drafts/I-7e/.
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Heads at water level in palm garden with dust overhead; clothing submerged. No baked army.
+  sacred_figures: None.
+  idiom_and_ground: Persian miniature palette on lightly aged paper.
+  artifact_disclosure: Included in proposed caption; report attributed to Polo.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

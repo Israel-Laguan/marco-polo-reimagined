@@ -1,0 +1,25 @@
+# YC Book III, chs. 5–8. Straight connectors indicate textual order.
+# Yule follows Pauthier in restarting at Chamba. Sondur has no fixed pin.
+id: A21
+file: A21-zayton-to-the-straits
+extent: [89, 126, -9, 28]
+graticule: 10
+scale_km: 500
+scale_at: [115.5, -5.3]
+routes:
+  - {vol: III, style: stated, path: [zayton, chamba]}
+  - {vol: III, style: reported, path: [chamba, java]}
+  - {vol: III, style: inferred, path: [chamba, condur]}
+  - {vol: III, style: stated, path: [locac, pentam, malaiur]}
+label:
+  zayton: n
+  chamba: e
+  condur: sw
+  java: n
+  locac: {pos: nw, dispute: true}
+  pentam: e
+  malaiur: {pos: sw, dispute: true}
+text:
+  - {text: "Sondur · site unresolved", at: [6, 97]}
+  - {text: "South China Sea", at: [15.5, 117], kind: sea}
+legend: {at: upper left, items: [lines]}

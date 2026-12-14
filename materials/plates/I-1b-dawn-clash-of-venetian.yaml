@@ -1,0 +1,40 @@
+plate: I-1b
+subject: Dawn clash of Venetian and Genoese war galleys at Curzola
+tradition: Italian Gothic illumination, Venetian trecento
+caption: >-
+  Venetian and Genoese galleys clash at Curzola in 1298; Marco Polo's presence
+  is a later, disputed tradition. Modern illustration in the manner of Italian
+  Gothic illumination. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Create a new, original 4:3 landscape book vignette
+  in the manner of Italian Gothic illumination, Venetian trecento / Paolo
+  Veneziano: mineral colors, fine contours, gold accents, lightly aged parchment.
+  At dawn off Curzola in 1298 Venetian and Genoese oared war galleys clash in a
+  single coherent scene; banks of oars, lateen rigging and crossbowmen. Use
+  attached images only as style and period vessel references, never copy
+  composition. No text, lettering, inscriptions, seals, signatures, cannon,
+  gunpowder, modern ships, photography or watermark.
+negative: text, lettering, inscriptions, seals, signatures, cannon, gunpowder, modern ships, photography, watermark
+inputs:
+  - file: manuscript/assets/plates/I-1-genoa-dictation.png
+    role: style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: materials/references/ref_I-01_yule1903-galley-fight.jpg
+    role: oar banks and crossbowmen reference
+    rights: public domain, Yule-Cordier 1903; edit OK
+  - file: materials/references/ref_I-04_cocharelli-bl-add27695-f5r-harbour-galleys-roundships.jpg
+    role: galley and harbour reference
+    rights: British Library Add MS 27695 f. 5r; public domain in most countries outside the UK; edit OK outside UK
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed in visual review.
+  period_and_scene: Oared galleys, lateen sails and crossbowmen present; no cannon seen. Vessel details are imaginative, not a reconstruction.
+  sacred_figures: None.
+  idiom_and_ground: Gothic illumination on lightly aged parchment.
+  artifact_disclosure: Included in proposed caption; Marco's presence not asserted.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

@@ -1,0 +1,22 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Dali kingdom / southwestern Chinese
+  scroll illustration in fine line and mineral colours on lightly aged silk. Inside
+  a simple thirteenth-century timber house in Zardandan, a father lies under a cover
+  in bed holding a newborn, receiving two neighbors; the mother serves rice wine in
+  small cups. On a low table in the foreground place a clearly visible wooden debt
+  tally, two MATCHING LENGTHWISE HALVES of one split stick with matching cut notches
+  on their edges, no writing. This illustrates the travel narrative rather than generalizing
+  about a community. Use both attached illustrations solely for regional style, not
+  their compositions. No text, script, inscriptions, seals, red stamps, signatures,
+  modern objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-7-exploding-bamboo.png
+  role: regional scroll style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-9-dogs-and-tiger.png
+  role: regional scroll style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

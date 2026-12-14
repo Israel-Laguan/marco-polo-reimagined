@@ -1,0 +1,23 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan court hunting painting in ink
+  and light mineral colors on evenly aged silk. A two-wheeled wooden cart with raised
+  cloth cover moves across the Mongol hunting steppe; inside the cart a striped Asian
+  tiger and one small companion dog are clearly visible together under the cover.
+  Nearby two hunters ride stocky Mongol horses in thirteenth-century Mongol hunting
+  robes and hats; game is glimpsed ahead at a distance. A single coherent scene, distinct
+  composition. Use the first input for Yuan painting style and Mongol riders and dress
+  and the second for tiger depiction only, never copy their compositions. No writing,
+  banners with marks, calligraphy, seals, red stamps, signatures, Ming or Qing costume,
+  queue, modern objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/public-domain/II-04_npm-liu-guandao-hunt.jpg
+  role: Yuan style and Mongol riders and dress, not composition
+  rights: National Palace Museum, Liu Guandao, Khubilai Khan Hunting; CC BY 4.0 as
+    listed in master prompt
+- file: manuscript/assets/plates/II-9-dogs-and-tiger.png
+  role: tiger appearance, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

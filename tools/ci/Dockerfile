@@ -11,8 +11,8 @@ RUN printf '%s\n' \
     > /etc/apt/sources.list.d/debian.sources \
     && apt-get -o Acquire::Retries=3 update \
     && apt-get -o Acquire::Retries=3 install -y --no-install-recommends \
-        biber ca-certificates chktex curl default-jre-headless fonts-dejavu-core \
-        fonts-noto-cjk fonts-noto-core latexmk pandoc poppler-utils python3 python3-yaml \
+        biber ca-certificates chktex curl default-jre-headless epubcheck fonts-dejavu-core \
+        fonts-noto-cjk fonts-noto-core latexmk pandoc poppler-utils python3 python3-pil python3-yaml \
         texlive-bibtex-extra texlive-latex-extra texlive-luatex unzip \
     && apt-get clean
 RUN curl --fail --silent --show-error --location --retry 3 \

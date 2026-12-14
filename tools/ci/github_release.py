@@ -70,9 +70,9 @@ def proof_context(event):
                 any(r["tag_name"] == f"v{version}" for r in releases())
                 or git("ls-remote", "--tags", "origin", f"refs/tags/v{version}")
             ):
-                raise ValueError(f"v{version} already has a release; choose a new version")
+                raise ValueError(f"v{version} already has a release. Bump \"version\" in manuscript/edition.json to a new version (e.g. the next -rc.N) and push.")
         if any(r["tag_name"] == f"v{version}" for r in releases()):
-            raise ValueError(f"v{version} already has a release; choose a new version")
+            raise ValueError(f"v{version} already has a release. Bump \"version\" in manuscript/edition.json to a new version (e.g. the next -rc.N) and push.")
         if git("ls-remote", "--tags", "origin", f"refs/tags/v{version}"):
             raise ValueError(f"v{version} is already tagged; choose a new version")
     head = pr["head"]["sha"] if pr else git("rev-parse", "HEAD")
@@ -192,9 +192,9 @@ def publish(directory, version, commit):
         raise ValueError(f"Multiple releases found for {tag}")
     expected = {"SHA256SUMS", f"the-book-of-the-million-{tag}-latex.zip"}
     expected.update(f"the-book-of-the-million-{tag}-vol{i}.{suffix}"
-                    for i in range(1, 4) for suffix in ("pdf", "txt"))
+                    for i in range(1, 4) for suffix in ("pdf", "txt", "epub"))
     if {p.name for p in directory.iterdir()} != expected:
-        raise ValueError("The release must contain all three PDFs, three text editions, LaTeX, and checksums")
+        raise ValueError("The release must contain all three PDFs, text editions and EPUBs, LaTeX, and checksums")
     if existing:
         release = existing[0]
     else:
@@ -249,5 +249,20 @@ def main():
         publish(OUTPUT / "release", load()["version"], git("rev-parse", "HEAD"))
 
 
+def report(error):
+    """Show a rule violation as an annotation and summary, not a traceback."""
+    message = str(error)
+    print(f"::error title=Release check failed::{message}")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with Path(summary).open("a") as target:
+            target.write(f"### Release check failed\n\n{message}\n\n"
+                         "Fix it on `staging` and push; this check re-runs automatically.\n")
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as error:  # rule violations; real bugs keep their traceback
+        report(error)
+        sys.exit(1)

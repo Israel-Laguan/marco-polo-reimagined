@@ -18,6 +18,7 @@ from paths import ASSETS, BIBLIOGRAPHY, ROOT
 
 OUTPUT = ROOT / "build"
 BUILD = ROOT / "tools/build/build.sh"
+EPUB_BUDGET = 40 * 1024 * 1024  # bytes per volume; Send to Kindle refuses files over 50 MB
 
 
 def command(*args, **kwargs):
@@ -62,6 +63,16 @@ def check_latex(name):
                for line in (OUTPUT / f"{name}.chktex.log").read_text().splitlines())
 
 
+def build_epub(name, check):
+    command(BUILD, "epub", name)
+    epub = OUTPUT / f"{name}.epub"
+    if epub.stat().st_size > EPUB_BUDGET:
+        raise ValueError(f"{epub}: {epub.stat().st_size / 2**20:.1f} MB is over the {EPUB_BUDGET >> 20} MB budget")
+    if check:  # the full image has Java; the slim TeX image does not
+        command("epubcheck", epub)
+    return sha256(epub)
+
+
 def build_volume(name, grammar):
     command(BUILD, name, env={**os.environ, "BOOK_STRICT": "1"})
     command(BUILD, "txt", name)
@@ -72,6 +83,7 @@ def build_volume(name, grammar):
     if "432 x 648 pts" not in page_info:
         raise ValueError(f"{pdf}: expected 6 × 9 inch trim")
     result["txt_sha256"] = sha256(text)
+    result["epub_sha256"] = build_epub(name, check=grammar)
     result["layout_warnings"] = sum(
         "Overfull " in line for line in (OUTPUT / f"{name}.log").read_text(errors="replace").splitlines()
     )
@@ -143,7 +155,7 @@ def release_files(version, volumes):
     directory.mkdir(exist_ok=True)
     prefix = f"the-book-of-the-million-v{version}"
     for name in volumes:
-        for suffix in ("pdf", "txt"):
+        for suffix in ("pdf", "txt", "epub"):
             shutil.copyfile(OUTPUT / f"{name}.{suffix}", directory / f"{prefix}-{name}.{suffix}")
     pack_latex(directory / f"{prefix}-latex.zip", volumes)
     assets = sorted(p for p in directory.iterdir() if p.name != "SHA256SUMS")

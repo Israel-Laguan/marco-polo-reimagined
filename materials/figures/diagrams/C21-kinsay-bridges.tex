@@ -1,0 +1,21 @@
+% C21 source data, checked in Yule–Cordier vol. II, Book II ch. 76 and note 2:
+% https://www.gutenberg.org/files/12410/12410-h/12410-h.htm
+% Polo, city, 12,000; Wassaf, city, 360 (translated through Hammer in YC, dated 1300);
+% G. E. Moule, department lists 848 and modern map of city 111 (as reported in YC).
+% Each is a claim or source count with different scope; none is a measured common-year census.
+\path (0,0) -- (11.43,0);
+\node[dg-head] at (0,0.25) {Kinsay's bridges: claims and counts};
+\node[dg-note,text width=11.1cm] at (0,0.63) {Different periods and boundaries: the figures are not directly comparable.};
+% x = 5.0 + 2.7 * log10(n/100), for 100–20,000.
+\draw[inksoft,line width=0.4pt] (5,1.55) -- (11.22,1.55);
+\foreach \x/\t in {5/100,7.7/1{,}000,10.4/10{,}000}{\draw[inksoft] (\x,1.47) -- (\x,1.63); \node[font=\scriptsize,text=inksoft,anchor=south] at (\x,1.42) {\t};}
+\node[dg-text,anchor=west] at (0,2.25) {Polo, city \quad 12,000};
+\node[dg-text,anchor=west] at (0,3.08) {Wassaf, city \quad 360};
+\node[dg-text,anchor=west] at (0,3.91) {Moule, department \quad 848};
+\node[dg-text,anchor=west] at (0,4.74) {Moule, city map \quad 111};
+\foreach \y in {2.25,3.08,3.91,4.74}{\draw[inksoft!40,line width=0.25pt] (5,\y) -- (11.22,\y);}
+\fill[vII] (10.614,2.25) circle (2.4pt);
+\fill[vII] (6.502,3.08) circle (2.4pt);
+\fill[vII] (7.508,3.91) circle (2.4pt);
+\fill[vII] (5.122,4.74) circle (2.4pt);
+\node[dg-note,text width=11.1cm] at (0,5.32) {Logarithmic scale. Polo (late 13th century) and Wassaf (Yule dates his account 1300) make medieval claims; Moule's list and modern-map counts appear in Yule by 1903. The map count is of bridges depicted, not necessarily all that existed.};

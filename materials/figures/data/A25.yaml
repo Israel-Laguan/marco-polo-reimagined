@@ -1,0 +1,22 @@
+# Book III chs. 36–40. This solid line joins the named places in textual order.
+# The source bearings and mileages appear as text independent of the plotted line.
+id: A25
+file: A25-aden-to-hormos
+extent: [41.5, 63.0, 10.2, 30.5]
+graticule: 5
+scale_km: 500
+scale_at: [55.8, 11.9]
+routes:
+  - vol: III
+    style: stated
+    path: [aden, esher, dufar, calatu, hormos]
+label:
+  aden: nw
+  esher: nw
+  dufar: nw
+  calatu: se
+  hormos: {pos: ne, text: "Hormos? (Minab area)"}
+text:
+  - {text: "Bearings and miles in the Book\nAden–Esher: NW, 400\nEsher–Dufar: NW, 500\nDufar–Calatu: NW, 600\nCalatu–Hormos: between NW and N, 300", at: [24.75, 48.5]}
+  - {text: Arabian Sea, at: [16, 58], kind: sea}
+legend: {at: upper left, items: [lines, markers]}

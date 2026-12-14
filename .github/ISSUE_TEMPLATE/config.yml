@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide & AI disclosure policy
+    url: https://github.com/Israel-Laguan/marco-polo-reimagined/blob/staging/CONTRIBUTING.md
+    about: Read the ground rules, AI trust rules, and review workflow before opening a PR.
+  - name: Editorial planning board
+    url: https://github.com/Israel-Laguan/marco-polo-reimagined/blob/staging/editorial/plans/README.md
+    about: Check current spikes, open tasks, and series status.

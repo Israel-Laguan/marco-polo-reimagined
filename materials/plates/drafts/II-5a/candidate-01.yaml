@@ -1,0 +1,19 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan woodblock illustration in the
+  early 14th-century Quanxiang pinghua manner, assertive black carved lines and restrained
+  color on lightly aged paper. A thirteenth-century Yuan yam relay foot-runner, in
+  practical short tunic and leggings, has just sprinted to a small wooden roadside
+  relay booth and hands a cloth-wrapped packet to a waiting clerk. His broad waist
+  girdle has several visible small brass bells. Simple roadside landscape and historically
+  plausible Yuan dress. Use the attached project illustration only for woodblock style,
+  not composition. Blank packet, completely blank signs and paper. No script, Chinese
+  characters, writing, inscriptions, seals, red stamps, signatures, modern objects,
+  modern paper texture, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-5-paper-money.png
+  role: Yuan pinghua woodblock style only, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

@@ -1,0 +1,10 @@
+status: rejected
+reason: Cleric kisses the book instead of Cublay.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape Yuan court painting on lightly aged silk, fine outlines and restrained mineral color. In Ramusio's later account Cublay at Easter kisses a gilt-bound Gospel book and personally swings a smoking censer toward it: depict the seated Kaan holding the smoking censer in one hand, its chain clearly attached to his hand, while a Church of the East cleric holds the open book to his lips. Book pages completely blank. Two other clerics watch, holding no censers. Cublay c.72, corpulent, broad round fair-to-ruddy face, dark eyes, thin moustache and small beard; single-color crossed-collar Mongol court robe, small rounded pale hat with narrow brim and knob, hair in looped braids behind ears. No crown, Qing dragon robe, imperial yellow, queue, court armor or fur-and-leather barbarian dress. No Ming/Qing hall, writing, pseudo-writing, inscriptions, seals, signatures or photography. Use attached images as style references only, invent a new composition.
+inputs:
+  - manuscript/assets/plates/II-1-nayan-elephant-tower.png
+  - manuscript/assets/plates/I-3-presentation-at-kaiping.png

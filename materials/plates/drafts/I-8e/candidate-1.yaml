@@ -1,0 +1,10 @@
+status: rejected
+reason: Lettering-like marks on cushion and throne violate no-script rule.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+date: 2026-12-07
+prompt: >-
+  Use case: illustration-story. Original 4:3 landscape book vignette in French Gothic marvel-lens manuscript illumination in the manner of Livre des merveilles, flat mineral colors, gold highlights, fine contours, light even aged parchment. An outsider's fabled garden of the Old Man of the Mountain: walled mountain valley orchard with gilded painted Gothic-imagined pavilions, four separate conduits of water, wine, milk and honey, musicians and a waking youth. Treat as legend, not documentary history. Attached images are style references only; create a distinct composition. No writing, pseudo-writing, glyphs, inscriptions, seals, signatures, modern objects or photorealism; plain garment borders.
+inputs:
+  - manuscript/assets/plates/I-8-dry-tree.png
+  - manuscript/assets/plates/I-5-caliph-treasure.png

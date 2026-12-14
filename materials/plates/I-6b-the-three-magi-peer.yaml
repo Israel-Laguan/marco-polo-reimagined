@@ -1,0 +1,38 @@
+plate: I-6b
+subject: The Magi and the fire in the well
+tradition: Ilkhanid Persian manuscript painting
+caption: >-
+  In a syncretic legend the three Magi see fire descend into a well. Modern
+  illustration in the manner of Ilkhanid Persian manuscript painting. Not a
+  historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape book vignette in Ilkhanid
+  Persian manuscript painting, Jami' al-Tawarikh manner: flat mineral pigments,
+  fine dark contours, stacked landscape and lightly aged paper. In a syncretic
+  legend, three Magi wearing 13th–14th century Persian robes and modest Persian
+  royal headgear lean over a brick well as fire drops from heaven into the water.
+  Use attached images as style and dress references only; invent a new
+  composition. No Safavid turbans, European Renaissance crowns or robes,
+  writing, lettering, pseudo-script, inscriptions, seals, stamps, signatures,
+  modern objects or photorealism. Plain undecorated borders.
+negative: Safavid turbans, European Renaissance crowns or robes, writing, lettering, pseudo-script, inscriptions, seals, stamps, signatures, modern objects, photorealism
+inputs:
+  - file: manuscript/assets/plates/I-6-saba-magi-tombs.png
+    role: Persian style and dress reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-7-carauna-escape.png
+    role: Ilkhanid style reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed; headgear ornament inspected enlarged.
+  period_and_scene: Three Magi, brick well and descending fire present; headgear is imaginative.
+  sacred_figures: None.
+  idiom_and_ground: Persian miniature palette on lightly aged paper.
+  artifact_disclosure: Included in proposed caption; legend identified.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

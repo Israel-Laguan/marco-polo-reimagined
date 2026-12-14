@@ -1,0 +1,46 @@
+name: Visual Media, Map, or Tooling Issue
+description: Propose or report an issue with maps, timelines, diagrams, plates, attributions, or build/CI tooling
+title: "[Tooling/Media] "
+labels: ["tooling"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for programmatic maps/diagrams/timelines (`tools/media/`), illustrated or public-domain plates (`materials/plates/`, `manuscript/assets/`), or lint/build/CI tooling (`tools/`, `.github/`).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Maps / timelines / technical diagrams
+        - Illustrated plates or public-domain artworks
+        - Image credits / licensing (ATTRIBUTIONS.md)
+        - Manuscript lint / tests / build pipeline
+        - CI / GitHub Actions / Docker
+    validations:
+      required: true
+  - type: input
+    id: files
+    attributes:
+      label: Affected files or asset IDs
+      placeholder: e.g., manuscript/assets/maps/A1-series-overview.svg or tools/lint.py
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Description and expected behaviour
+      description: Include reproduction steps, build/lint logs, or period-source references for visual assets.
+    validations:
+      required: true
+  - type: dropdown
+    id: ai_disclosure
+    attributes:
+      label: AI usage disclosure
+      description: Did you use an AI tool to prepare this report, code, or image proposal?
+      options:
+        - No AI tools used
+        - AI used for code/debugging assistance (tested by a human)
+        - AI used for image generation or visual reference scouting (sidecar/provenance included)
+    validations:
+      required: true

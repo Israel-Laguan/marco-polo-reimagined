@@ -1,0 +1,18 @@
+# YC Book III chs. 31–35. Andreose (2024), pp. 76–77, attributes the
+# Mogadishu reading to Grandidier and Pelliot and discusses Z's Mogdaxo.
+# The text block is a reading sequence. No connectors appear on the reference map.
+id: A24
+file: A24-book-and-east-african-coast
+extent: [33.5, 79, -9, 29]
+graticule: 10
+places: [kesmacoran, scotra, madeigascar, zanghibar, abash]
+label:
+  kesmacoran: s
+  scotra: se
+  madeigascar: {pos: e, text: "Madeigascar? (Mogadishu)", dispute: true}
+  zanghibar: {pos: e, text: "Zanghibar (coastal region)"}
+  abash: {pos: e, text: "Abash (highlands)"}
+text:
+  - {text: "THE BOOK'S SEQUENCE\n\nKesmacoran\nabout 500 miles S\nMale and Female (unlocated)\nabout 30 miles apart\nabout 500 miles S onward\nScotra\nabout 1,000 miles S\nMadeigascar\nthen Zanghibar, then Abash", at: [4.5, 68.7]}
+  - {text: "Arabian Sea", at: [17.3, 63.7], kind: sea}
+legend: {at: upper left, items: [markers]}

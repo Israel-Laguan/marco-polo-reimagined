@@ -1,0 +1,59 @@
+name: Historical, Citation, or Editorial Issue
+description: Report a factual error, citation gap, naming mismatch, or prose/voice improvement
+title: "[Editorial] "
+labels: ["editorial"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve *The Book of the Million*. Please cite verifiable sources rather than summaries or memory, and read [CONTRIBUTING.md](https://github.com/Israel-Laguan/marco-polo-reimagined/blob/staging/CONTRIBUTING.md) for our editorial and AI trust rules.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Historical claim / fact verification
+        - Citation / bibliography / locator
+        - Gazetteer / character naming
+        - Narrative voice / copyediting
+        - Reliability marker / chapter tag
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Volume, chapter, or file path
+      description: Which manuscript file(s) or registry files are affected?
+      placeholder: e.g., manuscript/vol-2/ch-11-yanju-saianfu.md (Note 4)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs changing and why?
+      description: Describe the issue, current wording, and suggested fix.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Verified sources
+      description: List primary or peer-reviewed sources (author, title, year, DOI/URL/catalogue record, or Yule–Cordier reference). No Wikipedia or unverified AI citations.
+    validations:
+      required: true
+  - type: dropdown
+    id: ai_disclosure
+    attributes:
+      label: AI usage disclosure
+      description: Did you use an AI tool to research, draft, or analyze this issue?
+      options:
+        - No AI tools used
+        - AI used for search/leads only (all cited sources verified by a human)
+        - AI used for drafting/analysis (all text and sources verified by a human)
+    validations:
+      required: true
+  - type: input
+    id: ai_details
+    attributes:
+      label: AI tool/model details (if applicable)
+      placeholder: e.g., Claude / Gemini / Perplexity — used to locate DOI, verified on WorldCat

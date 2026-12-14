@@ -1,0 +1,80 @@
+plate: III-9b
+subject: Cocachin’s farewell to the three Polos
+tradition: Ilkhanid Persian manuscript painting
+caption: Cocachin’s farewell to the Polos imagined at a Mongol camp; the place and
+  the Polos’ presence are disputed. Modern illustration in the manner of Ilkhanid
+  manuscript painting. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Ilkhanid Persian Jami'' al-Tawarikh
+  miniature, fine ink lines, flat mineral colour on lightly aged paper. At a Mongol
+  camp in Persia, Cocachin tearfully says farewell to exactly three Venetian travelers
+  outside felt tents, with no other named person present. This is the account''s imaginative
+  farewell; location, date and presence of the Polos are disputed. [PERIOD] Marco,
+  c. 39 in 1293: slim, dark-haired, dark-eyed; beardless at 17; short dark beard from
+  about 21; trimmed beard in Venice; grey by 50, white at 69. Dress (the return):
+  worn Mongol travelling robes (Ramusio: they came home in Tartar dress). The youngest
+  of the three Latins in every scene before 1291. A merchant''s belt-purse (scarsella)
+  in every scene. On the Kaan''s business (1275–91) and on the return: a gold paiza
+  on a cord; never before 1275. [AVOID] crown, coat of arms, sword-belt of a knight;
+  a monk''s habit; a paiza before 1275; Renaissance dress (the 16th-c. portrait).
+  [PERIOD] Niccolò, ? in 1293: the elder-looking brother: broad, heavy-set, greying
+  beard by 1271, white by 1295; the one who speaks, kneels first and holds the letters.
+  Dress (as Marco): as Marco''s card for each period, an older man''s longer robe.
+  The papal letters and the flask of oil from the Sepulchre lamp (1271–75). The gold
+  paiza of 1266 on the first return. [AVOID] any attribute of rank beyond the paiza.
+  [PERIOD] Maffeo, ? in 1293: leaner and taller than Niccolò, a long dark beard going
+  grey; carries the travelling gear. Dress (both journeys): as Niccolò. Stands behind
+  or beside Niccolò, never in front of him. [AVOID] depicting Marta or children as
+  present on a journey without scene evidence; his marriage is reported by Bolognari
+  and Simion via Burgio, children disputed. [PERIOD] Cocachin, c. 20 in 1293: about
+  17 at the choosing (c. 1290), composed, central in every scene she is in. Dress
+  (Cathay, the voyage): Mongol noble maiden''s wide-sleeved robe; hair in looped braids
+  at the ears under a small dark cap (S-22 C4, a riding court woman: comparandum,
+  her status unknown). Dress (Persia): married Mongol noblewoman''s very wide robe
+  with a patterned band along the crossed collar; the tall boqta hiding all the hair;
+  long pearl ear pendants (S-22 C2: Met 1992.54 and the Persian Diez A fol. 70). Unmarried
+  at Cambaluc and Zayton (1290–91): braided hair, no boqta. Married to Ghazan from
+  1293/94: the boqta. [AVOID] the boqta before her marriage; loose hair or a tiara.
+  For this scene depict the post-marriage boqta. Use first attached image for Ilkhanid
+  style and second solely for boqta headdress; do not copy composition or portrait
+  likeness. No Safavid turbans, text, script, calligraphy, inscriptions, seals, red
+  stamps, signatures, modern objects, photography or sacred figures. CORRECTION for
+  this 1293/94 scene: Do not depict letters, envelopes, oil flasks, documents, red
+  wax, stamps or seals; those character cues refer to other years. Marco wears ONE
+  plain smooth blank gold paiza with absolutely no markings, symbols or writing, on
+  a cord and has his belt purse. The two elders have no medallions. Cocachin shows
+  sorrow; her tall boqta conceals all hair. No letterforms, pseudo-script, marks or
+  seals anywhere, including jewelry. Include exactly four people. No extra horses
+  or rulers. The priority is clean blank surfaces.'
+inputs:
+- file: manuscript/assets/plates/II-15-aijaruc-wrestling.png
+  role: Ilkhanid camp and court style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: materials/references/ref_II-chabi_npm-yuan-empress-album.jpg
+  role: married Mongol noblewoman boqta headdress only; not portrait likeness or composition
+  rights: PD-Art; National Palace Museum, Taipei, Yuan Empress Album, Chabi, via Wikimedia
+    Commons (Shuge scan); edit OK per materials/references/README.md
+processing: RGB PNG output, 1448 × 1086 pixels. Embedded sRGB ICC profile without
+  changing pixel values; source was untagged, so sRGB interpretation is assumed.
+review:
+  script_and_seals: Paiza is blank; no script, seal or signature observed on visual
+    inspection.
+  period_and_scene: 'Cocachin in a tall boqta and robe weeps before three travelers:
+    broad older kneeling speaker, younger dark-bearded Marco with belt-purse and blank
+    paiza, and taller older companion behind. Maffeo does not visibly carry travelling
+    gear, a deviation from his character cue. Boqta, camp and dress reconstructed.
+    Rashid al-Din locates marriage at Abhar and does not name the Polos; Dry Tree
+    is Ramusio-only. Date and post-marriage status remain uncertain.'
+  sacred_figures: None observed.
+  idiom_and_ground: Ilkhanid miniature-inspired outlines and mineral color on paper-like
+    ground.
+  artifact_disclosure: Included in proposed caption with disputed location and presence.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect faces and small accessories
+    in final PDF.
+  status: Accepted for filing subject to historical editorial review, Maffeo gear
+    deviation, and final print proof.
+  drafts: First candidate rejected for red seal and marks; image and generation record
+    preserved in materials/plates/drafts/III-9b/.

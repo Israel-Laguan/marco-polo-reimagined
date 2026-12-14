@@ -1,0 +1,42 @@
+plate: II-7a
+subject: Salt-cake currency of Caindu
+tradition: Dali kingdom scroll painting
+caption: Salt cakes made and used at Caindu as described in the Ramusio version. Modern
+  illustration in the manner of Dali kingdom scroll painting. Not a historical artifact.
+  This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. A 4:3 Dali kingdom scroll illustration in fine
+  outlines and muted mineral colors on lightly aged silk. Saltworks in thirteenth-century
+  Caindu. In the foreground a seated buyer holds a single palm-sized, domed white
+  salt cake firmly in his LEFT hand, immediately above a steaming broth pot, and uses
+  a little knife in his RIGHT hand to CHIP A VISIBLE CORNER OFF THE CAKE INTO THE
+  POT. The cake, knife, and chip falling into the pot must be large and unmistakable.
+  Nearby a worker presses an unmarked wooden stamp on another palm-sized dome-shaped
+  salt cake. In the background workers heat broad metal brine pans over clearly visible
+  wood fires. Salt cakes are each the size of a small bread roll, not large mounds.
+  Period southwestern dress, single scene. Use the attached illustration for Dali
+  style only, never composition. No text, script, writing, symbols, inscriptions,
+  seals, red stamps, signature, modern objects, photographs or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-7-exploding-bamboo.png
+  role: Dali scroll style, not composition
+  rights: project-owned generated plate; see its sidecar
+processing: RGB PNG output, 1448 × 1086 pixels. Embedded sRGB ICC profile without
+  changing pixel values; source was untagged, so sRGB interpretation is assumed.
+review:
+  script_and_seals: No script, seal or signature observed on visual inspection; the
+    stamping tool is unmarked.
+  period_and_scene: Brine pans heat over fires; a stamp is pressed into a small salt
+    cake while a buyer chips a similar cake into broth. Shape, stamping and soup-chipping
+    are Ramusio-only details. Additional background evaporation ponds are conjectural.
+  sacred_figures: None observed.
+  idiom_and_ground: Dali-inspired outlines and mineral colours on evenly aged ground.
+  artifact_disclosure: Included in proposed caption.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution
+    and small details in final PDF.
+  status: Accepted for filing subject to historical editorial review and final print
+    proof.
+  drafts: Three rejected candidates and generation records preserved in materials/plates/drafts/II-7a/.

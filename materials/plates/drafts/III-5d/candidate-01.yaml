@@ -1,0 +1,20 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 thirteenth-century Chola temple
+  mural manner, flat ochre, red, green and black mineral pigments with clean outlines
+  on lightly aged plaster. In Maabar, a bare-torsoed, jeweled South Indian king has
+  halted on horseback, the horse’s FOUR HOOVES ALL INSIDE a COMPLETE, CLEAR WHITE
+  CHALK CIRCLE on the earth. A foreign merchant kneels outside the circle holding
+  chalk after drawing the ring, appealing to the king over a debt. A few onlookers
+  in period Tamil dress. The circle is on the ground, NOT a halo, not a frame, and
+  the king is an ordinary mortal without crown or halo. This is a Ramusio-only anecdote.
+  Use attached project plate solely for Chola mural style, not composition. No deities,
+  religious icons, sacred figures, halos, crowns, text, inscriptions, script, seals,
+  stamps, signatures, modern objects, photography or heavy damage.'
+inputs:
+- file: manuscript/assets/plates/III-5-pearl-divers.png
+  role: Chola mural style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

@@ -1,0 +1,48 @@
+plate: II-3e
+subject: An unchained tiger before Cublay’s dais
+tradition: Yuan court painting
+caption: The unchained “lion” of the account imagined as a tiger before Cublay. Modern
+  illustration in the manner of Yuan court painting. Not a historical artifact. This
+  edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan court painting, ink and mineral
+  colors on lightly aged silk, new composition. In a thirteenth-century Yuan banquet
+  hall, an unchained striped Asian tiger lies quietly at the foot of Cublay''s dais,
+  watched by a few attendants. Treat the episode as literary theatre. Cublay, c. 65
+  in 1280: broad round face, fair-to-ruddy skin, dark eyes, thin moustache and small
+  beard, heavy build. Court dress: single-colour Mongol robe with crossed collar,
+  small rounded pale hat with narrow brim and knob, looped braids behind ears; no
+  crown. After c.1280 carried when traveling, not walking or riding far. No Qing dragon
+  robe, imperial yellow, queue, crown, Chinggis-style armour at court or fur-and-leather
+  barbarian dress. Use attached references solely for Yuan court style and tiger appearance;
+  do not copy compositions. No African lion, text, calligraphy, inscription, seal,
+  red stamp, signature, Ming or Qing palace, yellow glazed roofs, photography, modern
+  objects or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-3-white-feast-procession.png
+  role: Yuan court style and dress; not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-9-dogs-and-tiger.png
+  role: tiger rendering; not composition
+  rights: project-owned generated plate; see its sidecar
+processing: RGB PNG output, 1448 × 1086 pixels. Embedded sRGB ICC profile without
+  changing pixel values; source was untagged, so sRGB interpretation is assumed.
+review:
+  script_and_seals: No script, seal or signature observed on visual inspection.
+  period_and_scene: Striped tiger lies unchained below seated Cublay; ruler has rounded
+    hat, crossed robe and beard. This is an illustration of a literary episode rather
+    than evidence of a witnessed event. Blue-decorated vessels and dancers are model-supplied
+    details whose exact date and dress require editorial review.
+  sacred_figures: None observed.
+  idiom_and_ground: Yuan court idiom on evenly aged ground.
+  artifact_disclosure: Included in proposed caption.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution
+    and detail in final PDF.
+  status: Accepted for filing subject to historical editorial review and final print
+    proof.
+  character_cues: The kublai 1280 cue was consulted and substantially summarized in
+    the actual prompt rather than pasted verbatim; hunting-only details were omitted.
+    Review the ruler against the complete character card.

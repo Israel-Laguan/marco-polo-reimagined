@@ -1,0 +1,23 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan pinghua woodblock narrative
+  illustration, bold carved contours, restrained ink and color on lightly aged paper;
+  independent composition. In a torchlit thirteenth-century Dadu hall, an impostor
+  prince sits on a raised dais. A bearded Central Asian minister Ahmad kneels before
+  him, while the attacker Chenchu, also called Wang Zhu, swings a sword, and Cogatai
+  stands with bow at the doorway. Keep all four roles visually distinct and the action
+  clear, no gore. Period Yuan timber architecture and clothing, no Ming or Qing architecture
+  or queues. This is the literary version of a disputed historical account. Use attached
+  illustrations solely for Yuan woodblock and court style, never copy composition.
+  No writing, script, calligraphy, inscriptions, signs, seals, red stamps, signatures,
+  modern objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-5-paper-money.png
+  role: Yuan pinghua woodblock style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-1-nayan-elephant-tower.png
+  role: Yuan court style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

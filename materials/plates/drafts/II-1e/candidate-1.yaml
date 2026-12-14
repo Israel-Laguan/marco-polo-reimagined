@@ -1,0 +1,10 @@
+status: rejected
+reason: A cleric holds the censer rather than Cublay, contrary to the requested action.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape Yuan court painting on lightly aged silk, fine outlines, restrained mineral color. Ramusio's later account depicts Cublay at Easter with Church of the East clerics, incensing and kissing a gilt-bound Gospel book held near his face. The open pages are completely blank. Cublay c.72: broad round face, fair-to-ruddy skin, dark eyes, thin moustache and small beard, corpulent, seated; single-color crossed-collar Mongol court robe, small rounded pale hat with narrow brim and knob, hair in looped braids behind ears. No crown, Qing dragon robe, imperial yellow, queue, court armor or fur-and-leather barbarian dress. No Ming/Qing hall, writing, pseudo-writing, inscriptions, seals, signatures or photography. Attached images are style references only; invent a new composition.
+inputs:
+  - manuscript/assets/plates/II-1-nayan-elephant-tower.png
+  - manuscript/assets/plates/I-3-presentation-at-kaiping.png

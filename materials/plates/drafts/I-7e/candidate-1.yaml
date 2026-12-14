@@ -1,0 +1,10 @@
+status: rejected
+reason: People mostly chest-deep rather than chin-deep as specified.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape book vignette in Ilkhanid Persian manuscript painting, Jami' al-Tawarikh manner: flat mineral pigments, fine contours, stacked landscape and lightly aged paper. Polo's report of Hormos: merchants and locals in thin white linen submerged chin-deep in a shaded garden canal beneath bending date palms while ochre desert dust blows above. Attached images are style and palette references only; create a new composition. No baked army, Safavid turbans, writing, lettering, pseudo-script, inscriptions, seals, red stamps, signatures, modern objects or photography; plain borders.
+inputs:
+  - manuscript/assets/plates/I-7-carauna-escape.png
+  - manuscript/assets/plates/I-6-saba-magi-tombs.png
