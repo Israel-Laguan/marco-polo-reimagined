@@ -1,0 +1,9 @@
+status: rejected
+reason: Gem-like cut facets and an unrequested magnifying glass undermine natural mineral study.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+date: 2026-12-07
+prompt: >-
+  Use case: scientific-educational. Original 4:3 landscape natural-history book vignette in Ilkhanid Persian manuscript manner, Jami' al-Tawarikh mineral palette and fine contours on lightly and evenly aged paper. Close view of translucent rose-red octahedral natural spinel crystals embedded in pale white and ochre Badakhshan marble, beside a small plain brass merchant's balance scale. Convey accurately octahedral crystal shape and marble matrix. Reference image is for palette and ground only: invent a new composition. No cut gemstones, writing, lettering, numbers, markings, pseudo-script, inscriptions, seals, signatures, modern objects or photography.
+inputs:
+  - manuscript/assets/plates/I-9-balas-mines.png

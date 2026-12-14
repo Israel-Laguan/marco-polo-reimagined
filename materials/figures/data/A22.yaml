@@ -1,0 +1,19 @@
+# Book III chs. 9–11. Numbers are textual order, with no geographic links.
+# The Pasai candidate for Basma overlaps Samara. Both Basma and Dagroian are unpinned.
+id: A22
+file: A22-java-the-less
+extent: [93.5, 102.0, 0.8, 7.5]
+graticule: 2
+scale_km: 200
+scale_at: [94.1, 1.65]
+places: [ferlec, samara, lambri, fansur]
+label:
+  ferlec: {pos: se, text: "1  Ferlec"}
+  samara: {pos: ne, text: "3  Samara"}
+  lambri: {pos: nw, text: "5  Lambri"}
+  fansur: {pos: w, text: "6  Fansur", reliability: uncertain}
+text:
+  - {text: Sumatra, at: [3.55, 97.6], kind: region}
+  - {text: "2  Basma? · site uncertain\n4  Dagroian? · site disputed\nBoth shown without pins", at: [6.5, 99.35]}
+  - {text: Strait of Malacca, at: [4.0, 100.0], kind: sea}
+legend: {at: lower right, items: [markers]}

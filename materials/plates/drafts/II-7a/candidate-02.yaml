@@ -1,0 +1,12 @@
+slot: II-7a
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 southwestern Chinese Dali kingdom scroll painting, finely outlined figures and subdued mineral colours on gently aged silk. Caindu salt-making in a timber work shelter: clearly show several broad shallow METAL PANS FULL OF BRINE above wood-burning fires, flames plainly visible beneath the pans and steam rising, with workers tending the boiling liquid. In foreground, salt loaves are flat beneath and rounded on top; a worker presses one with a blank smooth wooden implement without any mark. Beside them a mountain buyer chips a piece from a salt loaf into a pot of broth over a separate small fire. Thirteenth-century southwestern dress; single coherent composition. Use attached image for Dali scroll style only, never copy composition. NO open-air evaporation ponds. No writing, script, symbols, inscriptions, seals, red stamps, signatures, modern machinery, photography or sacred figures.
+inputs:
+  - file: manuscript/assets/plates/II-7-exploding-bamboo.png
+    role: Dali scroll style only
+    rights: project-owned generated plate; see its sidecar
+review: Rejected; salt cakes are much too large to communicate the half-pound units specified in the brief.

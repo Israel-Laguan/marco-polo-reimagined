@@ -1,0 +1,41 @@
+plate: I-8e
+subject: The fabled Paradise Garden
+tradition: French Gothic marvel-lens manuscript illumination
+caption: >-
+  An outsider legend imagines the Old Man of the Mountain's Paradise Garden;
+  it is not evidence of Nizari practice. Modern illustration in the manner of
+  French Gothic manuscript illumination. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: illustration-story. Original 4:3 landscape book vignette in French
+  Gothic marvel-lens manuscript illumination in the manner of Livre des
+  merveilles, flat mineral colors, gold highlights, fine contours, light even
+  aged parchment. Outsider's fabled Paradise Garden: walled mountain valley
+  orchard, gilded Gothic-imagined pavilions, four distinct conduits flowing with
+  water, wine, milk and honey, musicians and waking youth. Legendary scene, not
+  documentary history. Attached images are style references only: invent a
+  distinct composition. CRITICAL no ornamental marks on cushions, furniture or
+  fabric: use completely plain solid colors without patterns. No letters,
+  writing, pseudo-writing, glyphs, inscriptions, seals, signatures, modern
+  objects or photorealism.
+negative: ornamental marks on cushions, furniture or fabric; letters, writing, pseudo-writing, glyphs, inscriptions, seals, signatures, modern objects, photorealism
+inputs:
+  - file: manuscript/assets/plates/I-8-dry-tree.png
+    role: French Gothic marvel-lens reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-5-caliph-treasure.png
+    role: French Gothic marvel-lens reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified second-round PNG output; 1448 by 1086 pixels.
+review:
+  rounds: First candidate rejected for lettering-like marks on cushion and throne; recorded in materials/plates/drafts/I-8e/.
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Four colored conduits, waking youth, musicians, pavilions and walled orchard present; European Gothic forms are the marvel lens.
+  sacred_figures: None.
+  idiom_and_ground: Gothic illumination on lightly aged parchment.
+  artifact_disclosure: Included in proposed caption; legend and evidential limit identified.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

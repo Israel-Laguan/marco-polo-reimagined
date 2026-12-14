@@ -1,0 +1,27 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. An original 3:4 PORTRAIT French Gothic marvel
+  illumination in the Livre des merveilles manner, flat mineral pigments, delicate
+  dark contours, lightly aged parchment. A fantastic medieval European imagining of
+  Chipangu: an island palace entirely roofed with shining beaten-gold plates and a
+  visible paved court of gold flagstones, surrounded by patterned sea, with a few
+  tiny medieval figures for scale. Gothic imagined architecture, not a claim to show
+  an actual Japanese palace. Marco never visited Japan. Use the three attached project
+  and public-domain images for Gothic illumination style and palette only; create
+  a different composition. No writing, script, manuscript text, banners with marks,
+  calligraphy, seals, red stamps, signatures, modern objects, photography or sacred
+  figures.'
+inputs:
+- file: manuscript/assets/plates/I-5-caliph-treasure.png
+  role: Gothic illumination style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/I-8-dry-tree.png
+  role: Gothic illumination style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: materials/references/ref_I-02_omont1907-pl1-f1r-page.jpg
+  role: Livre des merveilles illumination style, not composition
+  rights: Public domain; Omont 1907 facsimile, Internet Archive gri_33125001125638
+    leaf 36; edit OK per materials/references/README.md
+review: Accepted; see sidecar.

@@ -1,0 +1,22 @@
+# YC Book III chs. 11–15. Modern island reference points from the gazetteer.
+id: A23
+file: A23-lambri-to-seilan
+extent: [76.8, 98.5, 4.0, 18.1]
+graticule: 5
+scale_km: 500
+scale_at: [78, 5.5]
+routes:
+  - vol: III
+    style: stated
+    path: [lambri, necuveran, angamanain, seilan]
+label:
+  lambri: ne
+  necuveran: sw
+  angamanain: se
+  seilan: ne
+text:
+  - {text: "Bay of Bengal", at: [15.25, 86.75], kind: sea}
+  - {text: "Gauenispola · site unresolved", at: [5.2, 91.0]}
+  - {text: "Book: about 150 miles N\nfrom Lambri to the islands", at: [9.7, 90.3]}
+  - {text: "Book: about 1,000 miles\na little S of W to Seilan", at: [11.8, 84.8]}
+legend: {at: upper left, items: [lines, markers]}

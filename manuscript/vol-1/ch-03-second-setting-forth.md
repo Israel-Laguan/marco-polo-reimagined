@@ -8,7 +8,11 @@
 
 Behind locked doors at Viterbo, the cardinals were still stalling over who would wear the papal tiara. Back on the Venice lagoon, Niccolò and Maffeo Polo had waited two years with the Great Kaan’s golden tablet in their chest, and their patience finally snapped. In 1271 they packed for the East again—only this time, a third shadow fell across the dock beside them. Niccolò was bringing Marco, the boy he had found at home at fifteen, now roughly seventeen and old enough to sit a horse across Asia [1].
 
+![The Gothic loggia of the Palazzo dei Papi at Viterbo, built in 1266–67 on the site where the cardinals met in their long conclave of 1268–71.](../assets/field-guide/I-3e-palazzo-dei-papi-papal.jpg){#fig-i-3e width=65%}
+
 First their ship bore them to Acre (Akko), where they sought out Tedaldo Visconti, Archdeacon of Liège—the wise churchman who had urged them to wait for a new Pope two years before. Still no Pontiff sat in Rome, yet Tedaldo was willing to help them discharge at least half of the Great Kaan’s commission. With his leave, the three Polos rode up to Jerusalem to draw oil from the lamp burning at the Holy Sepulchre [2].
+
+![Hanging oil lamps in the Rotunda of the Church of the Holy Sepulchre, Jerusalem. The Crusader rotunda and the pilgrim custom of taking away lamp oil belong to Polo’s era, but the marble Aedicule seen today is an 1810 rebuilding.](../assets/field-guide/I-3a-hanging-oil-lamps-inside.jpg){#fig-i-3a width=65%}
 
 Pause for a second over that small glass flask, because it is the most fragile piece of baggage in the entire book. Pilgrims often carried blessed oil home from Jerusalem, where it was worth a journey in its own right. Here, though, the oil had a far stranger destination: Cublay (Kublai) had asked for it, and nobody at the shrine needed to know that the flask was bound for the far side of the world [3].
 
@@ -23,6 +27,8 @@ On that busy stone mole at Ayas, a Venetian traveller was hardly a ghost from an
 This time, the audience in Acre had the weight of Christendom behind it. Gregory X received the brothers warmly, heard their errand, and drafted his formal reply to the Great Kaan. Instead of the hundred learned doctors Cublay had requested, the Pope appointed two Dominican friars: Niccolò (Nicolas) of Vicenza and William of Tripoli, a scholar who had already written a treatise on Islam and dedicated it to Tedaldo himself [8]. Into their packs went delicate crystal vessels as papal gifts for the emperor, along with extraordinary powers to ordain bishops and grant absolution in the Pope’s stead [9].
 
 All that ecclesiastical pomp lasted barely as far as Ayas. Just as the party stepped ashore, word swept the port that Bundukdar (Baibars), the Mamluk sultan of Egypt, was marching north against Hermenia [10]. The two Dominicans took one look at the panicked harbour, handed their papal credentials and crystal gifts over to the Polos, and hurried straight back aboard ship under the escort of the Master of the Temple [11]. In truth, the great Mamluk sack of Ayas and Sis lay four years in the future, though frontier alarms along the Syrian border were real enough that autumn to send churchmen looking for a safe hull home [12].
+
+![Two Dominican friars entrust their credentials and gifts to the Polos at Layas in 1271. The frontier alarms should not be confused with the 1275 sack of Ayas. *(Modern illustration in the manner of Crusader Acre school manuscript illumination. Not a historical artifact. This edition.)*](../assets/plates/I-3c-the-two-dominican-friars.png){#fig-i-3c width=68%}
 
 Stand on the quay with seventeen-year-old Marco for a moment and watch the friars’ sails shrink toward Cyprus. A churchman turning back can hand his commission cleanly to a superior and sleep in a stone cloister. A merchant going forward has to hire pack-mules from a local broker, bargain in silver or credit for a water-guide, and stop inbound camel-drivers at the city gate to ask whether snow still chokes the mountain passes or raiders are watching the river crossings. In a single afternoon, young Marco had watched an imperial papal embassy shrink back down to three Venetians and their baggage mules.
 
@@ -48,9 +54,13 @@ At the summer capital of Chandu (Shangdu or Kemenfu), the doors of the painted h
 
 First they laid the Pope’s letters and sealed credentials before the throne, and then—intact after thousands of miles of mountain passes—the small glass flask of oil from the Holy Sepulchre. Cublay received both with visible delight. Then his gaze shifted to the young stranger kneeling beside the brothers, for whom no letter had spoken. Who was this? Niccolò stepped forward and spoke the line that launched a legend: *“’tis my son and your liegeman.”* Cublay welcomed the youth into his own household [18].
 
+![A medieval Levantine glass vessel of the twelfth or thirteenth century, the sort of small flask in which pilgrims carried oil from the Holy Land. It illustrates the kind of object the Book describes; it is not the Polos’ flask.](../assets/public-domain/I-3b-medieval-levantine-glass-oil.jpg){#fig-i-3b width=65%}
+
 Hold that frozen moment inside the summer hall before the court clerks rustle back to business. In one breath, a Venetian merchant has discharged a nine-year imperial promise and bound his own son into the personal service of the richest sovereign on earth.
 
 After that, the pace shifts from caravan survival to court schooling. Young Marco learned the manners of the Mongol court, picked up its spoken tongues, and—by the Book’s proud boast—mastered four distinct scripts [19]. Which four alphabets he actually read or wrote is never named, and in a chancellery where imperial decrees and stone gates spoke in ’Phags-pa Mongol, Uighur, Arabic, Persian, Chinese, and Tibetan, there is a vast gulf between conversing at table, recognizing an edict’s seal, and keeping a bilingual clerk at your elbow [20].
+
+![The six-script inscription of 1345 at Juyongguan, the Cloud Platform near Beijing. It is later than Marco’s years at court, so it serves only as a comparison; the Prologue never names which languages and scripts Marco claimed to know.](../assets/public-domain/I-3d-six-script-yuan-imperial.jpg){#fig-i-3d width=65%}
 
 Soon the emperor tested his new retainer on a six-month ride to a distant province—Carajan (Yunnan), in the wild south-west [21]. Six months out and six months back gave a sharp-eyed twenty-something plenty of time to discover what separates an unforgettable envoy from a dull one.
 

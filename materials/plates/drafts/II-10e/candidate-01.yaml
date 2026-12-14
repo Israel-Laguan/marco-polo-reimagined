@@ -1,0 +1,19 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Southern Song academy silk album-leaf
+  painting, Ma Yuan / Xia Gui manner, delicate ink contours and restrained mineral
+  color on lightly aged silk. At a foundling home in Kinsay, two Song-robed clerks
+  arrange completely blank narrow slips on a low desk, with a brush poised but no
+  ink marks; nearby two wet nurses tenderly hold swaddled infants. A modest Song timber
+  interior opens onto a quiet garden. Evoke the account’s recording of birth hours
+  without any text or celestial symbols. No inference of the claimed annual number.
+  Use the attached project image solely for Song painting style, never composition.
+  No writing, calligraphy, characters, inscriptions, symbols, seals, red stamps, signatures,
+  Qing dress, queues, modern objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-10-song-envoys.png
+  role: Southern Song style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

@@ -1,0 +1,29 @@
+# Book I, chs. 1–4; A4 for the reconstructed road; Iranica, Baku i., for oil.
+id: A19
+file: A19-armenia-to-caspian
+extent: [31.4, 52.4, 35.7, 45.3]
+graticule: 5
+scale_km: 300
+scale_at: [32.3, 36.55]
+routes:
+  - vol: I
+    style: inferred
+    path: [ayas, [38.2, 35.6], savast, arzinga, arziron, tauris]
+places: [conia, casaria, arzizi, ararat, derbend, baku]
+label:
+  ayas: se
+  savast: n
+  arzinga: s
+  arziron: n
+  tauris: s
+  conia: e
+  casaria: w
+  arzizi: sw
+  ararat: n
+  derbend: nw
+  baku: {pos: w, text: "Baku (oil region)"}
+text:
+  - {text: Georgiania, at: [42.3, 44.6], kind: region}
+  - {text: Black Sea, at: [43.0, 35.0], kind: sea}
+  - {text: Sea of Ghel, at: [42.0, 50.5], kind: sea}
+legend: {at: upper left, items: [lines, markers]}

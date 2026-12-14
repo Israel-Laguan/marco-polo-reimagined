@@ -1,0 +1,21 @@
+% C19 — Yule–Cordier vol. I, Book I chapters 32–39, directly checked.
+% https://www.gutenberg.org/files/10636/10636-h/10636-h.htm
+% Data: Pamier 12 days; Cotan 8 days in length; Lop desert a month across.
+% Pein: Pelliot's Uzun-tatir and Cordier's Keriya-area alternative, I-10 note 24.
+% Sequence is narrative, not surveyed route; Bolor and Samarcan reported side accounts.
+\path (0,0) -- (11.43,0);
+\node[dg-head] at (0,0.25) {From Badashan toward Lop};
+\node[dg-note,text width=11cm] at (0,0.60) {Narrative order, not to scale or proof of personal travel.};
+\draw[inksoft,line width=0.5pt] (0.35,1.15) -- (0.35,5.75);
+\foreach \y in {1.15,1.80,2.45,3.10,3.75,4.40,5.05,5.75}{\fill[white,draw=ink] (0.35,\y) circle (1.8pt);}
+\def\r#1#2#3{\node[dg-text,anchor=west] at (0.75,#1) {#2}; \node[dg-text,anchor=west] at (5.2,#1) {#3};}
+\r{1.15}{Badashan}{ }
+\r{1.80}{Vocan}{ }
+\r{2.45}{Pamier}{12 days across, in the Book}
+\r{3.10}{Cascar}{ }
+\r{3.75}{Yarcan}{ }
+\r{4.40}{Cotan}{8 days long: province, not stage}
+\r{5.05}{Pein?}{site disputed}
+\r{5.75}{Lop}{desert crossing begins beyond}
+\node[dg-text,anchor=north west,text width=11cm] at (0,6.35) {\textbf{Reported side accounts:} Bolor; Samarcan and the legendary hanging pillar.};
+\node[dg-note,text width=11cm] at (0,7.15) {Pein? has competing identifications: Uzun-tatir (Pelliot) or the Keriya area (Cordier). The Book places water points across the desert beyond Lop.};

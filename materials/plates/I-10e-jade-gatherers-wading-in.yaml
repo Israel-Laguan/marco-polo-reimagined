@@ -1,0 +1,38 @@
+plate: I-10e
+subject: Jade gatherers in the streams of Cotan or Pein
+tradition: Dunhuang and Uyghur mural painting
+caption: >-
+  Jade gatherers search snowmelt streams in the Cotan region; the exact
+  location of Pein is disputed. Modern illustration in the manner of
+  Dunhuang and Uyghur mural painting. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape vignette in Dunhuang /
+  Uyghur Buddhist mural idiom, mineral pigments, soft contours on lightly and
+  evenly aged plaster, no sacred figures. At Cotan or Pein, men in rolled-up
+  oasis tunics stand knee-deep barefoot in a braided glacial snowmelt stream
+  at dawn feeling for smooth white and green nephrite cobbles; on the bank a
+  broker sorts stones beside waiting pack-mules. Attached images are style and
+  palette references only, invent a new composition. No lettering, writing,
+  pseudo-script, inscriptions, seals, signatures, modern objects, photography
+  or heavily flaking plaster.
+negative: sacred figures, lettering, writing, pseudo-script, inscriptions, seals, signatures, modern objects, photography, heavily flaking plaster
+inputs:
+  - file: manuscript/assets/plates/I-11-lop-spirits.png
+    role: Dunhuang mural style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-10-pamier-crossing.png
+    role: landscape and palette reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Gatherers, stream, stones, broker and laden pack animals present; scene is an imagined reconstruction.
+  sacred_figures: None.
+  idiom_and_ground: Mineral mural palette and evenly aged surface.
+  artifact_disclosure: Included in proposed caption; disputed location identified.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.
