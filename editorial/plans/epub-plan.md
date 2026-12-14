@@ -1,6 +1,6 @@
 # EPUB edition plan
 
-**Status:** planning (2026-12-07) · **Spike:** [S-29](spikes/S-29-epub-reader-pilot.md) · **Tasks:** [EPB](tasks/cross/EPB-epub-edition.md)
+**Status:** build steps T1–T3, T5, T6 implemented 2026-12-14; device pilot (S-29) open · **Spike:** [S-29](spikes/S-29-epub-reader-pilot.md) · **Tasks:** [EPB](tasks/cross/EPB-epub-edition.md)
 
 ## Goal
 
@@ -14,7 +14,11 @@ Release a reflowable EPUB 3 of each volume next to the PDF. The EPUB is for read
 
 The PDF stays the edition of record for print and for page citations. The EPUB carries the same text, Notes, figures and *Works cited*, without page numbers.
 
-## Where we are (measured 2026-12-07)
+## Where we are
+
+**Update 2026-12-14.** PR #18 placed about 180 more photos, artifacts and plates and 15 new maps and diagrams. Unconverted, the rasters a volume references weigh 215 MB (I), 237 MB (II) and 144 MB (III). The build now makes small JPEG copies, popup Notes, a stylesheet and a fixed identifier, and checks the size budget: **29.8 MB (I), 33.4 MB (II), 26.7 MB (III)**, 399 / 566 / 477 notes linked, no broken local links. The provisional budget is **40 MB per volume** (the earlier 25 MB was not reachable with 75–95 rasters per volume). Not yet done: a device check (S-29), `epubcheck` (not installed locally; CI runs it in the full image), covers, author metadata.
+
+The table below is the state on 2026-12-07, before the build work.
 
 `tools/build/build.sh epub vol1` already builds an EPUB. It is a preview format from [BLD.T9](tasks/cross/BLD-build-tooling.md), checked for citation parity only.
 
@@ -76,7 +80,7 @@ Either way the filter mirrors `book.lua`'s Notes handling (`is_notes`, marker gl
 ### 4. Validation and release
 
 - `epubcheck` (Debian package `epubcheck`; the CI image already has Java) gates the EPUB build: no errors, and warnings are reviewed.
-- A size budget per volume, failing the build when exceeded. The provisional budget is **≤ 25 MB**, and S-29 sets the final figure.
+- A size budget per volume, failing the build when exceeded. The provisional budget is **≤ 40 MB**, and S-29 sets the final figure.
 - `build_edition.py`: add `epub` next to `pdf` and `txt` in `release_files`, record its SHA-256 in the approval fingerprint, and extend `tests/test_release_delivery.py`.
 - `editorial/PUBLISHING.md` and the release PR template gain one checklist line: the EPUB was opened on one phone reader.
 

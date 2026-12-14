@@ -64,6 +64,16 @@ if [[ $format != latex ]]; then
             options+=(--include-in-header tools/build/parallel-text.html)
         fi
     fi
+    if [[ $format == epub ]]; then
+        # Small JPEG copies of the raster masters; their directory goes first on the resource path.
+        python3 tools/build/epub_images.py "$out/epub-assets" $(printf '%s\n' "${files[@]}" | grep '\.md$')
+        options+=(--resource-path="$out/epub-assets/$(basename "$volume")" --css tools/build/epub.css --toc-depth=2
+                 --lua-filter tools/build/epub.lua)
+        # Same identifier and dates on every build of a volume: readers keep bookmarks across
+        # editions, and a rebuild is byte-identical.
+        options+=(-M "identifier=urn:uuid:$(python3 -c 'import sys, uuid; print(uuid.uuid5(uuid.NAMESPACE_URL, "the-book-of-the-million/" + sys.argv[1]))' "$name")")
+        export SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH:-$(git log -1 --format=%ct 2>/dev/null || echo 315532800)}
+    fi
     writer=$format
     if [[ $format == txt ]]; then
         writer=plain

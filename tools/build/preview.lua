@@ -96,6 +96,14 @@ local function Span(span)
 end
 
 local function Image(img)
+  -- EPUB: epub_images.py writes JPEG copies of the raster masters (same name, .jpg)
+  if FORMAT:match('^epub') then
+    img.src = img.src:gsub('(%.%./assets/.*)%.png$', '%1.jpg')
+    -- the figure keeps the full caption; the alt text is its first sentence
+    local alt = stringify(img.caption)
+    img.caption = pandoc.Inlines(alt:match('^(.-[%.%?!])%s') or alt)
+    return img
+  end
   local assets = os.getenv('BOOK_HTML_ASSETS')
   if FORMAT ~= 'html' or not assets then return nil end
   local src, matches = img.src:gsub('^%.%./assets/', function() return assets .. '/' end)
