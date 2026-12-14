@@ -269,6 +269,7 @@ jobs:
             build/proof-files.json
             build/*.pdf
             build/*.txt
+            build/*.epub
             build/*.pandoc.log
             build/vol*.log
           if-no-files-found: error

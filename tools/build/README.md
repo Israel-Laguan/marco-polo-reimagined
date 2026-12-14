@@ -7,7 +7,7 @@ Run builds from the repo root or invoke the script by its absolute path.
 | `tools/build/build.sh vol1` | Volume I PDF and generated LaTeX in `build/` |
 | `tools/build/build.sh txt vol2` | Volume II UTF-8 text with notes and works cited |
 | `tools/build/build.sh html vol3` | Volume III HTML preview |
-| `tools/build/build.sh epub vol3` | Volume III EPUB preview |
+| `tools/build/build.sh epub vol3` | Volume III EPUB: popup Notes, JPEG copies of the images (`epub_images.py`), `epub.css`; at most 40 MB per volume |
 | `tools/build/build.sh NAME FILE.md...` | A proof of the files in the supplied order |
 | `tools/build/build.sh` | The typographic sample |
 | `tools/build/build.sh media` | Refresh the manuscript’s maps and timelines |

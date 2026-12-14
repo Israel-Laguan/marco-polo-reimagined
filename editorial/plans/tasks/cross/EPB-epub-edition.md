@@ -1,6 +1,6 @@
 # EPB — EPUB edition
 
-**Status:** backlog · **Owner:** — · **Plan doc:** [`epub-plan.md`](../../epub-plan.md)
+**Status:** in progress · **Owner:** — · **Plan doc:** [`epub-plan.md`](../../epub-plan.md)
 
 ## Scope
 
@@ -27,17 +27,17 @@ Out of scope: manuscript changes, Kindle-native formats, store distribution, int
 Drafted here so the scope is visible. T1, T2 and T4 become `ready` only when S-29 closes; T3 can start now.
 
 ### EPB.T1 — Notes as popups
-- **Status:** backlog · **Depends:** S-29
+- **Status:** built 2026-12-14 (variant A; reader check pending in S-29) · **Depends:** S-29
 - **Do:** add `tools/build/epub.lua`, run only for `epub`. Turn body `[n]` into noteref links and the Notes list into footnote asides (or native Notes), following the variant chosen in S-29. Mirror `book.lua`: the `is_notes` detection, the marker glyphs, no links inside the `howto` box. Use per-chapter IDs and add back-links.
 - **Done when:** every `[n]` in all three volumes links to its Note and back; the S-29 reader checklist passes on the target readers; a test in `tests/` builds a fixture chapter and checks the noteref/footnote pairs.
 
 ### EPB.T2 — Derived images and size budget
-- **Status:** backlog · **Depends:** S-29
+- **Status:** done 2026-12-14 · **Depends:** S-29
 - **Do:** add `tools/build/epub_images.py`. Write JPEG copies of the PNG and JPEG masters at the size and quality S-29 chose into `build/epub-assets/`, cached on the source hash, and point the EPUB build's resource path at them. Pass SVGs through, or add PNG fallbacks if S-29 says so. Copy the caption's first sentence into `alt`.
 - **Done when:** every volume is within the budget; no file under `manuscript/assets/` changes; a test checks that the image step doesn't run again when nothing has changed.
 
 ### EPB.T3 — Book shell: metadata, CSS, navigation
-- **Status:** ready · **Depends:** —
+- **Status:** built 2026-12-14 (author metadata open) · **Depends:** —
 - **Do:** EPUB metadata from `edition.json` (title, volume, author line, `en`, version), a checked-in identifier per volume, and `SOURCE_DATE_EPOCH` for the dates. Write `tools/build/epub.css` per `epub-plan.md` § 3 (reader font, theme-safe colours, figure sizing, scrolling tables). Add landmarks for the start of text, *Works cited* and the glossary. Embed a glyph subset only if S-29 calls for one.
 - **Done when:** two builds of the same tree are byte-identical; the OPF carries the full metadata; Vol. I reads correctly in Thorium in light and dark themes.
 
@@ -47,12 +47,12 @@ Drafted here so the scope is visible. T1, T2 and T4 become `ready` only when S-2
 - **Done when:** the three covers can be told apart at library-thumbnail size, and each is credited.
 
 ### EPB.T5 — Validation in CI
-- **Status:** backlog · **Depends:** T1–T3
+- **Status:** built 2026-12-14 (epubcheck runs in the full image only; not run locally) · **Depends:** T1–T3
 - **Do:** add `epubcheck` to `tools/ci/Dockerfile` and `docker/Dockerfile.tex`. Run it and the size budget in the LaTeX checks job whenever manuscript files or `tools/build/` change.
 - **Done when:** CI fails on an epubcheck error or a volume over budget, and passes on `staging`.
 
 ### EPB.T6 — Release packaging and docs
-- **Status:** backlog · **Depends:** T5
+- **Status:** built 2026-12-14 (release-asset list, tests; docs below) · **Depends:** T5
 - **Do:** add `epub` to `release_files` and to the approval fingerprint in `tools/ci/build_edition.py`, and extend `tests/test_release_delivery.py`. Document `build.sh epub` and the release asset in `tools/build/README.md` and `editorial/PUBLISHING.md`, and add the device-read line to the release PR template.
 - **Done when:** a dry-run release package contains `volN.epub` for all three volumes, listed in `SHA256SUMS`, and matches the approved proof on rebuild.
 
@@ -60,3 +60,10 @@ Drafted here so the scope is visible. T1, T2 and T4 become `ready` only when S-2
 - **Status:** backlog · **Depends:** T6
 - **Do:** read one full chapter of each volume, plus all of its front matter, on one phone reader and one e-ink reader, using the S-29 checklist.
 - **Done when:** every checklist item passes or is recorded as a known reader limit in `epub-plan.md`.
+
+## Built 2026-12-14
+
+- `tools/build/epub_images.py` (JPEG ≤ 1,600 px q80, SVG copied, cached on source hash), `epub.lua` (noteref and footnote asides, repo links dropped), `epub.css`, fixed `urn:uuid` per volume, `SOURCE_DATE_EPOCH` from the commit date, `--toc-depth=2`; `preview.lua` sets short alt text and `.png` → `.jpg`.
+- `tools/ci/build_edition.py`: builds the EPUB per volume, fails over 40 MB, runs `epubcheck` when the full image is used; `release_files` and `github_release.py` ship `volN.epub`. The EPUB hash is recorded in the proof file but **not** compared at release, because the EPUB date follows the commit date and differs between the proof and the merge commit.
+- Tests: `tests/test_epub_images.py`, `tests/test_epub_notes.py`; `test_release_delivery.py` expects 11 assets.
+- Open: S-29 device pass, covers (T4), author line, `epubcheck` result, Kindle and Kobo popups, the T7 device read.
