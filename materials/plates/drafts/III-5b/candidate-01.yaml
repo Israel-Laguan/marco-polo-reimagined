@@ -1,0 +1,18 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 thirteenth-century Chola temple
+  mural manner, flat ochre, red, green and black mineral pigments with fine outlines
+  on lightly aged plaster. At the Maabar shore Tamil grooms lead two fine Arabian
+  horses ashore from a small Gulf sewn-plank horse boat; another groom offers a bowl
+  of cooked rice to a landed horse. Show simple Indian Ocean rigging and shoreline,
+  period South Indian dress. No European ships. Do not depict or imply an organized
+  farrier blockade. Use the attached project plate for Chola mural style only, never
+  copy composition. No writing, script, inscriptions, seals, stamps, signatures, deities,
+  sacred figures, crowns, halos, heavy damage, modern objects, photography or 3D rendering.'
+inputs:
+- file: manuscript/assets/plates/III-5-pearl-divers.png
+  role: Chola mural style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

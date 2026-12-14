@@ -1,0 +1,20 @@
+% C20 — Book II, chapters 56–59, especially 57 n. 2 and 59 n. 6.
+% https://www.gutenberg.org/files/12410/12410-h/12410-h.htm
+% Source data: Bangala–Caugigu 30; Caugigu–Anin 25 Ramusio / 15 French and other texts
+% except Ramusio (per Yule); Anin–Coloman 8; Coloman–Fungul 12; Fungul–Sindafu 12.
+% 87 = Yule's sum with 25; 77 = editorial sum with 15. Stages not a verified journey.
+\path (0,0) -- (11.43,0);
+\node[dg-head] at (0,0.25) {From Bangala to Sindafu: the Book's stages};
+\node[dg-note,text width=11cm] at (0,0.60) {Not to scale; sequence and durations are textual claims, not a surveyed route.};
+\def\row#1#2#3{\node[dg-text,anchor=west] at (0.25,#1) {#2}; \node[dg-text,anchor=west] at (5.0,#1) {#3};}
+\draw[inksoft,line width=0.5pt] (0.35,1.45) -- (0.35,6.45);
+\foreach \y in {1.45,2.45,3.45,4.45,5.45,6.45}{\fill[white,draw=ink] (0.35,\y) circle (2.0pt);}
+\row{1.45}{\hspace{0.4cm}Bangala}{30 days to Caugigu}
+\row{2.45}{\hspace{0.4cm}Caugigu?}{25 days to Anin: Ramusio}
+\node[dg-text,anchor=west] at (5.0,2.82) {15 days: French and other texts*};
+\row{3.45}{\hspace{0.4cm}Anin?}{8 days to Coloman}
+\row{4.45}{\hspace{0.4cm}Coloman?}{12 river days to Fungul}
+\row{5.45}{\hspace{0.4cm}Fungul? (in Cuiju?)}{12 river days to Sindafu}
+\row{6.45}{\hspace{0.4cm}Sindafu}{ }
+\node[dg-text,anchor=north west,text width=11cm] at (0,7.02) {\textbf{Totals:} 87 days with 25 (Yule adopts); 77 with 15 (editorial arithmetic).};
+\node[dg-note,text width=11cm] at (0,7.62) {* Yule says all French manuscripts and other texts except Ramusio. Question marks mark disputed identifications; no personal travel is inferred.};

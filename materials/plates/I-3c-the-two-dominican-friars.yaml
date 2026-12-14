@@ -1,0 +1,45 @@
+plate: I-3c
+subject: The Dominican friars turn back at Layas
+tradition: Crusader Acre school manuscript illumination
+caption: >-
+  Two Dominican friars entrust their credentials and gifts to the Polos at
+  Layas in 1271. The frontier alarms should not be confused with the 1275
+  sack of Ayas. Modern illustration in the manner of Crusader Acre school
+  manuscript illumination. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Original 3:4 portrait miniature in the Crusader
+  Acre school, Arsenal Bible c.1250s: clear contours, bright mineral pigments
+  and light even parchment aging. At the port of Layas in 1271, two Dominican
+  friars in black-and-white habits hand closed papal letters and rock-crystal
+  vessels to three Venetian merchant travelers on a stone quay; Templars in
+  white mantles with red crosses stand by and pack-mules wait, a harbour behind.
+  Marco, c.17: slim, dark-haired, dark-eyed, beardless, youngest of three Latins;
+  knee-length merchant tunic, hooded travelling cloak, hose, low boots, felt hat
+  or coif and belt purse. Niccolò: broad, heavy-set, greying beard, longer robe,
+  speaking and receiving letters and flask of oil. Maffeo: leaner and taller,
+  long dark beard going grey, carries gear, beside or behind Niccolò. No paiza
+  on Marco before 1275. No crowns, knightly sword belts, Renaissance dress,
+  women or children. Treat attached images solely as style and harbour
+  references; make a new composition. No writing, inscriptions, letters visible
+  on papers, seals, signatures, modern objects or photographic realism.
+negative: writing, inscriptions, visible letters, seals, signatures, modern objects, photographic realism, crowns, knightly sword belts, Renaissance dress, paiza on Marco, women or children
+inputs:
+  - file: manuscript/assets/plates/I-4-layas-quay.png
+    role: harbour style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: materials/references/ref_I-04_cocharelli-bl-add27695-f5r-harbour-galleys-roundships.jpg
+    role: harbour and roundships reference
+    rights: British Library Add MS 27695 f. 5r; public domain in most countries outside the UK; edit OK outside UK
+processing: Copied unmodified PNG output; 1086 by 1448 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed in visual review.
+  period_and_scene: Two friars, three travelers, Templars, vessels and pack animals visible. Niccolò's ornate robe is an imaginative treatment and merits historical review.
+  sacred_figures: None.
+  idiom_and_ground: Gothic manuscript palette and lightly aged parchment.
+  artifact_disclosure: Included in proposed caption; 1275 sack excluded.
+  print: 1086 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

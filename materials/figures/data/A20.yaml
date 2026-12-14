@@ -1,0 +1,32 @@
+# YC Book II chs. 71–76, especially ch. 75 note 5. Regional detail of A12.
+id: A20
+file: A20-yangzi-to-qiantang
+extent: [118.65, 121.8, 29.93, 32.78]
+graticule: 1
+scale_km: 50
+scale_at: [120.85, 30.12]
+river_rank: 3
+routes:
+  - vol: II
+    style: stated
+    path: [yanju, sinju-2, caiju, chinghianfu, chinginju, suju]
+  - vol: II
+    style: inferred # YC ch. 75 n. 5 identifies a possible link via Wujiang and Jiaxing.
+    path: [suju, vughin, changan, kinsay]
+  - vol: II
+    style: reported # Yule treats the Huzhou candidate as a possible digression.
+    path: [suju, vuju-1]
+label:
+  yanju: ne
+  sinju-2: w
+  caiju: ne
+  chinghianfu: se
+  chinginju: ne
+  suju: ne
+  vuju-1: w
+  vughin: {pos: se, dispute: true}
+  changan: e
+  kinsay: w
+text:
+  - {text: "Sinju: southeast in the Book,\nsouthwest on the map", at: [31.77, 119.23]}
+legend: {at: upper right, items: [lines]}

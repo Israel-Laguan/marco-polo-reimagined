@@ -8,9 +8,13 @@
 
 At Etzina (Khara-Khoto), twelve days north of Campichu (Zhangye), every conversation at the gate begins with rations. Stocked with camels, cattle, and fine sakers and lanners for hawking [1], the oasis is the last trading counter before forty days of northern emptiness. In summer, a caravan might spot scattered camps. In winter, with the cold biting down and wild asses sheltering in thin woods, anyone promising you a hot meal along the track would have plenty to answer for [2]. Every sack of flour and dried meat must be lashed to your camels before the oasis gate closes behind you.
 
+![Mud-brick walls and stupas at the ruins of Khara-Khoto in Inner Mongolia, the Etzina of the Book.](../assets/field-guide/I-12a-desert-fortress-ruins-and.jpg){#fig-i-12a width=65%}
+
 See [the map of the desert and Tangut road, I-11](ch-11-lop-tangut.md#map-of-the-desert-and-tangut-road).
 
 At the far side of that waste stands Caracoron (Karakorum), the first city the Tartars held after riding out of their native pastures in the Book’s telling [3]. An earthen rampart rings the town for want of stone, guarding a citadel and a governor’s palace [4]. Earlier Franciscan envoys knew its foreign merchant quarters and the famous mechanical silver tree pouring drinks at court. Modern excavations have shown the great hall in the south-west was a Buddhist temple, leaving open whether Marco ever saw the city himself [5].
+
+![The Orkhon Valley steppe and a thirteenth-century granite tortoise at Karakorum. The Great Hall excavated there was a Buddhist temple, not Ögedei’s palace, and Marco’s visit to the city is unproven.](../assets/field-guide/I-12b-orkhon-valley-steppe-and.jpg){#fig-i-12b width=65%}
 
 To explain how the Tartars won that capital, the Book rides back out onto the grass. Once, it recalls, their clans paid a tenth of their beasts and goods to a lord called Unc Can (Toghrul)—known across Europe as Prester John, the fabled Christian king of the East [6]. Growing uneasy at their numbers, Unc Can tried to scatter them across his lands. Instead, they drifted north across the desert and cut off his tribute altogether [7].
 
@@ -29,6 +33,8 @@ Even in death, a Great Kaan keeps moving. Every ruler is carried to a mountain c
 ---
 
 Step away from the funeral road and watch a living steppe camp on the move. Households shift between winter valleys and summer grass, carrying their round houses of wooden rods wrapped in felt. When struck, they leave no wall behind; when pitched again, their doors always face south [18]. A stranger seeking a camp soon learns not to ask how many miles lie to last month’s site. You ask where the grass is green today, and how long the herds will linger before the wagons roll again.
+
+![A Mongol camp travels with felt dwellings and covered wagons. The wagon forms are conjectural reconstructions from written accounts. *(Modern illustration in the manner of Ilkhanid Persian manuscript painting. Not a historical artifact. This edition.)*](../assets/plates/I-12c-mongol-steppe-camp-on.png){#fig-i-12c width=68%}
 
 Black-felt wagons roll behind teams of oxen or camels, keeping women and children dry under rain and snow [19]. Meanwhile, the women handle all buying and selling so the men can hunt and drill for war [20]. Moving day is a market calculation as well as a march: someone has to know what hides or wool will fetch at the next crossroads.
 
@@ -54,9 +60,15 @@ North of Caracoron, the Book glances toward Bargu (the Lake Baikal region), wher
 
 Back at Campichu, the road strikes east to Erguiul (the Liangzhou region) with a south-east spur to Sinju (Xining). Here sturdy highland yaks out-pull lowland oxen at the plough; herders cross them with domestic cows, and Marco even carried white yak-hair home to Venice [37], [38]. From the same hills comes musk, prized by every apothecary: a small, hornless deer with sharp fangs whose belly-sac yields the scent—mistaken in the Book for congealed blood. Marco also brought its dried head and feet back to Venice so sceptical neighbours could count the teeth themselves [39], [40].
 
+![A musk deer (*Moschus*) showing its long upper canine tusks. Polo takes the scent pod for congealed blood and counts four tusks instead of two; the trophy he is said to have brought to Venice is Ramusio-only.](../assets/field-guide/I-12e-hornless-musk-deer-moschus.jpg){#fig-i-12e width=65%}
+
+![A shaggy domestic yak on the Qinghai–Gansu plateau. The story that Marco brought white yak-hair back to Venice is found only in Ramusio.](../assets/field-guide/I-12d-shaggy-highland-yak-bos.jpg){#fig-i-12d width=65%}
+
 Imagine a Venetian neighbour standing in Marco’s courtyard back home, turning a shaggy white yak-tail and a dried deer’s jawbone over in his hands. Words on parchment can be doubted over dinner, yet a tangible trophy pulled out of a sea-chest forces even a sceptic to lean closer and ask where on earth such beasts grazed.
 
 Eastward from Erguiul lies Egrigaia (the Ningxia region), where white camels yield snow-white camlets woven for distant buyers [41]. Farther east still, Tenduc offers dyed camlets and azure stone [42] under King George (Körgüz of the Önggüd), a Christian vassal styled a descendant of Prester John and wedded to imperial princesses [43]. Outside the Book, a 1305 missionary letter from Cathay confirms a real Prince George who embraced the Latin rite and built a church—fixing the man far more firmly than anyone has fixed the town of Tenduc [44].
+
+![A Church of the East (Nestorian) tombstone of the Önggüd, carved with a cross on a lotus, from Inner Mongolia and dated to the thirteenth or fourteenth century. It shows the Christian world of Körgüz, the “King George” of the Book.](../assets/public-domain/I-12f-yuan-era-church-of.jpg){#fig-i-12f width=65%}
 
 Past *Argons*—sharp mixed-ancestry traders—and a nod to Gog and Magog [45], the road enters weaving towns turning out gold-and-silk *nasich* and *naques* as familiar locally as woollens in Venice [46]. At Sindachu (Xuandezhou), smiths arm the Kaan’s troops, while nearby Ydifu hides a silver mine and rich hunting grounds [47]. A merchant passing through swaps silver-mine gossip for cloth prices without climbing a single ridge, tracking every craft and metal seam within reach of the capital.
 

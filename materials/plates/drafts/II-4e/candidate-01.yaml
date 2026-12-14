@@ -1,0 +1,24 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan court hunting painting, delicate
+  ink and mineral colours on lightly aged silk, an original composition. At a thirteenth-century
+  Mongol hunting encampment beside a marsh, a pair of Toscaol falcon-watchers in Mongol
+  robes look up to follow a falcon, one holding a small falcon hood and whistle. Nearby
+  a Bularguchi lost-property keeper stands beneath a very high completely blank cloth
+  banner on a pole. In the distance a few straight-poled Mongol felt gers with low
+  crowns, and marsh grasses. No emperor. The actual location of Cachar Modun is uncertain.
+  Use first attached image for Yuan painting style and Mongol hunting dress, second
+  for court style, never copy composition. No lettering, script, symbols, inscriptions,
+  seals, red stamps, signatures, bent-pole Turkic yurts, Qing queues, Ming/Qing dress,
+  modern objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/public-domain/II-04_npm-liu-guandao-hunt.jpg
+  role: Yuan hunting style and dress, not composition
+  rights: National Palace Museum, Liu Guandao, Khubilai Khan Hunting; CC BY 4.0 as
+    listed in master prompt
+- file: manuscript/assets/plates/I-13-mares-milk-libation.png
+  role: Yuan court style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

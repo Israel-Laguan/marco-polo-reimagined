@@ -12,6 +12,8 @@ In Sapurgan, watch what cooks do with a melon. A knife circles the rind, peeling
 
 Beyond Sapurgan rises Balc (Balkh), its shattered marble palaces still hinting at the splendour Mongol armies broke when they swept through [3]. Generations later, travellers walking among those fallen mosques and colleges would still trace bright paint clinging to the broken plaster [4]. Local storytellers pointed out a prouder boast: here, they swore, Alexander married Darius’s daughter [5]. A royal wedding in a tale keeps a city’s name shining long after its bazaar roofs have caved in and its streets have emptied.
 
+![The ruins of the ninth-century Noh Gumbad Mosque at Balkh, Afghanistan. These are genuine remains from before the Mongol destruction of 1220.](../assets/field-guide/I-9a-pre-mongol-brick-ruins.jpg){#fig-i-9a width=65%}
+
 Here the Book draws the frontier between Persia and the Tartars of the Levant. Eastward it drops a single place-name, Dogana—likely a copyist’s tangle from the next town [6]—before warning riders to pack twelve days of rations across country emptied by raiders into the hills [7], with lions prowling the river-scrub along the approach [8]. Between Sapurgan’s dried melons, Balc’s broken marble, and twelve days of packed bread, the road teaches you in three stages how swiftly a landscape shifts from feast to ruin.
 
 ### Map of the highlands and Tarim
@@ -28,11 +30,15 @@ The kings of Badashan also claim Alexander’s bloodline, tracing their house to
 
 Look up into the cliffs of Mount Syghinan, where miners tunnel for red stones the way other men dig for silver: balas rubies, known to modern mineralogists as spinels [15]. In the Book, the king guards the entire output under strict monopoly, issuing gems only as royal gifts, tribute, or controlled sales; any subject who digs for himself forfeits life and goods. The explanation sounds straight out of a Venetian counting-house: flood the market, and the price collapses [16]. Picture a king weighing what gift to send a dangerous neighbour. Bales of silk eat up pack-mules and can be bought in any bazaar; a single red stone travels in one courier’s palm and comes from nowhere else on earth.
 
+![A conjectural study of red spinel crystals in Badakhshan marble, the stone historically called balas ruby. *(Modern illustration in the manner of Ilkhanid Persian manuscript painting. Not a historical artifact. This edition.)*](../assets/plates/I-9b-natural-badakhshan-red-spinel.png){#fig-i-9b width=68%}
+
 Pause beside that mine mouth for a moment, because it is one of the sharpest economic lessons in the Book. Most medieval chroniclers treat precious gems as gifts of fortune or magic talismans. A Venetian merchant looks straight past the sparkle at the supply chain: restrict the digging, control the exports, and a mountain of red spinel keeps its value across every bazaar from Badashan to Venice.
 
 ![A balas-ruby mine in Badakhshan, imagined from Polo’s account. Balas rubies are spinels. The mining operation and clothing are conjectural. *(Modern illustration in the manner of Ilkhanid manuscript painting. Not a historical artifact. This edition.)*](../assets/plates/I-9-balas-mines.png){#fig-i-9-balas-mines}
 
 A second mountain yields veins of blue like ore—the finest lapis lazuli in the world [17]. A painter grinding ultramarine in a European workshop rarely pictures the pickaxe work in these freezing cliffs, where miners chip blue stone by lamplight beside silver veins and carry it down narrow tracks while winter cold waits on the pass. Think of the blue robes of the Virgin in an Italian fresco: the pigment that lit up a church wall in Padua or Florence began in a freezing Badashan gallery half a world away.
+
+![Raw Badakhshan lapis lazuli with flecks of pyrite, beside ground ultramarine pigment. The Book’s “azure” is the pigment ground from this stone.](../assets/public-domain/I-9c-raw-sar-e-sang.jpg){#fig-i-9c width=65%}
 
 Unshod horses gallop across these rocky tracks without splitting a hoof, tearing downhill at a pace no lowland charger could survive [18]. Local lore tells of a royal breed marked on the forehead and descended from Bucephalus. When the king coveted the stud and killed their owner for refusing to sell, the widow destroyed every horse in the stable [19]. The finest bloodline in the kingdom became priceless the moment nobody was left to breed or sell it—a grim reminder that even a king’s greed cannot command what a defiant household chooses to erase.
 
@@ -48,7 +54,11 @@ Ten days south of Badashan lies the warm country of Pashai (the Pashai country, 
 
 Seven days farther toward India rises Keshimur (Kashmir), a temperate, forested realm guarded by narrow passes under its own independent ruler [26]. Its masters, rumour claims, can make temple idols speak and call down storms at will, leading the Book to call the valley the fountainhead of all idolatry [27]. Such was the reputation that travelled ahead of the valley long before any European walked its streets or heard a local monk explain his faith. Behind those tales of storm-calling priests stood a real Himalayan crossroads of monasteries, manuscripts, and mountain trade routes linking India to the Tibetan plateau.
 
+![Wall paintings at Alchi Monastery in Ladakh, in the Kashmiri Buddhist style of the eleventh to thirteenth centuries. They show the monastic world behind the Book’s secondhand tales of sorcery.](../assets/field-guide/I-9e-kashmiri-style-western-himalayan.jpg){#fig-i-9e width=65%}
+
 Monasteries and hermits dot the Kashmiri hills, keeping strict vows of abstinence [28]—though devout locals who refuse to slaughter an animal still eat meat if a Muslim butcher wields the knife [29], the kind of practical market workaround a curious visitor spots at once. Better still for a Mediterranean merchant is one golden ledger fact: Keshimur pays handsomely for red coral [30]. Give a trader that single tip, and he remembers the name long after the talking idols fade.
+
+![Raw branches of Mediterranean red coral (*Corallium rubrum*), the light export the Book says was prized in Kashmir and beyond.](../assets/public-domain/I-9d-raw-mediterranean-red-coral.jpg){#fig-i-9d width=65%}
 
 Think of what coral meant to a Venetian merchant listening to this chapter. Mediterranean divers hauled red coral branches out of warm shallow seas off Naples, Sicily, and North Africa. A trader could pack a whole fortune of polished coral beads into a single leather saddle-pouch, carry it safely across Persia and the Afghan passes, and trade it in Keshimur or Tebet (Tibet) for silver, musk, or spices. Two distant highlands suddenly belong in the same account book, united by lightweight red beads that cross half a continent without spoiling. Notice how the Book’s eye shifts scale across these valleys: from a royal monopoly over one ruby cliff in Badashan to a handful of red beads traded across two mountain kingdoms.
 

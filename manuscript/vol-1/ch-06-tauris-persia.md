@@ -8,6 +8,8 @@
 
 The silk and gold cloth of Baudas (Baghdad) turns up again under the vaulted skylights of Tauris (Tabriz)—and it has glittering company. Hold a ruby or a pearl up where the street-light cuts through the bazaar dust, and you see why Genoese and Latin merchants rode this far inland to trade alongside goods hauled up from India, Baudas, and Cremesor (the Persian Gulf coastlands) [1]. By 1280 Genoese factors were already well established in the city, drawn by the crossroads where Indian Ocean sea-lanes met the Anatolian caravan highways—though exactly when young Marco himself first walked these alleys remains an open question [2]. What a merchant cares about first is simple: Tauris puts a silk-weaver within arm’s reach of a Gulf spice-factor and a Latin buyer with silver in his purse. A gemstone lets you carry a fortune inside your belt without hiring another packhorse—provided you know a true stone from glass when a dealer lays it in your palm.
 
+![A hall in the Tabriz bazaar. Its surviving fabric was rebuilt after the 1780 earthquake, centuries after Polo’s account. Photo: Fabien Dany / www.fabiendany.com.](../assets/field-guide/I-6a-vaulted-brick-domes-and.jpg){#fig-i-6a width=65%}
+
 See [the map of the outbound road, I-3](ch-03-second-setting-forth.md#map-of-the-outbound-road).
 
 Tauris actually stands in Azerbaijan, yet the Book places it inside Yrac (Iraq)—a geographical slip born from hearing the Mongol sovereign of Persia styled the lord of Iraq, so that a royal title drifted onto the capital itself [3].
@@ -32,7 +34,11 @@ Here the people tell a tale worth every mile of the ride. Long ago, three kings 
 
 The child accepts all three gifts and hands them a closed box in return. Days later, curiosity wins out and they pry the lid open. Inside lies a stone—meant to sign them to keep their new faith as firm as rock. Missing the point entirely, they toss it down a well, and straightway fire drops from heaven into the water after it [13]. Picture three crowned kings peering over a well-lip: no retrieving the stone, yet they have been handed a living flame to carry home, provided they never let it die.
 
-It is a dazzling piece of storytelling—half Christian Epiphany, half Persian fire-temple legend. Where the townsfolk of Saba gave Marco three silent graves and a shrug, the keepers down the road handed him a complete origin story for why their altars never went cold. They bore that fire home and enshrined it in a rich church; if it ever goes out, riders travel up to ten days to fetch a fresh spark from co-religionists [14]. The castle claims one king’s grave, Saba a second, and Avah (Āvah) the third [15]—even though all three bodies had just been tucked under one roof at Saba. Listen from the priest tending the altar and you hear where his flame came from; listen from the Feast of the Epiphany and you recognize the gifts, two traditions braided together along the caravan road [16].
+![In a syncretic legend the three Magi see fire descend into a well. The story combines Epiphany with Zoroastrian fire lore. *(Modern illustration in the manner of Ilkhanid Persian manuscript painting. Not a historical artifact. This edition.)*](../assets/plates/I-6b-the-three-magi-peer.png){#fig-i-6b width=68%}
+
+It is a dazzling piece of storytelling—half Christian Epiphany, half Persian fire-temple legend. Where the townsfolk of Saba gave Marco three silent graves and a shrug, the keepers down the road handed him a complete origin story for why their altars never went cold. They bore that fire home and enshrined it in a rich church; if it ever goes out, riders travel up to ten days to fetch a fresh spark from co-religionists [14]. The castle’s people say that one king was of Saba, another of Avah (Āvah), and the third of the castle itself [15]. The Book places all three tombs together at Saba. Listen from the priest tending the altar and you hear where his flame came from; listen from the Feast of the Epiphany and you recognize the gifts, two traditions braided together along the caravan road [16].
+
+![The Magi in the Book: the tombs at Saba, the castle’s legend, and the places associated with the three kings. The castle’s site is unknown; the claims are not independently established. Schematic: this edition, after Yule–Cordier, Book I, chapters 13–14.](../assets/diagrams/C18-magi-at-saba.svg){#fig-c18}
 
 ---
 
@@ -46,11 +52,17 @@ Those horses march south in strings to Kisi (Kish) and Hormos (Old Hormuz, calle
 
 Merchants here ride armed. Despite Mongol rule, homicides happen daily along the highways and unguarded caravans are cut to pieces [22]. Yet step inside the walled towns along that same road and you find weavers turning out silk and cloth of gold beside abundant cotton, grain, fruit, and wine [23]. Someone sleeping beside cargo bales with one hand on his sword sees a harsher Persia than the factor dining inside the bazaar. That double vision—wealth inside the city gate, sudden danger outside it—is the rhythm of every Persian stage in the Book, where a caravan master counts his guards as carefully as his silver coins.
 
+![A Kashan lustre wall tile with a couple, dated 1266, shows patterned dress from Ilkhanid Iran.](../assets/public-domain/I-6d-dated-1266-kashan-lustre.jpg){#fig-i-6d width=65%}
+
 Even the wine comes with a dinner-table riddle. How do Muslim hosts drink it when their law forbids it? Boil the grape juice down, locals explain, until it thickens, changes taste, and earns a new name [24]. Imagine a Venetian used to wine at every meal staring into a dark, sweet cup beside his bread and asking how his host squared it with the law—only to hear the kind of practical workaround Marco loved to jot down. A host may well pour you a cup of boiled must in a shaded courtyard, even if taking one city’s custom for all of Persia steps ahead of the evidence.
 
 ---
 
 At Yasdi (Yazd), ask for a silk that carries the city’s own name—*Yasdi*—which merchants pack onto camels and ship far abroad [25]. Beyond the walls, seven days across a level plain offer only three roofed halts for the night. There is sport along the way: picture a rider slipping the hood off his hawk for a quick flight after partridges and quail while wild asses bound through the scrub [26] and dates hang from the palms [27]. A caravan master riding out of Yasdi learns to time every day’s march between those three lonely caravanserais, keeping his hawks fed and his camel-strings tight before dusk settles over the gravel.
+
+![Asiatic wild asses in the Negev, Israel, shown for comparison with the wild asses of Polo’s Persian route.](../assets/field-guide/I-6c-asiatic-wild-asses-negev.jpg){#fig-i-6c width=65%}
+
+![The interior of Zein-o-Din caravanserai near Yazd, a sixteenth-century building shown as a later comparison for the road’s lodging places.](../assets/field-guide/I-6e-desert-brick-caravanserai-on.jpg){#fig-i-6e width=65%}
 
 Before leaving the plain of Yasdi, look back once at those three lonely halts. Seven days across open gravel teaches a caravan master to ride with a hawk on his wrist for sport and a blade at his hip, because the finest brocade in Persia still has to cross empty scrub between one walled market and the next. Every mile of that road reminds a merchant that luxury cloth only reaches a European hall when armed riders bring it safely across the dust.
 
@@ -88,7 +100,7 @@ At the end of the seventh day, carry that Yasdi silk through the gates of Kerman
 
 [14] ~ The Book describes how people keep and renew the fire. Its description of worship in the story is distinct from what the comparisons establish about Zoroastrian practice [@yc, 1.14 n. 2].
 
-[15] ~ The local version assigns each king to a place. Abbott’s later report places Avah about sixteen miles south-south-east of Saba, though he took a bearing without visiting it [@yc, 1.14 n. 3].
+[15] ~ The castle’s account associates each king with a place; it does not assign a grave to each place. Abbott’s later report places Avah about sixteen miles south-south-east of Saba, though he took a bearing without visiting it [@yc, 1.14 n. 3].
 
 [16] ? Yule compares the treatment of the gifts in the Latin tradition and traditions of a sacred fire, including the account in Ammianus. Their recurrence gives scope for comparison and leaves the sources of the tale Polo tells open [@yc, 1.13 n. 2; @yc, 1.14 nn. 1–3].
 

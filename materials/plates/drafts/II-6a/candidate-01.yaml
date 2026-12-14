@@ -1,0 +1,23 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Yuan literati landscape and jiehua handscroll
+  in ink and subtle mineral colour on lightly aged silk, very wide landscape framing,
+  approximately 2:1. The roofed market bridge of Sindafu (Chengdu): a long timber-roofed
+  bridge carried on stone piers spans a busy river, its open shop stalls displaying
+  bolts of silk; carpenters open wooden stalls in the morning, a customs booth stands
+  on the bridge, and barges pass underneath. One continuous composition, no duplicated
+  panels. Yuan-period timber roofs and dress. No asserted half-mile scale. Use both
+  attached illustrations only for landscape and bridge style, not compositions. All
+  stalls and surfaces completely blank: no text, calligraphy, shop signs, inscriptions,
+  seals, stamps or signatures. No Qing roofs, queues, modern objects, photography
+  or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-6-pulisanghin-bridge.png
+  role: bridge style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-12-kiang-trackers.png
+  role: Yuan landscape style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

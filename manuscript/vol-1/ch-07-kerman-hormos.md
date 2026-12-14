@@ -10,6 +10,8 @@ The silk from Yasdi (Yazd) has seven days of plain behind it when the gates of K
 
 Once, Kerman obeyed its own hereditary prince; after the Mongol conquest, the sovereign sent governors from court [2]. Smiths and embroiderers below care far less who holds the citadel, provided buyers keep riding through the gates. Up in the mountains, miners dig veins of turquoise [3] and smelt steel called *ondanique*, prized across Europe for sword-blades and gleaming mirrors [4]. Higher still, falconers trap a hawk smaller than a peregrine, red across the neck and breast, so swift that no quarry in the sky can outfly it [5].
 
+![Persian turquoise in its rock matrix. The Book places turquoise in the mountains near Kerman without naming a mine, and *ondanique* comes from *hundwānī*, “Indian steel”; the exact mine is unlocated.](../assets/public-domain/I-7a-persian-turquoise-in-rock.jpg){#fig-i-7a width=65%}
+
 Watch how the Book’s gaze sweeps from a needle in a back-street room to an *ondanique* blade in a nobleman’s belt, and from a turquoise vein in the cliff to a red-breasted falcon stooping over the crags. Kerman is an inventory of everything a Persian lord buys for his hall and his hunt.
 
 Pause inside that armourer’s alley for a heartbeat to hear the ring of hammers. A European knight knows Damascus blades and Toledo steel; here, a Persian smith beats *ondanique* iron until its surface flashes like dark water. A merchant buying mirrors and sabres in Kerman is not merely shopping for curiosities. He is stocking wares that will fetch twice their weight in silver at every court between here and the Mediterranean, provided he can pack them dry against rust across the passes.
@@ -22,7 +24,11 @@ Think of what that forty-eight-hour plunge feels like to a muleteer leading load
 
 At Camadi (Qamādin, near Jiroft), repeated raids have battered what was once a thriving market town on the edge of the hot plain of Reobarles (Rudbar) [7]. Dates and pistachios thrive beside a fruit the Book calls the apple of Paradise [8]. Turtledoves flutter unmolested through the orchards because locals consider them unfit to eat [9], while red-beaked, red-legged francolins strut through the scrub—a country rich in birds and cattle, if you can keep them out of raiders’ hands.
 
+![A black francolin, a game bird of the scrub country of southern Iran of the kind the Book describes near Camadi.](../assets/field-guide/I-7c-black-francolin-francolinus-francolinus.jpg){#fig-i-7c width=65%}
+
 Here stands a white humped ox waiting for its pack. It kneels like a camel while the driver hoists bales over its hump, then rises smoothly to its feet [10]. Beside the cattle graze sheep as big as asses, dragging fat tails weighing thirty pounds [11]—carrying their own cooking grease and lamp-tallow right behind them on the hoof. Stand beside a shepherd’s pen on the plain of Reobarles and you see why a traveller remembers the livestock: cattle that kneel like camels save half a morning’s labour when loading heavy bales, and fat-tailed sheep carry their own kitchen lard into camp.
+
+![A fat-tailed sheep of the Iranian highlands. Such breeds are real, but the Book’s thirty-pound tail describes an extreme specimen.](../assets/field-guide/I-7b-persian-fat-tailed-sheep.jpg){#fig-i-7b width=65%}
 
 Now climb a mud village wall and scan the plain. That earthen rampart is high enough to be worth spurring for. The bands known as Caraonas (Qaraunas) sweep across open country, sometimes ten thousand strong, bringing a darkness so thick a rider loses sight of the comrade at his elbow. The Book blames sorcery; anyone caught outside the walls is killed or carried off for ransom or sale [12]. A desert dust-storm needs no magic to hide a troop of horse, and it explains why merchants listen so nervously for hooves pounding toward the gate.
 
@@ -40,6 +46,8 @@ At table, a visitor sits down to salt tuna, onions, and dates. Locals save meat 
 
 Down at the harbour, a shipwright twists cord from coconut husks, beaten fine and spun until it looks like horsehair. The hull planks are stitched together with this twine and wooden pins—not a single iron nail in sight—then rubbed with fish oil to seal the seams [20]. Salt water leaves the cord sound, yet a Venetian raised on oak and iron nails eyes those stitches nervously whenever a gale blows up, dismissing the craft as *"wretched affairs"* in the epigraph above.
 
+![Hull planking stitched together with coconut-fibre cord, the Indian Ocean sewn-plank tradition the Book describes at Hormos. This is a modern reconstruction or later vessel, not a thirteenth-century ship.](../assets/public-domain/I-7d-coir-stitched-wooden-hull.jpg){#fig-i-7d width=65%}
+
 Peer down into the hold before the cargo is stowed. Above those stitched planks rise a single mast, a single sail, and one rudder, with no proper deck at all. Bales go in the bottom, hides go over the bales, and the prize Persian horses bound for India stand on top, exposed to salt spray and sun [21]. Were you buying a passage, you would ask as many questions about those stamping hooves above the spices as about the coconut-husk stitches holding the hull together.
 
 Yet step back and weigh the Venetian’s fear against the Indian Ocean’s reality. Oak planks fastened with iron nails rot and snap when coral reefs scrape a keel in shallow straits, whereas coconut twine flexes with the swell and lasts for years in warm salt water. Those stitched hulls carried horses, pearls, and spices across the Indian Sea for centuries before European carracks ever rounded the Cape. Polo’s nervousness is simply the instinct of a lagoon sailor raised on caulked oak and iron spikes, staring at a ship built for a different ocean and a different carpenter’s craft.
@@ -47,6 +55,8 @@ Yet step back and weigh the Venetian’s fear against the Indian Ocean’s reali
 ![Diagram C13. A hypothetical sewn-plank ship with a hide-covered hold and horses, after Polo’s description. The hull shape and steering arrangement are conjectural. *(Diagram: this edition, after Polo.)*](../assets/diagrams/C13-sewn-plank-hormos.svg){#fig-c13-sewn-plank-hormos}
 
 When summer heat clamps down over Hormos, anyone who can leaves town to sleep in gardens beside running water, under palms and awnings. When the scorching wind blasts off the desert, people wade into the water up to their chins until the gust passes [22]. You can judge a gale by how it bends a palm; this one is measured by how little of a man stays in the open air. Picture an entire harbour town—brokers, porters, moneychangers, and shipwrights—abandoning stone alleys at noon to sit neck-deep in shaded orchard channels while hot sand hisses through the palm fronds overhead.
+
+![Polo reports that the people of Hormos sheltered in water from the scorching wind. *(Modern illustration in the manner of Ilkhanid Persian manuscript painting. Not a historical artifact. This edition.)*](../assets/plates/I-7e-townsfolk-of-hormos-wading.png){#fig-i-7e width=68%}
 
 Port yarns even send that same killer wind against an entire army: sixteen hundred horse and five thousand foot dispatched from Kerman to collect unpaid tribute, lost by their guide in the desert and baked so dry that their corpses crumble at a touch when townsfolk come out to bury them [23]. It has the unmistakable ring of a harbour tall tale told in the shade to impress a newcomer with how fierce the Gulf summer can get—nobody from Kerman came back to contradict it, and the desert kept the bones.
 

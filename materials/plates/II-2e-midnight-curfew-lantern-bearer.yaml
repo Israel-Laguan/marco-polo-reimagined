@@ -1,0 +1,37 @@
+plate: II-2e
+subject: A lantern-bearer hailed by Dadu gate patrol
+tradition: Yuan jiehua architectural painting
+caption: >-
+  A lantern-bearer approaches a Dadu gate during the reported night curfew.
+  Modern illustration in the manner of Yuan jiehua architectural painting.
+  Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 Yuan jiehua ruled-line architectural
+  painting in ink and light color on lightly aged silk. At midnight in Yuan Dadu,
+  a traveler hurrying for a physician carries a lit blank paper lantern along a
+  straight boulevard while gate guards hail him beside a timber gatehouse.
+  Period Yuan architecture and clothing. Use attached images for style only,
+  create a new composition. No Ming or Qing palace roofs or red walls, Qing
+  queues, lettering, shop signs, calligraphy, inscriptions, seals, red stamps,
+  signatures, modern objects or photography.
+negative: Ming or Qing palace roofs or red walls, Qing queues, lettering, shop signs, calligraphy, inscriptions, seals, red stamps, signatures, modern objects, photography
+inputs:
+  - file: manuscript/assets/plates/II-2-green-mount.png
+    role: Yuan jiehua style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/II-6-pulisanghin-bridge.png
+    role: Yuan architectural style reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Lantern-bearer, gate patrol and timber gatehouse visible; the architecture is a reconstruction.
+  sacred_figures: None.
+  idiom_and_ground: Ruled architectural linework and light color on silk-like ground.
+  artifact_disclosure: Included in proposed caption; curfew attributed as a report.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

@@ -1,0 +1,22 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Yuan court painting, ink and mineral
+  colors on lightly aged silk; new composition. A close, clear view of a thirteenth-century
+  Yuan wooden banquet hall doorway, two tall Mongol dahan wardens stand on either
+  side holding heavy staves, while two kneeling noble cupbearers serve with broad
+  gold-thread silk cloths securely covering their entire noses AND mouths, from the
+  bridge of the nose to below the chin. Show the masks clearly in three-quarter view.
+  Mongol court robes and period headgear; no emperor, throne, or ruler. Use both attached
+  images for style and dress only, do not copy their compositions. No writing, script,
+  calligraphy, inscriptions, seals, red stamps, signatures, modern objects, Ming or
+  Qing architecture, yellow glazed roofs, Qing queues, photography, or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-3-white-feast-procession.png
+  role: Yuan court style and dress reference; composition not copied
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/I-3-presentation-at-kaiping.png
+  role: Yuan court style and dress reference; composition not copied
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

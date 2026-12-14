@@ -1,0 +1,22 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original compact 4:3 Song–Yuan city-genre silk
+  painting, ink and light colour at night, not a panoramic scroll. In Kinsay a fire
+  alarm sounds: a sentinel high in a timber watchtower strikes a completely blank
+  wooden board with a large mallet, while below householders carry iron-bound chests
+  toward a small stone fire-storage tower. A stone bridge with two night-watch guards
+  crosses a canal nearby. Distant fire glow and lanterns, subdued dusk atmosphere.
+  Song–Yuan period clothes and roofs. Two attached images are style references only,
+  do not copy their compositions. No text, lettering, shop signs, calligraphy, inscriptions,
+  seals, stamps, signatures, Ming or Qing roofs, queues, modern objects, photography
+  or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-13-west-lake-barges.png
+  role: Song–Yuan city-genre style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-14-zayton-harbour.png
+  role: city and waterway style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

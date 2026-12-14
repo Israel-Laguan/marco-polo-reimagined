@@ -1,0 +1,23 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Ilkhanid Persian Jami'' al-Tawarikh
+  manuscript miniature, fine ink outlines and flat mineral colours on lightly aged
+  paper. On a snowy frozen mire among dark northern pines, EXACTLY SIX large dogs
+  in two neat rows of three are harnessed in traces pulling a simple flat wooden toboggan
+  with NO runners, its low platform sitting on snow and lined with shaggy bearskin.
+  A courier sits on the fur and a station-keeper leads ahead on foot. All six dogs
+  must be distinct and countable, and the runnerless flat underside visible. This
+  depicts Polo''s reported design. Use both attached project images for Ilkhanid style
+  and winter landscape, never their compositions. No writing, calligraphy, script,
+  cartouches, inscriptions, seals, stamps, signatures, Safavid turbans, modern objects,
+  photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-15-aijaruc-wrestling.png
+  role: Ilkhanid style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/I-10-pamier-crossing.png
+  role: winter landscape style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

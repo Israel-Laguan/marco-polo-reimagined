@@ -20,6 +20,8 @@ For a trader loading pack-saddles at dawn, though, royal politics and noblemen�
 
 Up in Turcomania (central Anatolia), three peoples divide the high country. Turcoman herdsmen roam the breezy pastures with their flocks and horses, while Armenian and Greek craftsmen pack the walled towns. Step into a horse-yard and a breeder trots out stout, sure-footed mounts known as *Turquan*, beside heavy-boned mules that haul packs over broken slate without stumbling [4]. Unroll the weavers’ bales in the bazaar and you see what the Book hails as the finest carpets in the world, alongside silks steeped in rich crimson and vivid dyes [5]. Between the horse-yard and the dye-vat, a caravan has plenty to load before it ever quits the plateau.
 
+![A surviving Seljuk carpet from the Alaeddin Mosque in Konya, dated to the thirteenth century.](../assets/public-domain/I-4b-13th-century-anatolian-seljuk.jpg){#fig-i-4b width=65%}
+
 Pause to watch those two worlds trade in a single afternoon. Up on the windy uplands, felt tents shift with the grass while shepherds guard strings of *Turquan* colts. Down inside the stone walls, dye-vats steam and looms clack in shaded courtyards. A merchant needs both: the herdsmen’s beasts to carry his bales, and the townsmen’s carpets to fill them.
 
 In the leading cities—Conia (Konya), Savast (Sivas), and Casaria (Kayseri)—the Mongol ruler of Persia governs through his own commanders and garrisons [6]. The Book knows who weaves the carpets and who holds the citadel. Yet it has little patience for the hill herdsmen, dismissing them as a rude folk with an ugly speech [7]. A drover hunting clean pasture, a blacksmith, and a stone well would judge them far more kindly than a Venetian gentleman hurrying toward grander courts.
@@ -32,7 +34,11 @@ Hot springs bubble near the town for bathers nursing saddle-sores and road-weari
 
 Farther along the road from Trebizond (Trabzon) toward Tauris (Tabriz) rises the castle of Paipurth (Baiburt), guarding a rich silver mine beside its walls [12]. Rumours of silver always travel faster than assayers, and a merchant might jot down a castle’s name long before he ever laid eyes on the ore-seam.
 
+![Bayburt Castle above the Çoruh River in modern Bayburt, the Paipurth of the Book. The castle and nearby silver mine appear in Ramusio; the precise mine remains uncertain.](../assets/field-guide/I-4d-bayburt-castle.jpg){#fig-i-4d width=65%}
+
 Look up now to the towering cone of Ararat (Mount Ararat), where the Book places Noah’s Ark resting high above the plain [13]. Eternal snow bars anyone from climbing to its summit. Yet down on the lower slopes, meltwater feeds thick summer grass for the flocks—and churns the caravan tracks into axle-deep mud [14]. A pilgrim stares up at the peak hunting for timber from the Flood. A muleteer stares down at the ruts praying his cartwheels will not snap before nightfall.
+
+![Mount Ararat above the plain. The Ark is a local tradition; the account of summer pasture and mud is partly found only in Ramusio.](../assets/field-guide/I-4a-snow-capped-mount-ararat.jpg){#fig-i-4a width=65%}
 
 Every pack-train crossing Greater Hermenia learns to read that mountain like a weather-vane. Push across too early in spring and snowdrifts block the high saddles. Linger too late in autumn and an early blizzard traps the mules before they reach the plain. In these highlands, geography is never mere scenery; it is the timetable that decides whether a merchant keeps his profit or loses his beasts.
 
@@ -50,9 +56,15 @@ Notice how swiftly the Book’s gaze hops from haircuts and archery to Greek chu
 
 Ride now into the narrow four-league defile between the Caucasus crags and the Caspian surf—the famous pass of Derbend (Derbent, the Iron Gate). Here a handful of defenders can cork the bottle against an entire army. The Book links the barrier to Alexander shutting wild Comanian tribes behind the pass, carefully reminding listeners that Tartars did not yet exist in Alexander’s day [21]. In truth, the real stone walls standing at Derbend are Sasanian frontier works built centuries after Alexander for another empire’s wars [22]. Even so, anyone riding through that rocky funnel between cliff and sea understands why storytellers reached for Alexander’s name to explain who first locked the gate.
 
+![A wall of the Naryn-Kala citadel at Derbent. The Sasanian frontier works postdate Alexander; the attribution of the Iron Gate to him belongs to legend.](../assets/field-guide/I-4c-sasanian-stone-fortifications-and.jpg){#fig-i-4c width=65%}
+
 Even where fortresses bar the passes, Georgian silk, cloth of gold, and prized goshawks for the fist still move out to market [23]. Before leaving the shore, the Book pauses at a lakeside convent of St Leonard’s where fish appear on cue on the first day of Lent and vanish on Easter Eve [24]. It is a quiet monastic marvel dropped neatly between two stretches of merchant geography—and for a traveller packing his rod or net, the church calendar tells him which morning to arrive.
 
+![A Eurasian goshawk on a falconer’s glove, photographed in Wales in 2024. The Book mentions Georgian goshawks among the region’s prized goods.](../assets/field-guide/I-4e-eurasian-goshawk-astur-gentilis.jpg){#fig-i-4e width=65%}
+
 Now look out from the peaks over the Sea of Ghel—the Caspian. Genoese merchants, word says, hauled ships overland for twelve days from the nearest sea to launch and sail these waters. Dragging ship-timbers across twelve days of mountain tracks is a mad gamble unless you know what prize waits on the far shore: the coveted silk called *Ghellé* [25]. Sturgeon and salmon crowd the river-mouths [26], even if the Book sends the Euphrates emptying into the Caspian by mistake [27]. A merchant who knows *Ghellé* silk by touch can still tangle his river basins on paper.
+
+![Armenia, Georgiania and the Sea of Ghel (Caspian). The dashed road from Ayas to Tauris is adapted from the reconstruction in A4. Open circles mark reported places. The Baku marker identifies the wider oil region. The Book places its unnamed spring on the Georgian frontier. Ararat and Derbend give geographic context for the Ark and Iron Gate legends. Map by this edition, after Yule–Cordier, Book I, chapters 1–4, on a Natural Earth base.](../assets/maps/A19-armenia-to-caspian.svg){#fig-a19}
 
 A factor standing on that Caspian shore has come a long way from the Mediterranean galleys at Ayas, yet his ledger asks the exact same questions. Which lord holds the pass? Which quay weighs the bale? And how many pack-mules will it take to haul a load of *Ghellé* silk back across the hills before snow closes the saddles?
 

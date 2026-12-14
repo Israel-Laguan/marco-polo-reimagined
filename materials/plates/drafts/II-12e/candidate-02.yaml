@@ -1,0 +1,22 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Create a compact 4:3 landscape album-leaf composition,
+  NOT a panoramic scroll. Yuan literati ink and light colour on evenly aged silk.
+  At a misty dusk canal wharf in Changan, group the entire scene close together: in
+  foreground two merchants fold shimmering silk and wrap it in oiled paper at a table,
+  immediately beside a mule whose narrow wooden pack-frame carries tied paper-wrapped
+  silk bales. Include all the action within one 4:3 frame, not widely spaced. Song–Yuan
+  robes, no named figures. The two provided images are style references only and must
+  not determine format or composition. No writing, shop signs, script, inscriptions,
+  seals, red stamps, signatures, Qing queues, modern objects, photography or sacred
+  figures.'
+inputs:
+- file: manuscript/assets/plates/II-12-kiang-trackers.png
+  role: Yuan landscape style, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-13-west-lake-barges.png
+  role: handscroll style, not composition
+  rights: project-owned generated plate; see its sidecar
+review: Accepted; see sidecar.

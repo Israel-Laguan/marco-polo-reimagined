@@ -1,0 +1,42 @@
+plate: II-1e
+subject: Cublay incenses and kisses the Gospels
+tradition: Yuan court painting
+caption: >-
+  In Ramusio's later account, Cublay honors the Gospels at Easter. Modern
+  illustration in the manner of Yuan court painting. Not a historical artifact.
+  This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 Yuan court painting on lightly aged
+  silk. Scene in Ramusio's later account: one seated elderly Mongol ruler Cublay,
+  corpulent, broad round face, dark eyes, thin moustache and small beard, pale
+  small rounded knobbed hat and single-color crossed-collar court robe. He holds
+  a gilded closed book with one hand and touches it with his lips. With his other
+  hand he holds up a smoking incense burner by its chain. Both book and censer
+  are clearly in Cublay's hands; he is the only person touching either object.
+  Church of the East clerics stand some distance away watching. No text, writing,
+  pseudo-writing, glyphs, inscriptions, seals or signatures on book or anywhere;
+  no crown, queue, Qing dress, yellow imperial color, Ming/Qing roofs, modern
+  objects or photograph. Use the attached plates as style references only,
+  create a new composition.
+negative: text, writing, pseudo-writing, glyphs, inscriptions, seals, signatures, crown, queue, Qing dress, yellow imperial color, Ming/Qing roofs, modern objects, photograph
+inputs:
+  - file: manuscript/assets/plates/II-1-nayan-elephant-tower.png
+    role: Yuan court style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-3-presentation-at-kaiping.png
+    role: Yuan court style reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified third-round PNG output; 1448 by 1086 pixels.
+review:
+  rounds: First candidate gave censer to cleric; second gave kiss to cleric. Both are in materials/plates/drafts/II-1e/.
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Seated Cublay holds censer and kisses closed book; closed binding substitutes for the page in the brief to avoid model role reversal and textual artifacts.
+  sacred_figures: None.
+  idiom_and_ground: Yuan court idiom on aged silk.
+  artifact_disclosure: Included in proposed caption; account attributed to Ramusio.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

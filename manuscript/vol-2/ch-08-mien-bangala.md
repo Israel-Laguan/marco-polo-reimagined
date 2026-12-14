@@ -28,6 +28,8 @@ Vaulting back into their saddles, the Mongols charge the infantry and cavalry fo
 
 Catching a stampeded elephant is an altogether different craft from shooting one. Mongol troopers fell heavy trees to block the forest paths, yet they still need the king’s captured elephant-drivers to step near the terrified giants and calm them [11]. Polo counts more than two hundred beasts taken alive and makes this day the start of the Great Kaan’s own elephant herds [12]. Before the fight, those towers made the animals look like rolling fortresses. Once the fighting stops, a commander sizes them up as royal property—provided he has the fodder to feed them and the captive handlers to lead them home. There sits a conqueror’s true inventory: the most valuable prisoners on that field were the men who knew how to steer an elephant through the gates of Cambaluc (Beijing).
 
+![Elephant drivers calm war elephants as Mongol horsemen watch, as described in the account. The battle date and reported number of elephants remain uncertain. *(Modern illustration in the manner of Pagan temple mural painting. Not a historical artifact. This edition.)*](../assets/plates/II-8e-capturing-stampeded-war-elephants.png){#fig-ii-8e width=68%}
+
 Set Polo’s 1272 battle beside the *Yuan shi* chronicles, and the arrow-storms are still flying even when the dates and counts pull apart. In the third month of 1277, the Chinese chronicle sets roughly seven hundred Yuan troopers under Hudu and his companions against forty to fifty thousand Mien soldiers and some eight hundred elephants [13]. Later that year, in the tenth month, the chronicle sends Nescradin out on a separate expedition with more than 3,840 soldiers to receive the submission of fortified settlements before heat forces a withdrawal [14]. In that Chinese clash of 1277, panicked elephants bolt into a thicket of sharp bamboo stakes while desperate riders prod them with the wood in confusion [15]. Both witnesses give us good reason to take elephant warfare along the Carajan border seriously. Yet whether both tellings describe the same field, or where the wood stood, remains a question arrows cannot settle.
 
 ---
@@ -36,7 +38,11 @@ After all that splintered timber crashes down, it is a relief to step back besid
 
 Beyond the downhill market, fifteen days of dense forest stretch ahead. Pack every grain sack on a mule before entering, because not a single village sits along Polo’s track where a traveller can buy a handful of rice. Wild elephants roam the trees alongside what the Book calls unicorns—the thick-skinned rhinoceroses Polo will inspect more closely further south [18]. After fifteen nights on carried rations, the trail opens onto Amien, which Polo calls the capital of Mien [19]. The Book gives the city its own language, idolatry, and subjects of the Great Kaan. Where that road lands on a modern map stays tricky. Fifteen days through trackless woods leaves far too few landmarks, and the distance and name pull mapmakers toward different river towns.
 
+![Asian elephants (*Elephas maximus*) in Southeast Asian forest, the kind of wild herd that the Book places around Amien. The photograph is modern.](../assets/field-guide/II-8c-asian-elephant-elephas-maximus.jpg){#fig-ii-8c width=65%}
+
 Listen before you look. A former king of Amien ordered two stone pyramid towers built beside his tomb. Each rises a good ten paces high with a rounded crown hung round with bells—gilded bells on one tower, silvered bells on the other [20]. Whenever wind sweeps across the plain, both crowns chime together while noon sun blazes off metal plating a full finger’s breadth thick across each tower [21] and across the tomb between them [22]. Pause over that paired touch of gold and silver bells. Plain bronze bells would have sung just as sweetly in the breeze, yet nobody walks away remembering plain bronze the way they remember a skyline ringing in two matching metals.
+
+![Gilded stupas of Bagan, the likeliest site of the Book’s Amien, with bell-hung spires. The Book’s “finger-thick” gold plating exaggerates gold leaf, and the site of Amien (Bagan or Tagaung) is debated.](../assets/field-guide/II-8a-gilded-stupas-of-bagan.jpg){#fig-ii-8a width=65%}
 
 Hold your own finger flat against an imaginary masonry wall for half a second. No goldsmith needs a full finger-breadth of solid gold to make a stupa shine across a valley. A fraction of that thickness beaten into fine leaf catches noon sun for miles. Here, Rustichello’s storytelling turns gilded Burmese brickwork into solid bullion thick enough to slice.
 
@@ -44,11 +50,15 @@ Who takes all that gleaming treasure when Amien falls? In the Book’s playful t
 
 In Polo’s tale, the conquerors send riders back to Cambaluc (Beijing) asking whether to strip the twin towers. Cublay commands them to leave every ounce of gold and silver untouched on the dead king’s memorial, respecting an old Mongol reluctance to lay hands on property dedicated to the dead [25]. So the wind keeps ringing those golden and silver bells above woods teeming with deer, wild cattle, and elephants—leaving a traveller with both a ghost story and a warning not to touch royal offerings [26].
 
+![An adult gaur (*Bos gaurus*), the wild ox that Yule reads behind the Book’s “wild cattle” of Amien.](../assets/field-guide/II-8b-gaur-bos-gaurus-wild.jpg){#fig-ii-8b width=65%}
+
 ---
 
 Southward still in the Book’s geography lies Bangala. Polo places it near India, assigns it a tongue of its own, and marks its people as idolaters. Yuan forces were already marching to conquer it in 1290, when Marco places himself at court, though the conquest stayed unfinished [27]. Leave the campaigning regiments offstage and walk into Bangala’s bustling markets instead.
 
 Cotton drives a trade all its own, flanked by ginger, galingale, spikenard, and cane sugar, while abundant rice, milk, and meat feed crowded towns [28]. Local cattle stand as tall as elephants, Polo claims, though he concedes a clear difference in bulk [29]. After Vochan, an elephant makes quite a yardstick to hold beside a cow. Yet not every cargo leaving these markets travels by choice. Indian merchants buy men and women captured in border wars alongside a thriving traffic in eunuchs supplying great households and the Kaan’s own barons [30]. A bale of cotton shows what the valley grows; the human captives marching down the road show where a darker share of the profit came from.
+
+![Galangal (*Alpinia galanga*) rhizomes, one of the spices the Book lists in the trade of Bangala. Yule doubted that Polo ever visited Bengal.](../assets/field-guide/II-8d-galingale-alpinia-galanga-and.jpg){#fig-ii-8d width=65%}
 
 Gold and rumour travel onward from one frontier report to the next. East of Bangala, Polo sets a tribute-sending king in Caugigu (perhaps Kiang Hung, now Jinghong). Take a good look at the people of that country before you count a single coin in the king’s treasury. Roll up a townsman’s sleeve and glance at his forearm: out here, dragons and lions are drawn permanently into living skin.
 

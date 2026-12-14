@@ -34,12 +34,15 @@ plans/
   multimedia-plan.md         ← delivered maps, timelines, diagrams, tables and glossaries
   illustration-style-guide.md← strategy: regional traditions, rules, tech spec
   illustration-plan.md       ← strategy: hero/secondary plates, pilot prompts
+  visual-encyclopedia-plan.md← strategy: 201-slot hybrid visual expansion index & rules
+  epub-plan.md               ← strategy: reflowable EPUB edition for phones and e-readers
+  visuals/vol-{1,2,3}/*.md   ← per-chapter visual plans (40 files, context-scoped)
   critique/vol-{1,2,3}.md    ← evidence: the critique pass (source of backlogs)
   spikes/S-NN-*.md           ← open questions
   research/README.md         ← phase R: deep-research workflow, trust rules
   research/results/          ← raw deep-research output, pasted untouched
   tasks/chapters/vol-N/*.md  ← one file per manuscript file (49)
-  tasks/cross/*.md           ← cross-cutting areas (11)
+  tasks/cross/*.md           ← cross-cutting areas (12)
   registry/                  ← spike outputs: characters (+ cards), facts, PD sources, conventions,
                                bibliography, scholarship, enrichment, comparanda
   templates/                 ← spike, chapter, cross
@@ -63,6 +66,7 @@ plans/
 | [S-24](spikes/S-24-citation-style.md) | Citation and bibliography style (Chicago author-date, base-text sigla, conversion of ~700 Notes) | **closed** 2026-11-11 (passes A and B applied; ambiguous modern names reviewed; print apparatus and citation lint in place) | S-12 (pass B), S-08 | source-by-source review: APP.T5–T6 and chapter `.T4`; preview/EPUB: BLD.T9 |
 | [S-25](spikes/S-25-confirm-cited-works.md) | Confirm the four unconfirmed works already cited (de Rachewiltz 1997, Dutschke, Atwood, Nancun chuogeng lu) | **closed** 2026-11-13 (bibliographic records checked with stated limits; not a claim-level citation audit; claim check is `APP.T8`) | — | 12 citations (11 at close); bib status |
 | [S-26](spikes/S-26-modern-locators.md) | Chapter locators in the five most-cited modern books (human reading) | **closed** 2026-11-16 (`registry/locators.md`: 65 rows; 44 confirmed, 18 corrected, 3 removed, 0 unresolved) | S-24 pass B ✓ | locators and misattributions in the Notes |
+| [S-29](spikes/S-29-epub-reader-pilot.md) | EPUB reader pilot (popup Notes markup, image size budget, Kindle SVG maps, cover) | open (2026-12-07) | BLD.T9 ✓ (EPUB preview) | `EPB.T1`, `T2`, `T4`; budget and cover in `epub-plan.md` |
 
 ### Phase R — references and enrichment (deep research)
 
@@ -119,7 +123,7 @@ The re-voice will later rewrite these chapters anyway. The hotfixes are worth it
 
 Each chapter file holds: header metrics, the backlog by category (with critique refs), media hooks (plates, maps, diagrams, tables, characters), the spikes that gate it, and its tasks once they are created. Standard task shapes: `.T1` facts and criticals · `.T2` Ramusio and disputes · `.T3` re-voice · `.T4` Notes and apparatus · `.T5` media placement · `.T6` lint and human read.
 
-### Cross-cutting areas (11 files)
+### Cross-cutting areas (12 files)
 
 | Code | Area | Main gate |
 |---|---|---|
@@ -134,6 +138,7 @@ Each chapter file holds: header metrics, the backlog by category (with critique 
 | [BLD](tasks/cross/BLD-build-tooling.md) | Lint, LaTeX build, media scripts | S-02 ✓, S-08 ✓, S-09 ✓ (`BLD.T2`, `T6` ready) |
 | [MED](tasks/cross/MED-existing-media.md) | Existing media triage | **Done 2026-11-21** |
 | [DOC](tasks/cross/DOC-status-docs.md) | Status and project docs | **Done 2026-11-21** (DOC.T4 reconciliation) |
+| [EPB](tasks/cross/EPB-epub-edition.md) | EPUB edition: popup Notes, zoomable figures, book shell, release | S-29 (`EPB.T3` ready now) |
 
 ## Conventions
 
@@ -200,6 +205,7 @@ A manuscript file is **done** when:
 
 | Date | Decision | Source |
 |---|---|---|
+| 2026-12-07 | Release a reflowable EPUB 3 per volume beside the PDF, for phones and e-readers: popup Notes, tap-to-zoom figures, reader bookmarks; same Markdown, build-only changes; PDF stays the edition of record. Plan in `epub-plan.md`, open questions in S-29 | user |
 | 2026-11-16 | Modern-work citation locators: S-26 checked 65 original citations, corrected misattributions and locators, and removed unsupported references. Retain checked scope when Notes are rewritten; chapter `.T4` tasks and the locator registry carry the handoff. Columbus’s annotated copy does not establish pre-1492 use. | [S-26](spikes/S-26-modern-locators.md) |
 | 2026-11-13 | Natural history (S-21): the Book's claim is told in the witness that carries it; identifications are attributed and hedged per the closure table; no efficacy claims. Carajan “serpents” are usually identified as a crocodilian (none among the 20 records tabulated by Iijima et al.; Wen 1980 unread); the Kerman turquoise mine is Yule's probable identification; the Socotra whale hunt is Ramusio's (1559 II fol. 57v); shark-charmers were abolished in the mid-1880s per Kunz and Smith, with no single ban year. Fallbacks stand for the rest; Twynam, Wen 1980 and Weisgerber stay optional library checks | S-21 |
 | 2026-11-13 | Modern media (manga, anime, film, games, reconstruction art) are viewing aids for content only: style-guide rules 8–12. Plate cues are worded from period objects that have been looked at; eight cues (C1–C8) are in the illustration plan; reference images live in `media/reference/s22/` and are never generator inputs. Armour, ger-cart, Dadu, South China, ships, Venice, Southeast Asia and South India wait on the S-22 follow-up prompt | S-22 |

@@ -8,13 +8,19 @@
 
 Three days north and east from Chagannor (Chaghan Nor)’s crane-hunting marshes, the summer park rises out of the grass. Welcome at last to Chandu (Shangdu, the Prologue’s Kemenfu), built by Cublay (Kublai)—closing the long overland road from Venice at the very court where young Marco first knelt before the throne [1]. Even today, ruined earthworks and stone foundations trace the rings of its enclosure. Start from the outer park wall, sixteen miles around, enclosing meadows, clear streams, fountains, and stocked game to keep the imperial falcons fed [2]. A sixteen-mile ring around one sovereign’s summer pleasure draws a sharp line between the court and the outside world. A rider skirting that wall for hours would never guess what was happening inside, or how much country had been set aside for one household’s sport.
 
+![The steppe site of Shangdu (Xanadu) in Inner Mongolia, now a UNESCO World Heritage property. The UNESCO area of 25,000 hectares is the protected property, not the footprint of the palace.](../assets/field-guide/I-13a-archaeological-earthworks-and-steppe.jpg){#fig-i-13a width=65%}
+
 See [the map of the desert and Tangut road, I-11](ch-11-lop-tangut.md#map-of-the-desert-and-tangut-road).
 
 Step indoors to the marble and stone palace, whose rooms stand *"all gilt and painted"* with beasts, birds, flowering trees, and human figures executed with rare skill. The fit between the Book’s description and the excavated three-walled city gives strong reason to believe Marco walked those galleries himself [3]. Inside, you see what court painters were hired to dazzle, and how much gold leaf an imperial treasury could lay onto plaster and timber. To understand what happens outdoors, follow the falconers across the turf.
 
 More than two hundred gerfalcons sit in the mews alone, and Cublay inspects them once a week [4]. Keeping two hundred birds in trim means quiet, steady work while the Kaan is away. The moment his banner appears on the road, the pace quickens so he can watch them fed and flown whenever the mood takes him. Every perch, hood, and meat-block has to be spotless when the emperor steps through the door, because a keeper’s whole season hangs on one afternoon’s inspection.
 
+![A white gyrfalcon (*Falco rusticolus*), the Arctic raptor the Book calls the gerfalcon.](../assets/field-guide/I-13b-white-morph-gyrfalcon-falco.jpg){#fig-i-13b width=65%}
+
 Sometimes Cublay rides out across the park with a tame leopard perched behind his saddle, loosing it at deer or wild game while his hawks strike overhead [5]. A guest watches an emperor’s afternoon sport. A keeper counts how long the stocked deer will hold out, and how many grooms and beaters it takes to keep the coverts in order. Step back from the mews to the outer park wall, and you begin to see how every pleasure inside that sixteen-mile ring depends on men whose names never reach the Book. Even a quiet morning’s hawking rests on a small army of unseen hands.
+
+![A hunting cheetah riding behind its rider, detail from Liu Guandao’s *Khubilai Khan Hunting* (1280, National Palace Museum, Taipei). The Book’s “leopard” is a trained Asiatic cheetah; the full scroll appears in Volume II.](../assets/public-domain/I-13c-hunting-cheetah-leopard-perched.jpg){#fig-i-13c width=65%}
 
 ---
 
@@ -36,9 +42,13 @@ Stay on the turf to watch the parting rite. Priests draw milk from the white mar
 
 Weather-conjurers from Tebet (Eastern Tibet) and Keshimur (Kashmir) keep the sky bright over the Kaan’s roofs while rain falls all around. The Book attributes their feats to the Devil, though the practitioners themselves claim holiness [16], and adds the grim charge that they eat executed criminals while sparing natural deaths [17]. That Christian horror shows how quickly a medieval listener fitted unfamiliar ritualists into a familiar mould. Distant ascetics become sorcerers at a stroke, and what a local monk might explain as ritual power turns, in a European prison cell, into dark commerce with demons.
 
+![A Tibetan or Yuan gilt-bronze *vajra* and ritual bell of the thirteenth or fourteenth century, tools of the Tibetan Tantric ritual of the kind Polo describes as the magic of the *Bacsi*, here the weather-conjurers from Tebet and Keshimur.](../assets/public-domain/I-13d-tibetan-yuan-buddhist-bronze.jpg){#fig-i-13d width=65%}
+
 Think of a Venetian merchant standing beneath the eaves of the Cane Palace during an August thunderstorm, watching clouds part around the park wall while thunder rolls across the outer meadows. Whether he credits mountain weather-magic or lucky summer winds, the spectacle leaves every envoy convinced that even the sky obeys the Great Kaan’s household.
 
 Inside the great hall, the *Bacsi* stage a closer wonder. Cublay’s table stands high above the floor while wine and spiced-liquor flagons rest ten paces off upon a grand buffet [18]. Whenever the Kaan calls for drink, golden cups glide through the air to his hand untouched before ten thousand watching guests [19]. Stand at the back of that hall and you see the cup arrive without seeing what set it moving. For a guest seated near the door, half the marvel lies in the sudden hush of ten thousand voices as the golden cup crosses the hall on its own.
+
+![Polo reports that the Bacsi made golden cups travel untouched to the Kaan. The buffet detail is partly found only in Ramusio. *(Modern illustration in the manner of Yuan court painting. Not a historical artifact. This edition.)*](../assets/plates/I-13e-the-bacsi-levitate-golden.png){#fig-i-13e width=68%}
 
 Picture the sheer stagecraft of that moment for a European audience. At a feast in Venice or Paris, squires carry silver flagons around the benches while minstrels play. At Chandu, the emperor raises two fingers, ten thousand courtiers hold their breath, and a brimming golden goblet sails across thirty feet of open air straight to his dais—leaving even sceptics wondering whether hidden wires, clever sleight of hand, or court magic drove the show.
 

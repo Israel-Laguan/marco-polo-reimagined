@@ -1,0 +1,24 @@
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original very wide 2:1 Yuan court handscroll
+  painting in delicate ink and subdued mineral color on lightly aged silk. Outside
+  a timber gate of thirteenth-century Cambaluc, a procession of yellow-robed Buddhist
+  monks, Christian clerics, musicians and townspeople welcomes a covered relic chest
+  carried by attendants and a clearly visible green stone alms bowl carried with it.
+  Blank fabric banners without any marking. No emperor. No sacred figures: monks are
+  ordinary people, no gods, statues or halos. This depicts the travel account; the
+  date and miraculous properties of the bowl are unconfirmed. Use the two attached
+  project plates for Yuan court style and dress only, never copy their compositions.
+  No writing, script, calligraphy, inscriptions, symbols, seals, red stamps, signatures,
+  Ming/Qing yellow-tiled palaces, Qing queues, modern objects or photography.'
+inputs:
+- file: manuscript/assets/plates/II-3-white-feast-procession.png
+  role: Yuan court style and dress, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/III-9-court-farewell-two-tablets.png
+  role: Yuan court style and dress, not composition
+  rights: project-owned generated plate; see its sidecar
+review: 'Superseded: Christian clerics not explicitly identifiable and covered chest
+  resembles a palanquin.'

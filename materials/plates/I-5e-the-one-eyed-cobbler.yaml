@@ -1,0 +1,41 @@
+plate: I-5e
+subject: The one-eyed cobbler and the moving mountain
+tradition: French Gothic marvel-lens manuscript illumination
+caption: >-
+  The legendary cobbler prays as the mountain moves outside Baudas; versions
+  of this folk miracle are also set elsewhere. Modern illustration in the
+  manner of French Gothic manuscript illumination. Not a historical artifact.
+  This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: historical-scene. Create an original 3:4 portrait book vignette in
+  the French Gothic marvel-lens manuscript idiom, Livre des merveilles: mineral
+  pigments, fine contours, gilded highlights, evenly aged parchment. Outside
+  Baudas a humble one-eyed cobbler kneels with hands raised beside Christian
+  townsfolk and a processional cross, while mounted riders in Mongol and Abbasid
+  dress watch a rocky hill heave upward. Treat this as a legend. Attached images
+  are style references only, invent a new composition. CRITICAL: completely
+  plain clothing hems and borders; do not put any lettering, pseudo-writing,
+  repeating glyphs, symbols, inscriptions, seals, red stamps or signatures
+  anywhere. No modern objects or photorealism.
+negative: lettering, pseudo-writing, repeating glyphs, symbols, inscriptions, seals, red stamps, signatures, modern objects, photorealism
+inputs:
+  - file: manuscript/assets/plates/I-5-caliph-treasure.png
+    role: marvel-lens style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: materials/references/ref_I-02_omont1907-pl1-f1r-page.jpg
+    role: manuscript composition idiom reference
+    rights: Omont 1907 facsimile; public domain; edit OK
+processing: Copied unmodified second-round PNG output; 1086 by 1448 pixels.
+review:
+  rounds: First candidate rejected for lettering-like marks in clothing borders; recorded in materials/plates/drafts/I-5e/.
+  script_and_seals: No obvious script, seal or signature observed in visual review of second candidate.
+  period_and_scene: One-eyed cobbler, cross, congregation, mounted observers and moving hill present. European Gothic setting reflects the marvel lens.
+  sacred_figures: No sacred figures used as decoration.
+  idiom_and_ground: Gothic illumination and lightly aged parchment.
+  artifact_disclosure: Included in proposed caption; legend identified.
+  print: 1086 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

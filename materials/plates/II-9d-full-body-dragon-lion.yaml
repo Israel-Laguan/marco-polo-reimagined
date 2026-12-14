@@ -1,0 +1,43 @@
+plate: II-9d
+subject: Tattooed townspeople in Caugigu
+tradition: Dali kingdom / southwestern scroll painting
+caption: Tattoo motifs described in the account of Caugigu, imagined here; the location
+  and the designs’ meanings are uncertain. Modern illustration in the manner of southwestern
+  scroll painting. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-08'
+prompt: 'Use case: historical-scene. Original 4:3 Dali kingdom / southwestern Buddhist
+  scroll idiom, fine contours and muted mineral color on lightly aged silk, a new
+  market-street composition. In the thirteenth-century upland region called Caugigu,
+  show several Tai / southwestern townspeople at a market, some with uncovered arms
+  and upper chests bearing distinct blue-black traditional needlework tattoos of a
+  dragon, a lion, and a bird; patterns visibly belong on skin, not on cloth. A few
+  subtle neck tattoos. Respectful everyday scene, no nudity or eroticism. Location
+  and ritual meaning are uncertain, so do not assert them. Use both attached project
+  plates only for style and regional dress, never copy composition. No writing, script,
+  signs, inscriptions, seals, stamps, signatures, modern tattoo equipment, modern
+  objects, photography or sacred figures.'
+inputs:
+- file: manuscript/assets/plates/II-9-dogs-and-tiger.png
+  role: regional style and dress, not composition
+  rights: project-owned generated plate; see its sidecar
+- file: manuscript/assets/plates/II-7-exploding-bamboo.png
+  role: regional style and dress, not composition
+  rights: project-owned generated plate; see its sidecar
+processing: RGB PNG output, 1448 × 1086 pixels. Embedded sRGB ICC profile without
+  changing pixel values; source was untagged, so sRGB interpretation is assumed.
+review:
+  script_and_seals: No script, seal or signature observed on visual inspection.
+  period_and_scene: Dragon, lion and bird tattoos visible on exposed skin in a market.
+    The designs, clothing and setting are conjectural; location is disputed and Polo
+    gives no ritual meaning. Tattoo placement is partial rather than literally full-body.
+  sacred_figures: None observed.
+  idiom_and_ground: Southwestern scroll outlines and mineral colours on evenly aged
+    ground.
+  artifact_disclosure: Included in proposed caption with uncertainty.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution
+    and tattoo details in final PDF.
+  status: Accepted for filing subject to historical editorial review and final print
+    proof.

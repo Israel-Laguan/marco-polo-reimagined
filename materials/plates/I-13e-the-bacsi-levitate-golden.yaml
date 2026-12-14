@@ -1,0 +1,41 @@
+plate: I-13e
+subject: The Bacsi and the floating goblets at Chandu
+tradition: Yuan court painting
+caption: >-
+  Polo reports that the Bacsi made golden cups travel untouched to the Kaan.
+  Modern illustration in the manner of Yuan court painting. Not a historical
+  artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape Yuan court painting book
+  vignette on lightly aged silk, fine contours and muted mineral colors. At
+  Chandu in Polo's reported court illusion, Bacsi ritual specialists chant as
+  golden goblets glide through open air to the enthroned Kaan, with a banquet
+  setting. Cublay about 60: broad round face, fair-to-ruddy skin, dark eyes,
+  thin moustache and small beard, well-built; single-color Mongol crossed-collar
+  court robe, small rounded pale hat with narrow brim and knob, hair in looped
+  braids behind ears. Avoid Qing dragon robe, imperial yellow, queue, crown,
+  court armor and fur-and-leather barbarian dress. No Ming or Qing yellow-tiled
+  palace roofs, writing, inscriptions, pseudo-script, seals, signatures, modern
+  objects, photography. Use attached plates only as style references, invent a
+  distinct composition.
+negative: Qing dragon robe, imperial yellow, queue, crown, court armor, fur-and-leather barbarian dress, Ming or Qing yellow-tiled roofs, writing, inscriptions, pseudo-script, seals, signatures, modern objects, photography
+inputs:
+  - file: manuscript/assets/plates/I-13-mares-milk-libation.png
+    role: Yuan court style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-3-presentation-at-kaiping.png
+    role: Yuan court style reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Kaan, ritual specialists and floating goblets present; the illusion follows Polo's account.
+  sacred_figures: None.
+  idiom_and_ground: Yuan court idiom and aged silk.
+  artifact_disclosure: Included in proposed caption; account attributed to Polo.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

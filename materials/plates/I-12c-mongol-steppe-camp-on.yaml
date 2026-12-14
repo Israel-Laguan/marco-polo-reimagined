@@ -1,0 +1,40 @@
+plate: I-12c
+subject: Mongol steppe camp on the move
+tradition: Ilkhanid Persian manuscript painting
+caption: >-
+  A Mongol camp travels with felt dwellings and covered wagons. The wagon
+  forms are conjectural reconstructions from written accounts. Modern
+  illustration in the manner of Ilkhanid Persian manuscript painting. Not a
+  historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-08
+prompt: >-
+  Use case: historical-scene. Original 4:3 landscape book vignette in Ilkhanid
+  Persian manuscript painting, Jami' al-Tawarikh manner: flat mineral pigments,
+  fine dark contours, stacked landscape and lightly aged paper. A Mongol steppe
+  camp on the move: round felt Mongol gers with low, straight roof poles (no
+  bent-pole Turkic yurts), and black-felt covered two-wheeled wagons drawn by
+  oxen or camels with travelers alongside. These wagons are conjectural
+  reconstructions from written accounts. Attached images are style and palette
+  references only; make a new composition. No Safavid turbans, script,
+  lettering, pseudo-script, inscriptions, seals, signatures, modern objects or
+  photography.
+negative: bent-pole Turkic yurts, Safavid turbans, script, lettering, pseudo-script, inscriptions, seals, signatures, modern objects, photography
+inputs:
+  - file: manuscript/assets/plates/I-12-cane-divination.png
+    role: Ilkhanid style reference
+    rights: project-owned generated plate; see its sidecar
+  - file: manuscript/assets/plates/I-10-pamier-crossing.png
+    role: landscape and palette reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified PNG output; 1448 by 1086 pixels.
+review:
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Low straight roof poles, black covered wagons, oxen and camels visible; sled-like conveyances and wagon construction are conjectural.
+  sacred_figures: None.
+  idiom_and_ground: Persian manuscript palette on aged paper.
+  artifact_disclosure: Included in proposed caption; wagon reconstruction identified.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and historical editorial review pending.

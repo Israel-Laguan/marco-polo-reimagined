@@ -1,0 +1,37 @@
+plate: I-9b
+subject: Badakhshan red spinel in marble
+tradition: Ilkhanid Persian manuscript natural-history vignette
+caption: >-
+  A conjectural study of red spinel crystals in Badakhshan marble, the stone
+  historically called balas ruby. Modern illustration in the manner of
+  Ilkhanid Persian manuscript painting. Not a historical artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: 2026-12-07
+prompt: >-
+  Use case: scientific-educational. 4:3 landscape manuscript natural-history
+  vignette in Ilkhanid Persian Jami' al-Tawarikh palette on lightly aged paper.
+  A single rough hand-sized chunk of pale white and ochre marble with natural
+  rose-red spinel crystals partly embedded in its broken surface, crystals
+  bounded by simple triangular faces, octahedral mineral habit, unpolished and
+  imperfect. A small plain brass balance scale rests beside the specimen. Show
+  only the specimen and scale; no people or hands, no magnifier, no cut or
+  polished gems, no jewelry. The attached plate is palette and ground reference
+  only; new composition. No writing, numerals, glyphs, inscriptions, seals,
+  signatures, modern objects or photography.
+negative: people, hands, magnifier, cut or polished gems, jewelry, writing, numerals, glyphs, inscriptions, seals, signatures, modern objects, photography
+inputs:
+  - file: manuscript/assets/plates/I-9-balas-mines.png
+    role: Ilkhanid mineral palette and paper ground reference
+    rights: project-owned generated plate; see its sidecar
+processing: Copied unmodified second-round PNG output; 1448 by 1086 pixels.
+review:
+  rounds: First candidate rejected for a magnifier and gem-like facets; recorded in materials/plates/drafts/I-9b/.
+  script_and_seals: No obvious script, seal or signature observed.
+  period_and_scene: Octahedral pink-red crystals in pale rock and a balance present; simplified mineral rendering is conjectural, not a specimen photograph.
+  sacred_figures: None.
+  idiom_and_ground: Persian manuscript palette on aged paper.
+  artifact_disclosure: Included in proposed caption; conjectural nature identified.
+  print: 1448 pixels wide exceeds the 918-pixel minimum; inspect effective resolution in the finished PDF.
+  status: Accepted for filing; final print proof and geological editorial review pending.

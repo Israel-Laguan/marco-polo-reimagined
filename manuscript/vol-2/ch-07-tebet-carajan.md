@@ -26,6 +26,8 @@ At the first inhabited stretch beyond the forest, a traveller’s ring buys a cu
 
 For wares a merchant can weigh on a balance, turn to Tebet’s musk. Trained dogs hunt the small deer the Book names *Gudderi*. At market, salt serves where the Kaan’s paper notes pass elsewhere [6]. Polo credits Tebet with eight kingdoms, rivers yielding gold dust, fine woollens, and cinnamon. Coral fetches a handsome price from buyers who hang it around women’s necks and sacred images [7]. A merchant riding west from the plains who packed coral beads in his saddlebag finds eager buyers long before he sees another silver mint. Even a handful of red Mediterranean coral buys mountain provisions faster than coin.
 
+![A Tibetan necklace of red coral and turquoise. The ornament is a later museum piece, not a thirteenth-century object, and shows coral worn at the neck as the Book describes.](../assets/public-domain/II-7c-traditional-tibetan-red-coral.jpg){#fig-ii-7c width=65%}
+
 Mastiffs the size of donkeys prowl through the tale, bold enough to hunt a fierce wild ox called *Beyamini* alongside mountain sakers and lanner falcons [8]. Astrologers and enchanters work feats Polo refuses to describe on the grounds that no good can come of telling them. At the same time, he asserts that Tebet and every province ahead obey the Great Kaan [9]. A distant court that claims authority over hills like these needs something valuable inside them to justify sending tax collectors up the pass.
 
 ---
@@ -36,9 +38,13 @@ Hang a hat on a doorway in Caindu, and you read an unexpected rule of hospitalit
 
 Small change in Caindu goes straight into the soup pot. Watch brine poured into moulds until half-pound salt cakes emerge, flat beneath and rounded on top. The prince’s officers stamp each loaf and value eighty cakes to a *saggio* of fine gold [13], [14]. Out in the lonely mountain tribes where gold and musk abound without city markets, that same *saggio* of gold buys only sixty, fifty, or forty salt cakes [15]. Pause and watch a mountain customer chip a corner off his currency to season a boiling pot of broth. Down in town, whole stamped cakes stay intact like silver coins. Up in the hills, you can literally eat your small change when dinner calls for salt. Every cake carries the prince’s stamp so nobody trims half a loaf in town and passes it off at full weight, yet out beyond the market gates the pot matters more than the seal.
 
+![Salt cakes made and used at Caindu as described in the Ramusio version. *(Modern illustration in the manner of Dali kingdom scroll painting. Not a historical artifact. This edition.)*](../assets/plates/II-7a-stamped-salt-cake-currency.png){#fig-ii-7a width=68%}
+
 At table, Caindu serves lake fish alongside wine brewed from wheat, rice, and spices. Above the road stand trees with narrow laurel-like leaves and pale blossoms that Polo calls cloves—more likely cassia [16]. Even a sharp merchant who knows every spice price on the Rialto has to grope for a word when he sees unfamiliar bark and blossoms growing on a mountain tree.
 
 Ten days’ riding past scattered villages brings the road to the Brius (Jinsha River crossing). Gold dust glitters in the sand, and cinnamon spices the riverbanks [17]. Across that water stretches Carajan (Yunnan), divided into seven kingdoms under Sentemur (Esen-Temür). Introduced here as Cublay (Kublai)’s son, Sentemur appears later—more accurately, at Vochan (Baoshan)—as his grandson [18]. Watching those princes shift across the pages helps date the reports to the late 1270s or early 1280s. The information reads like knowledge gathered on an imperial errand or picked up from officials serving in the south-west.
+
+![The Jinsha River gorge, which the Book calls the Brius, in Yunnan, with the Dali (Talifu) basin to the west. The photograph is modern.](../assets/field-guide/II-7e-jinsha-river-brius-gorge.jpg){#fig-ii-7e width=65%}
 
 ---
 
@@ -46,9 +52,13 @@ Five days past the crossing, farms give way to the bustling markets of Yachi (Ku
 
 Salt wells feed boiling pans and fill the governor’s purse [21]. In the market square, eighty white cowrie shells count out one weight of silver, worth two Venetian groats, and eight weights of silver buy one of gold [22]. A European listener who has never seen a cowrie shell might recognize the shiny white shell sewn onto a hound’s collar. Marco gets him from a dog-collar ornament to a working exchange rate in a single breath.
 
+![A Yunnan bronze cowrie container filled with cowrie shells (*Monetaria moneta*) from the Dian tradition. The silver-to-gold ratios of eight to one and six to one are Polo’s own reports.](../assets/public-domain/II-7b-yunnan-bronze-cowrie-shell.jpg){#fig-ii-7b width=65%}
+
 Ten days farther west stands Talifu (Dali), a second capital sharing Carajan’s name and governed by Cogachin (Hügechi), a true son of the Kaan [23]. Gold washes down in river grains and comes in heavier nuggets from the hills. Here six weights of silver buy one of gold, and the cowries arrive up trade paths from India [24]. Watch those bullion scales tilt as we ride west: eight silver for one gold at Yachi, six for one at Talifu—and an even sharper bargain waiting five days ahead.
 
 Before you spur onward, look at a heavy track dragging out of the river mud. Polo sets a huge two-legged serpent here with eyes wider than bread loaves and a tail leaving a furrow like a dragged wine-cask. A native crocodilian is the usual reading, grown considerably in the telling [25]. Hunters bury iron-spiked logs along its nightly slide to the water, wait till circling crows call over the carcass, and slice out the gall [26]. Buyers pay a prince’s ransom for that gall as a sovereign cure for everything from difficult childbirth to rabid dog-bites [27].
+
+![A Chinese alligator (*Alligator sinensis*), a native crocodilian and the usual reading of Carajan’s “two-legged serpent.” The exact species is open, and the loaf-sized eyes, the two legs, and the crow-alerted traps (partly Ramusio-only) are embellishments.](../assets/field-guide/II-7d-native-crocodilian-carajans-two.jpg){#fig-ii-7d width=65%}
 
 Spare a glance too for the stout hill ponies bound for India, docked in the tail and ridden long in the stirrups like Frenchmen. Warriors wear boiled leather and carry spears, shields, and poisoned crossbow bolts [28]. Bold captives keep a phial of that poison concealed to swallow before torture, while captors race to force emetics down their throats [29]. Darker still, the Book claims old-time hosts once murdered noble guests in their beds so the dead man’s wisdom and good fortune might stay inside the house, until Mongol rule stamped the practice out [30].
 
@@ -57,6 +67,8 @@ Spare a glance too for the stout hill ponies bound for India, docked in the tail
 Five days farther on lies Zardandan (western Yunnan), the country of the Gold-Teeth. At Vochan, men fit thin gold cases over both upper and lower rows of teeth [31] and prick dark bands into their arms and legs with five needles bound together [32]. Men ride to war and hunt while their wives and enslaved war-captives manage all trade and household work [33].
 
 Step inside a house where a child has just been born, and every European expectation flips upside down. Once the baby is washed and swaddled, the mother rises from bed to run the household and wait upon guests. Meanwhile the father climbs under the covers for forty days, cradling the newborn and receiving neighbours who come to congratulate him on his share of the labour [34]. Picture bringing a birth gift to the front door and finding the father propped on pillows receiving visitors while his wife pours the rice wine.
+
+![A father receives visitors with a newborn, beside a split debt tally, as described in the travel account. The forty-day detail is found only in Ramusio. *(Modern illustration in the manner of Dali kingdom scroll painting. Not a historical artifact. This edition.)*](../assets/plates/II-7f-couvade-and-split-wooden.png){#fig-ii-7f width=68%}
 
 Business deals need no parchment clerks. Two traders take a wooden stick, cut matching notches across the grain, and split it cleanly down the middle. Each party keeps one half until repayment reunites the two halves of the tally [35]. Without churches or temples, a house facing illness sends for spirit-healers instead. They beat drums and dance until one collapses possessed by the offending spirit, demanding black-headed sheep, spiced liquor, lights, and fragrant wood. Once the spirit relents, even the fallen dancer rises to join the feast [36].
 
