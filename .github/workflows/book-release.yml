@@ -65,7 +65,12 @@ jobs:
       - name: Publish the newest verified package
         run: |
           release=$(find build/uploads -mindepth 1 -maxdepth 1 -type d -name 'book-release-*' | sort -V | tail -1)
-          test -n "$release"
+          # A single matching artifact is extracted flat into build/uploads, not a subfolder.
+          release=${release:-build/uploads}
+          if [ -z "$(ls -A "$release")" ]; then
+            echo "::error title=Release package missing::No files were downloaded from the book-release artifact"
+            exit 1
+          fi
           mv "$release" build/release
           python3 tools/ci/github_release.py publish
         env:
