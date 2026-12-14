@@ -1,0 +1,38 @@
+plate: III-11
+subject: A caravan evokes Bento de Góis crossing the Pamir in 1603
+tradition: Persianate manuscript painting
+caption: A caravan evokes Bento de Góis’s crossing of the Pamir in 1603. The travellers, route and landscape
+  are imagined. Modern illustration in the manner of Persianate manuscript painting. Not a historical
+  artifact. This edition.
+generator: OpenAI built-in image_gen in Codex
+model: version not disclosed
+job_id: none, chat output
+date: '2026-12-14'
+prompt: Original early seventeenth-century Persianate miniature inspired by manuscript painting, delicate
+  contours, mineral pigments, lightly aged paper, 4:3 landscape. An anonymous traveller with a modest
+  caravan of pack animals crosses a high rugged Pamir mountain pass in late autumn, barren rocky peaks
+  and patches of snow, practical travel robes and simple packs. This evokes Bento de Gois's 1603 journey
+  without asserting a likeness, exact route or companions. No text, pseudo-writing, inscriptions, signatures,
+  seals, watermarks, sacred figures, modern objects or photography. Use supplied image as style reference
+  only; do not copy composition.
+inputs:
+- file: manuscript/assets/plates/I-10-pamier-crossing.png
+  role: style reference only; composition not copied
+  rights: project-owned generated plate; see its sidecar
+historical_references:
+- source: Yule–Cordier, Book I ch. 32 note 2, research/refs/yule-vol1.txt; chapter III-11 note 23.
+  rights: historical text consulted locally; no source image reproduced
+historical_cautions: Yule reports the late-autumn crossing and cold; the travellers, animals, route and
+  landscape are imagined, not a portrait or a record of the party.
+processing: RGB PNG, 1448 × 1086 pixels; embedded sRGB profile, assuming sRGB for untagged output; no
+  crop or resampling.
+review:
+  script_and_seals: No writing, seals or signatures observed.
+  period_and_scene: Yule reports the late-autumn crossing and cold; the travellers, animals, route and
+    landscape are imagined, not a portrait or a record of the party.
+  sacred_figures: None observed.
+  idiom_and_ground: Persianate manuscript-inspired colour and contours on lightly aged paper; interpretive
+    rather than a facsimile.
+  artifact_disclosure: Included in caption.
+  print: 1448 px across; at 68% of 4.5 in text width, approximately 473 ppi.
+  status: Accepted after visual review; verify final PDF placement.

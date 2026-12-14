@@ -81,6 +81,9 @@ The sidecar `.yaml` files record prompts, generation details, and review for the
 
 | Local file | Plate | Tradition | Generator | Placement |
 |------------|-------|-----------|-----------|---|
+| `plates/I-2-envoys-at-bukhara.png` | I-2 The elder Polo brothers meet eastbound envoys at Bukhara | Ilkhanid Persian manuscript painting | Codex built-in image_gen, 2026-12-14 | [I-2](../../materials/plates/I-2-envoys-at-bukhara.yaml) |
+| `plates/III-11-gois-pamir-crossing.png` | III-11 A caravan evokes Bento de Góis crossing the Pamir in 1603 | Persianate manuscript painting | Codex built-in image_gen, 2026-12-14 | [III-11](../../materials/plates/III-11-gois-pamir-crossing.yaml) |
+| `plates/III-12-rubruck-mares-milk.png` | III-12 A friar tastes fermented mare’s milk in a steppe camp | Ilkhanid Persian manuscript painting | Codex built-in image_gen, 2026-12-14 | [III-12](../../materials/plates/III-12-rubruck-mares-milk.yaml) |
 | `plates/III-9b-cocachins-farewell-to-the.png` | III-9b Cocachin’s farewell to the Polos | Ilkhanid manuscript painting | Codex built-in image_gen, 2026-12-08 | [III–9b](../../materials/plates/III-9b-cocachins-farewell-to-the.yaml) |
 | `plates/III-8c-sun-drying-sardines-on.png` | III-8c Drying fish on the Arabian shore | Baghdad school manuscript painting | Codex built-in image_gen, 2026-12-08 | [III–8c](../../materials/plates/III-8c-sun-drying-sardines-on.yaml) |
 | `plates/III-5d-the-chalk-circle-around.png` | III-5d The chalk circle and king’s horse | Chola temple mural | Codex built-in image_gen, 2026-12-08 | [III–5d](../../materials/plates/III-5d-the-chalk-circle-around.yaml) |
