@@ -425,3 +425,16 @@ These generated working references were prepared on 2026-11-21 for editorial rev
 | III-12c | `field-guide/III-12c-pre-ming-rammed-earth.jpg` | [File:Great Wall of Han Dynasty.jpg](https://commons.wikimedia.org/wiki/File:Great_Wall_of_Han_Dynasty.jpg) | 慕尼黑啤酒 (Wikimedia Commons) | CC BY-SA 3.0 |
 | III-12d | `public-domain/III-12d-early-il-milione-manuscript.jpg` | [File:MS Bodl 264 54v margin detail puppet show.png](https://commons.wikimedia.org/wiki/File:MS_Bodl_264_54v_margin_detail_puppet_show.png) | Flemish illuminator Jehan de Grise and his workshop, 1338-1344 | Public domain |
 | III-11e | `public-domain/III-11e-annotated-commentary-page-from.jpg` | [Yule–Cordier 1903, vol. 1, p. 61](https://archive.org/details/bookofsermarcopo01polouoft/page/n352/mode/1up) | Yule and Cordier, 1903; University of Toronto via Internet Archive | Public domain |
+
+## Endpapers
+
+Drawn by [`endpaper_maps.py`](../../tools/media/endpaper_maps.py) from [`materials/figures/data/E1–E6.yaml`](../../materials/figures/data/). Each file names its painted scenes; their tools and prompts are in the plate, place and character tables above.
+
+| File | Credit |
+|---|---|
+| `endpapers/E1-world-1271.jpg` | Map drawn for this edition from Natural Earth data. Painted scenes and figures made with AI image tools |
+| `endpapers/E2-travels-of-the-polos.jpg` | Map drawn for this edition from Natural Earth data. Painted scenes and figures made with AI image tools. Caravan: 1959 hand-coloured facsimile of the 1375 Catalan Atlas, Library of Congress, Geography and Map Division, cropped |
+| `endpapers/E3-mongol-world.jpg` | Map drawn for this edition from Natural Earth data. Painted scenes and figures made with AI image tools |
+| `endpapers/E4-frontiers-and-wars.jpg` | Map drawn for this edition from Natural Earth data. Painted scenes and figures made with AI image tools |
+| `endpapers/E5-seas-and-return.jpg` | Map drawn for this edition from Natural Earth data. Painted scenes and figures made with AI image tools |
+| `endpapers/E6-people-of-the-book.jpg` | Collage made for this edition. Figures and scenes made with AI image tools |

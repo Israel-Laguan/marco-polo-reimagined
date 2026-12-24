@@ -15,6 +15,10 @@
         "colour": "A8432B",
         "credit": "Marco Polo dictating to Rustichello in Genoa. Modern illustration in the manner of Italian Gothic illumination."
       },
+      "endpapers": {
+        "front": "endpapers/E1-world-1271.jpg",
+        "back": "endpapers/E2-travels-of-the-polos.jpg"
+      },
       "files": [
         "front-01-world-before-the-road.md",
         "front-02-maps-outbound.md",
@@ -44,6 +48,10 @@
         "image": "public-domain/II-front_npm-yuan-album-khubilai.jpg",
         "colour": "8A6414",
         "credit": "Kublai Khan, from the album of Yuan emperors, National Palace Museum, Taipei."
+      },
+      "endpapers": {
+        "front": "endpapers/E3-mongol-world.jpg",
+        "back": "endpapers/E4-frontiers-and-wars.jpg"
       },
       "files": [
         "front-01-yuan-china-context.md",
@@ -76,6 +84,10 @@
         "image": "plates/III-10-tartar-coat-jewels.png",
         "colour": "1F5A85",
         "credit": "The Polos uncover the jewels in their coats. Modern illustration in the manner of Venetian Gothic."
+      },
+      "endpapers": {
+        "front": "endpapers/E5-seas-and-return.jpg",
+        "back": "endpapers/E6-people-of-the-book.jpg"
       },
       "files": [
         "front-01-indian-ocean-world.md",

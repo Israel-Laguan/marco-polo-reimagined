@@ -85,6 +85,7 @@ def build_volume(name, grammar):
     command(BUILD, name, env={**os.environ, "BOOK_STRICT": "1"})
     command(BUILD, "txt", name)
     command(BUILD, "cover", name)
+    command(BUILD, "endpapers", name)
     pdf = OUTPUT / f"{name}.pdf"
     cover = OUTPUT / f"{name}-cover.pdf"
     check_fonts(pdf)
@@ -96,6 +97,7 @@ def build_volume(name, grammar):
         raise ValueError(f"{pdf}: expected 6 × 9 inch trim")
     result["txt_sha256"] = sha256(text)
     result["cover_visual_sha256"] = fingerprint(cover)["visual_sha256"]
+    result["endpapers_visual_sha256"] = fingerprint(OUTPUT / f"{name}-endpapers.pdf")["visual_sha256"]
     result["epub_sha256"] = build_epub(name, check=grammar)
     result["layout_warnings"] = sum(
         "Overfull " in line for line in (OUTPUT / f"{name}.log").read_text(errors="replace").splitlines()
@@ -170,7 +172,7 @@ def release_files(version, volumes):
     directory.mkdir(exist_ok=True)
     prefix = f"the-book-of-the-million-v{version}"
     for name in volumes:
-        for suffix in (".pdf", "-cover.pdf", ".txt", ".epub"):
+        for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub"):
             shutil.copyfile(OUTPUT / f"{name}{suffix}", directory / f"{prefix}-{name}{suffix}")
     pack_latex(directory / f"{prefix}-latex.zip", volumes)
     assets = sorted(p for p in directory.iterdir() if p.name != "SHA256SUMS")
@@ -220,7 +222,8 @@ def main():
                     proof["volumes"] = data["volumes"]
                     break
     for name, result in results.items():
-        metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256", "cover_visual_sha256")
+        metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256", "cover_visual_sha256",
+                   "endpapers_visual_sha256")
         if any(result[key] != proof["volumes"][name][key] for key in metrics):
             raise SystemExit(f"{name}: release build differs from the approved proof")
     if version != proof["version"]:

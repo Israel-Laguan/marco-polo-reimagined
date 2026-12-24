@@ -1,0 +1,67 @@
+# Volume I, back endpaper: the whole journey, with the sourced route of map A1.
+id: E2
+file: E2-travels-of-the-polos
+centre: [66, 24.5]
+width_km: 14000
+extent: [-10, 145, -35, 72]
+roses: [[-4, 60], [18, 137]]
+routes: [{from: A1, kind: routes}]
+cartouche:
+  x: 0.35
+  y: 5.05
+  w: 2.75
+  title: "The Travels"
+  size: 17
+  text: "Venice to Venice, 1271–1295"
+  legend:
+    - ["#A8432B", stated, "Volume I: out to the Khan"]
+    - ["#B7871F", stated, "Volume II: in the Khan’s service"]
+    - ["#1F5A85", stated, "Volume III: the voyage home"]
+    - ["#2B2119", inferred, "course reconstructed"]
+    - ["#2B2119", reported, "reported, not travelled"]
+regions:
+  - {name: Persia, at: [33.6, 57.5], size: 10}
+  - {name: India, at: [21.5, 79], size: 13, spacing: 0.4}
+  - {name: Tartary, at: [42.9, 66.5], size: 8.5, spacing: 0.4}
+  - {name: Cathay, at: [35.6, 108], size: 9.5}
+  - {name: Manzi, at: [27.6, 111.6], size: 9.5}
+  - {name: Tebet, at: [32, 89], size: 11, spacing: 0.4}
+  - {name: Arabia, at: [21, 47], size: 10}
+seas:
+  - {name: Sea of India, at: [11.5, 63], size: 12}
+mountains:
+  - [[44.2, 6.8], [46.3, 8.5], [47, 12.5]]
+  - [[43.4, 41], [42.3, 46.5]]
+  - [[34, 47.5], [30.5, 52]]
+  - [[35.5, 69], [37.8, 73.5], [35, 77], [31, 80], [28.5, 85], [27.8, 91], [28.5, 96]]
+  - [[41, 72.5], [42, 78], [43.2, 85], [42.8, 92]]
+  - [[50, 86], [48, 91], [46, 97]]
+places:
+  - {id: venice, name: VENICE, note: "1271 and 1295", icon: city, size: 1, pos: e}
+  - {id: constantinople, name: Constantinople, icon: city, pos: "n", size: 3}
+  - {id: trebizond, name: Trebizond, pos: "n", size: 3}
+  - {id: acre, name: Acre, icon: city, pos: sw, size: 3}
+  - {id: ayas, name: Layas, pos: w, size: 3}
+  - {id: tauris, name: Tauris, icon: city, pos: ne, size: 3}
+  - {id: kerman, name: Kerman, pos: ne, size: 3}
+  - {id: hormos, name: Hormos, icon: city, pos: sw, size: 3}
+  - {id: balc, name: Balc, pos: "n", size: 3}
+  - {id: cascar, name: Cascar, pos: "n", size: 3}
+  - {id: cotan, name: Cotan, pos: s, size: 3}
+  - {id: sachiu, name: Sachiu, pos: "n", size: 3}
+  - {id: chandu, name: CHANDU, note: "the Khan’s court, 1275", icon: palace, size: 1, pos: w}
+  - {id: cambaluc, name: Cambaluc, icon: palace, pos: e, size: 3}
+  - {id: sindafu, name: Sindafu, pos: w, size: 3}
+  - {id: vochan, name: Vochan, pos: w, size: 3}
+  - {id: kinsay, name: Kinsay, icon: city, pos: e, size: 3}
+  - {id: zayton, name: Zayton, note: "likely departure", icon: city, pos: e, size: 3}
+  - {id: chamba, name: Chamba, pos: e, size: 3}
+  - {id: samara, name: Samara, note: "five months ashore", pos: s, size: 3}
+  - {id: seilan, name: Seilan, pos: e, size: 3}
+  - {id: melibar, name: Melibar, pos: w, size: 3}
+scenes:
+  - {image: materials/places/ayas-sheet.png, crop: [0.05, 0.07, 0.95, 0.93], x: 0.35, y: 0.3, w: 1.75, caption: "Layas, gate to Asia"}
+  - {image: manuscript/assets/public-domain/III-12-alt_loc1959-facsimile-caravan.jpg, crop: [0.03, 0.1, 0.97, 0.66], x: 2.95, y: 0.28, w: 4.3, caption: "A caravan to Cathay, from the Catalan Atlas of 1375"}
+  - {image: materials/places/cambaluc-sheet.png, crop: [0.01, 0.02, 0.99, 0.98], x: 8.1, y: 0.3, w: 2.15, caption: "Cambaluc, the winter capital"}
+  - {image: archive/artwork/plates/III-9-court-farewell.png, crop: [0.0, 0.0, 1.0, 1.0], x: 3.6, y: 5.62, w: 3.4, caption: "Farewell to the Khan"}
+  - {image: materials/places/zayton-sheet.png, crop: [0.01, 0.02, 0.99, 0.98], x: 7.75, y: 6.15, w: 2.5, caption: "The harbour of Zayton"}

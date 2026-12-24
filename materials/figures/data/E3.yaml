@@ -1,0 +1,85 @@
+# Volume II, front endpaper: the Mongol world and its sights. Areas are the sourced ones of A2, A7 and A14.
+id: E3
+file: E3-mongol-world
+projection: albers
+centre: [88, 38]
+parallels: [25, 52]
+outline: true
+river_rank: 3
+width_km: 11000
+extent: [5, 170, -12, 82]
+roses: [[8, 88], [20, 143]]
+areas:
+  - {from: A14, kind: areas, slice: [0, 3], colour: "#9C2F1E"}
+  - {from: A2, kind: areas, slice: [3, 4], colour: "#9C2F1E"}
+  - {from: A7, kind: areas, colour: "#9C2F1E"}
+cartouche: {x: 0.35, y: 0.35, w: 3.0, title: "The Mongol World", size: 18, text: "Sights of the Khans’ lands,\nas the Book tells them.\nThe red line is approximate."}
+regions:
+  - {name: Persia, at: [31.5, 57.5], size: 10}
+  - {name: Cathay, at: [36.6, 110.5], size: 11}
+  - {name: Manzi, at: [27.4, 112.5], size: 11}
+  - {name: Tebet, at: [32, 90], size: 11, spacing: 0.4}
+  - {name: India, at: [22, 79], size: 12, spacing: 0.4}
+seas:
+  - {name: Sea of India, at: [12, 88], size: 11}
+mountains:
+  - [[45.2, 6.8], [47, 12]]
+  - [[45, 24.5], [48.5, 24]]
+  - [[43.4, 41], [42.3, 46.5]]
+  - [[37.2, 31], [37.8, 37], [38.5, 43]]
+  - [[36.8, 49], [36, 53]]
+  - [[35.5, 46], [32, 50], [29, 54]]
+  - [[52, 58.5], [58, 59.5], [64, 60]]
+  - [[34.5, 67], [36.5, 71.5], [38, 73.5]]
+  - [[36, 75], [33.5, 78], [30.5, 81], [28.3, 85], [27.8, 90], [28.5, 95]]
+  - [[36.2, 78], [36, 84], [36, 90], [35.5, 96]]
+  - [[41.2, 72.5], [42, 78], [43.2, 85], [42.8, 92]]
+  - [[50, 86], [48, 91], [46, 97]]
+  - [[52, 95], [52, 101]]
+  - [[31, 99.5], [28, 99.8], [25.5, 99.5]]
+  - [[33.8, 105], [33.7, 110]]
+  - [[45, 119.5], [50, 121.5]]
+  - [[19, 73.8], [13, 75.5]]
+# Broad natural zones, painted by eye for an illustrated endpaper; not a dataset.
+terrain:
+  - {colour: "#C2C487"}
+  - {colour: "#9DB478", paths: [[[60, -10], [72, 20], [72, 45], [50, 40], [46, 30], [36, 20], [36, -10]]]}
+  - {colour: "#7F9E70", paths: [[[55, 38], [56, 60], [55, 80], [53, 100], [50, 112], [47, 128], [44, 137], [60, 145], [67, 140], [67, 90], [66, 40]]]}
+  - {colour: "#C9CDB9", paths: [[[68, 40], [70, 170], [84, 170], [84, 40]]]}
+  - {colour: "#EACB8C", blur: 34, paths: [[[34, -10], [33, 12], [31, 35], [31, 45], [29, 48], [22, 60], [12, 52], [12, 44], [14, 30], [14, -10]]]}
+  - {colour: "#DDBB80", paths: [[[37, 45], [37, 58], [35, 66], [26, 67], [25, 58], [30, 49]]]}
+  - {colour: "#E9CC8E", paths: [[[45, 53], [46, 62], [44, 68], [40, 65], [37, 60], [40, 54]], [[29.5, 71], [27.5, 75], [24, 71], [25, 68]]]}
+  - {colour: "#EFD398", blur: 18, paths: [[[41, 78], [41.3, 87], [40, 92], [37.5, 87], [37, 79]]]}
+  - {colour: "#E0BF85", paths: [[[45, 92], [45.5, 105], [44.5, 113], [41, 110], [39, 102], [40.5, 94]]]}
+  - {colour: "#C8B097", paths: [[[36, 78], [37.5, 92], [37, 100], [32, 101], [28.8, 95], [29, 86], [32, 79]]]}
+  - {colour: "#A9BC70", paths: [[[31, 74], [27, 85], [25.5, 92], [21, 88], [8, 80], [7, 76], [19, 72], [24, 74]]]}
+  - {colour: "#BFC57C", paths: [[[41, 114], [40, 120], [35, 121], [33.5, 117], [34, 108], [38, 109]]]}
+  - {colour: "#8FB06C", paths: [[[43, 122], [47, 126], [42, 131], [40, 124]], [[33, 104], [33, 122], [24, 120], [21, 109], [22, 100], [28, 101]]]}
+  - {colour: "#79A562", paths: [[[24, 92], [23, 107], [10, 111], [0, 106], [-12, 106], [-12, 150], [8, 128], [20, 123], [8, 97], [16, 93]]]}
+  - {colour: "#87AB69", paths: [[[39, 125], [38, 129], [34, 129], [34, 125]], [[46, 140], [44, 147], [34, 142], [30, 129], [35, 131]]]}
+places:
+  - {id: cambaluc, name: CAMBALUC, note: "palace of the Great Khan;\npaper made into money", icon: palace, size: 1, pos: e}
+  - {id: chandu, name: CHANDU, note: "a palace of gilded cane", icon: palace, pos: "n"}
+  - {id: caracoron, name: Caracoron, note: "the old capital", icon: tent, pos: "n"}
+  - {id: kinsay, name: KINSAY, note: "the City of Heaven,\ntwelve thousand bridges", icon: city, size: 2, pos: e}
+  - {id: zayton, name: Zayton, note: "harbour of pepper", icon: city, size: 3, pos: e}
+  - {id: yanju, name: Yanju, note: "Marco’s claimed post", size: 3, pos: "n"}
+  - {id: kenjanfu, name: Kenjanfu, note: "", icon: city, size: 3, pos: w}
+  - {id: sindafu, name: Sindafu, note: "the covered bridge", icon: city, size: 3, pos: w}
+  - {id: yachi, name: Yachi, note: "cowries for coin", size: 3, pos: w}
+  - {id: lop, name: Desert of Lop, note: "voices in the sand", size: 3, pos: "n"}
+  - {id: sachiu, name: Sachiu, size: 3, pos: e}
+  - {id: cotan, name: Cotan, note: "jade rivers", size: 3, pos: s}
+  - {id: samarcan, name: Samarcan, icon: city, size: 3, pos: "n"}
+  - {id: badashan, name: Badashan, note: "balas rubies", size: 3, pos: sw}
+  - {id: sarai, name: SARAI, note: "tents of the Golden Horde", icon: tent, pos: "n"}
+  - {id: tauris, name: TAURIS, note: "market of pearls and silk", icon: city, pos: sw}
+  - {id: baudas, name: Baudas, note: "the Caliph’s treasure", icon: city, size: 3, pos: s}
+  - {id: mien, name: Mien, note: "towers of gold and silver", size: 3, pos: s}
+  - {id: chipangu, name: Chipangu, note: "never conquered", size: 3, pos: s}
+scenes:
+  - {image: materials/places/kinsay-sheet.png, crop: [0.01, 0.02, 0.99, 0.98], x: 7.45, y: 6.15, w: 2.75, caption: "Kinsay and the West Lake"}
+  - {image: materials/places/chandu-sheet.png, crop: [0.01, 0.02, 0.99, 0.98], x: 7.75, y: 0.35, w: 2.5, caption: "Chandu, the summer capital"}
+  - {image: archive/artwork/plates/III-9-court-farewell-palace-revised.png, crop: [0.0, 0.0, 0.535, 1.0], x: 0.35, y: 5.55, w: 2.0, caption: "The Khan receives his guests"}
+figures:
+  - {image: materials/characters/kublai-1280-sheet.webp, seal: 5, crop: [0.36, 0.0, 1.0, 1.0], x: 5.3, y: 0.3, w: 1.6, name: Kublai Khan}

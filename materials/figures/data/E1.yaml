@@ -1,0 +1,63 @@
+# Volume I, front endpaper: the world as the Polos leave Venice in 1271.
+id: E1
+file: E1-world-1271
+centre: [65, 30]
+width_km: 16800
+extent: [-28, 162, -38, 80]
+roses: [[-13, 78], [38, -14]]
+cartouche: {x: 4.15, y: 6.35, w: 3.1, title: "The World in 1271", size: 18, text: "Marco Polo is about seventeen.\nThe Khan’s court lies three and a half years away."}
+regions:
+  - {name: France, at: [46.9, 3.2], size: 7.4, spacing: 0.02}
+  - {name: Egypt, at: [23, 28.5], size: 9.5}
+  - {name: Arabia, at: [23.6, 46.6], size: 9.5}
+  - {name: Persia, at: [30.2, 60.5], size: 9.5}
+  - {name: India, at: [21.5, 79.5], size: 13, spacing: 0.4}
+  - {name: Tartary, at: [50.8, 64], size: 15, spacing: 0.7}
+  - {name: Cathay, at: [36.2, 107], size: 12, spacing: 0.35}
+  - {name: Manzi, at: [27, 111], size: 12, spacing: 0.4}
+  - {name: Tebet, at: [32, 88], size: 11, spacing: 0.4}
+seas:
+  - {name: Sea of India, at: [6, 64], size: 13}
+  - {name: Mediterranean Sea, at: [34, 19.5], size: 6.6, spacing: 0.04}
+  - {name: Ocean Sea, at: [17, 134], size: 12, rotate: 90}
+mountains:
+  - [[45.2, 6.8], [46.3, 8.8]]
+  - [[43.4, 41], [42.3, 46.5]]
+  - [[35.5, 69], [37.8, 73.5], [35, 77], [31, 80], [28.5, 85], [27.8, 91], [28.5, 96]]
+  - [[41, 72.5], [42, 78], [43.2, 85], [42.8, 92]]
+  - [[50, 86], [48, 91], [46, 97]]
+places:
+  - {id: venice, name: VENETIA, note: "home of the Polos", icon: city, size: 1, pos: "n"}
+  - {id: genoa, name: Genoa, note: "Venice’s rival", pos: w, size: 3}
+  - {at: [41.9, 12.5], name: ROME, note: "no Pope since 1268", icon: city, pos: sw}
+  - {at: [48.86, 2.35], name: Paris, pos: "n", size: 3}
+  - {id: constantinople, name: CONSTANTINOPLE, note: "Greek again since 1261", icon: city, pos: "n"}
+  - {at: [51.5, -0.1], name: London, pos: "n", size: 3}
+  - {at: [21.42, 39.83], name: Mecca, pos: se, size: 3}
+  - {id: ayas, name: Layas, note: "", pos: "n", size: 3}
+  - {id: acre, name: Acre, note: "Crusader port", pos: w, shift: [-24, -20], size: 3}
+  - {id: jerusalem, name: JERUSALEM, note: "oil from the lamp of\nthe Holy Sepulchre", icon: city, pos: se}
+  - {at: [30.05, 31.25], name: Cairo, note: "seat of the sultan", icon: city, pos: sw, size: 3}
+  - {id: tauris, name: Tauris, note: "city of the Ilkhans", icon: city, pos: "n", size: 3}
+  - {id: baudas, name: BAUDAS, note: "Baghdad, sacked 1258", icon: city, pos: e}
+  - {id: hormos, name: HORMOS, note: "port for India", icon: city, pos: s}
+  - {id: sarai, name: Sarai, note: "the Golden Horde", icon: tent, pos: "n", size: 3}
+  - {id: bocara, name: Bocara, pos: nw, size: 3}
+  - {id: samarcan, name: Samarcan, pos: s, size: 3}
+  - {id: cascar, name: Cascar, pos: "n", size: 3}
+  - {id: lop, name: Desert of Lop, note: "voices call stragglers", pos: "n", size: 3}
+  - {id: caracoron, name: Caracoron, note: "the first Mongol capital", icon: tent, pos: w, size: 3}
+  - {id: chandu, name: CHANDU, note: "the Khan’s summer palace", icon: palace, size: 1, pos: "n", shift: [40, 0]}
+  - {id: cambaluc, name: CAMBALUC, note: "the new capital", icon: palace, pos: e}
+  - {id: kinsay, name: Kinsay, note: "the Song capital", icon: city, pos: e, size: 3}
+  - {id: chipangu, name: Chipangu, note: "gold, by report", pos: "n", shift: [-70, 0], size: 3}
+  - {id: zayton, name: Zayton, note: "harbour of Asia", icon: city, pos: e, size: 3}
+  - {id: seilan, name: Seilan, pos: e, size: 3}
+scenes:
+  - {image: manuscript/assets/plates/III-5d-the-chalk-circle-around.png, crop: [0.02, 0.02, 0.98, 0.98], x: 8.1, y: 5.75, w: 2.1, caption: "A king of Maabar, in India"}
+  - {image: materials/places/venice-sheet.png, crop: [0.02, 0.03, 0.98, 0.97], x: 0.35, y: 5.5, w: 2.65, caption: "Venice: Saint Mark’s"}
+  - {image: materials/places/chandu-sheet.png, crop: [0.01, 0.02, 0.99, 0.98], x: 7.55, y: 0.35, w: 2.5, caption: "Chandu: the Khan’s summer city"}
+figures:
+  - {image: materials/characters/tedaldo-1270-sheet.png, crop: [0.34, 0.03, 0.66, 0.97], x: 2.35, y: 0.12, w: 0.62, name: "Tedaldo, chosen Pope in 1271"}
+  - {image: materials/characters/marco-1271-sheet.png, crop: [0.33, 0.0, 0.67, 1.0], x: 3.1, y: 5.3, w: 0.78, name: Marco Polo}
+  - {image: materials/characters/kublai-1280-sheet.webp, seal: 5, crop: [0.36, 0.0, 1.0, 1.0], x: 5.75, y: 0.3, w: 1.3, name: Kublai Khan}
