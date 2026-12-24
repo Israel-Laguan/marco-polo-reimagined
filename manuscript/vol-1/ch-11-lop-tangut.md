@@ -2,8 +2,6 @@
 ## Charchan, Lop, Tangut, Camul: Desert Voices and the Edge of Cathay
 
 > *“Even in the day-time one hears those spirits talking. And sometimes you shall hear the sound of a variety of musical instruments, and still more commonly the sound of drums.”*
-
-![The Singing Sand Dunes of Mingsha Shan near Dunhuang. The booming sound of shifting sand is the natural phenomenon behind the spirit drums of the Lop desert.](../assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg){#fig-i-11a width=65%}
 > — Marco Polo, Book 1, ch. 39 (Yule–Cordier)
 
 ---
@@ -17,6 +15,8 @@ Five days across sand bring the caravan to Lop (Charklik), where sweet water flo
 ![Map A6. The desert and Tangut road to Chandu, with reported branches to Camul, Sinju, Caracoron and the Bargu region. Tenduc is a provisional regional label near Tümed and the great bend of the Yellow River; proposed centres include the Hohhot–Togtoh area and Olon Süme, with Ordos another reading. Chingintalas and Chagannor remain unfixed. *(Map: this edition, from the Book and S-16.)*](../assets/maps/A6-lop-to-chandu.svg)
 
 Picture it at night. A rider lags behind the caravan to tighten a girth and suddenly hears someone call him by his own name. It is the exact sound he has been straining to hear. Ahead of his comrades, a straggler might halt and wait; behind them in the pitch dark, every instinct tells him to spur toward the voice. By the time he realises there is no lantern ahead, he has wandered too far from the column to find his way back. Spirits haunt these dunes, the Book warns—filling even broad daylight with *"the sound of a variety of musical instruments, and still more commonly the sound of drums"* [5]. One vivid telling even has a lost rider hear an entire ghostly cavalcade thunder past, follow it till dawn, and wake alone in the sand [6]. Centuries earlier, Buddhist pilgrims crossing these same dunes also dreaded phantom voices and goblins in the dark [7]. When a man loses his bearings on shifting sand, desert folklore fastens straight onto whatever he strains hardest to hear.
+
+![Singing sand dunes near Mesaieed, Qatar. Sliding sand can hum or boom, which offers one natural explanation for the drums travellers heard in the Desert of Lop.](../assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg){#fig-i-11a width=65%}
 
 ![A straggler hears spirit voices in the Lop desert. The ghostly cavalcade follows Ramusio’s version of the tale. The traveller and landscape are imagined. *(Modern illustration in the manner of Dunhuang wall painting. Not a historical artifact. This edition.)*](../assets/plates/I-11-lop-spirits.png){#fig-i-11-lop-spirits}
 
