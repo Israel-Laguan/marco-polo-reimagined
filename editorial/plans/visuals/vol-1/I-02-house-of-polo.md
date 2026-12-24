@@ -32,7 +32,7 @@
 ### `I-2c` — Medieval cabochon-cut rubies, sapphires, and pearls (`ARTIFACT`)
 - **Anchor:** *"Convert your silver into cut rubies, sapphires, and pearls ... fits inside a belt"*
 - **Target:** `manuscript/assets/public-domain/I-2c-medieval-cabochon-cut-rubies.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum CC0 photo (Met / V&A / British Museum) of medieval cabochon gemstones. **Caution:** Period stones were polished cabochon, not modern faceted brilliant-cuts.
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a giant modern star ruby on display, not medieval stones, and the caption says so (corrected 2026-12-24). **Caution:** Period stones were polished cabochon, not modern faceted brilliant-cuts.
 
 ### `I-2d` — Yuan-era iron *paiza* (safe-conduct tablet) with silver ’Phags-pa script (`ARTIFACT`)
 - **Anchor:** *"an inscribed Tablet of Gold, the imperial paiza"*

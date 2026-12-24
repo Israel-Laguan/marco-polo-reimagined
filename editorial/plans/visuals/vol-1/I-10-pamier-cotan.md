@@ -32,12 +32,12 @@
 ### `I-10c` — Oasis gardens and earthen lanes of Kashgar (Cascar) (`PHOTO`)
 - **Anchor:** *"Cascar (Kashgar) greets the caravan with vineyards, cotton fields, walled gardens"*
 - **Target:** `manuscript/assets/field-guide/I-10c-oasis-gardens-and-earthen.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of traditional earthen lanes and orchards around Kashgar, Xinjiang.
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows Kashgar’s old town across bare ground in 2017, not lanes and orchards, and the caption says so (corrected 2026-12-24).
 
 ### `I-10d` — Water-worn Hotan nephrite jade river cobbles ("jasper and chalcedony") (`ARTIFACT`)
 - **Anchor:** *"Waders pull smooth stones from the streams—jasper and chalcedony in the Book’s words"*
 - **Target:** `manuscript/assets/public-domain/I-10d-water-worn-hotan-nephrite.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia/museum CC photo of water-worn white/green Hotan nephrite cobbles from the Yurungkash River (Note 24).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a modern carved pendant of Hotan jade, not river cobbles, and the caption says so (Note 24; corrected 2026-12-24).
 
 ### `I-10e` — Jade gatherers wading in snowmelt streams at Cotan / Pein (`GEN`)
 - **Anchor:** *"men standing knee-deep in snowmelt water at dawn, feeling with bare toes for smooth, heavy cobbles"*

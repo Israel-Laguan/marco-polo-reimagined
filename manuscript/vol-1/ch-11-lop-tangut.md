@@ -26,7 +26,7 @@ Experienced guides carry practical insurance before stepping onto the dunes: han
 
 Out of the dunes, the road reaches Sachiu (Dunhuang) in Tangut, where Buddhists, Nestorian Christians, and Muslims share the oasis [9]. Close by stand the painted caves of Mogao, preserving centuries of Buddhist devotion, though the Book leaves no record of Marco stepping inside a single shrine [10]. After thirty days of sand, the sight of irrigated fields and monastery roofs tells a rider he has crossed into another world.
 
-![The cliff face of the Mogao Caves near Dunhuang. The Book mentions Buddhist houses at Sachiu but does not record a personal visit to Mogao.](../assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg){#fig-i-11b width=65%}
+![Musicians in a wall painting of the mid-Tang period, in Cave 159 of the Mogao Caves near Dunhuang. The Book mentions Buddhist houses at Sachiu but does not record a personal visit to Mogao.](../assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg){#fig-i-11b width=65%}
 
 When a family here seeks a blessing for its children, it brings a fattened sheep to the temple feast. Cooked and laid before the image while prayers go up, the meat is carried home to be shared among kinsfolk [11]—while the priests receive the head, feet, entrails, skin, and a generous share of the meat [12]. Someone has fed that lamb for months; the children watch it pass from the family pen to the altar and back to the supper table.
 

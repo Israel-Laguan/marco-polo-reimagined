@@ -27,12 +27,12 @@
 ### `II-14b` — Twin Song stone pagodas of Kaiyuan Temple, Quanzhou (Zayton) (`PHOTO`)
 - **Anchor:** *"Stand beside Marco on the granite seawall and count tall pine masts crowded across the wide bay"*
 - **Target:** `manuscript/assets/field-guide/II-14b-twin-song-stone-pagodas.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the East and West Stone Pagodas of Kaiyuan Temple (1228–1250), Quanzhou—standing intact in Polo’s day. **Caution:** 100:1 pepper-ship ratio is hyperbole (Notes 26–27).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the main hall and courtyard of Kaiyuan Temple, Quanzhou, not its two stone pagodas (1228–1250), and the caption says so (corrected 2026-12-24). **Caution:** 100:1 pepper-ship ratio is hyperbole (Notes 26–27).
 
 ### `II-14c` — Song–Yuan Dehua / Fujian *qingbai* white export porcelain bowl (Tyunju) (`ARTIFACT`)
 - **Anchor:** *"a kiln town Polo names Tyunju (perhaps Dehua), moulding pale hillside earth into the finest translucent porcelain bowls"*
 - **Target:** `manuscript/assets/public-domain/II-14c-song-yuan-dehua-fujian.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum/Wikimedia photo of 13th–14th-c. Dehua moulded white/*qingbai* bowl. **Caution:** Jingdezhen dwarfed Fujian; 30–40-year clay-aging story is Ramusio-only (Notes 32–35).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a 17th–18th-c. Dehua teapot (Hong Kong Museum of Art), not a Song–Yuan bowl, and the caption says so (corrected 2026-12-24). **Caution:** Jingdezhen dwarfed Fujian; 30–40-year clay-aging story is Ramusio-only (Notes 32–35).
 
 ### `II-14d` — Ashab (Qingjing) Mosque (1009) or medieval Tamil Hindu carvings, Quanzhou (`PHOTO`)
 - **Anchor:** *"Arab and Persian factors, Tamil shipmasters, and Fujian brokers haggling on the wharves"*

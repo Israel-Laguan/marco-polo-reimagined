@@ -54,7 +54,7 @@ At the summer capital of Chandu (Shangdu or Kemenfu), the doors of the painted h
 
 First they laid the Pope’s letters and sealed credentials before the throne, and then—intact after thousands of miles of mountain passes—the small glass flask of oil from the Holy Sepulchre. Cublay received both with visible delight. Then his gaze shifted to the young stranger kneeling beside the brothers, for whom no letter had spoken. Who was this? Niccolò stepped forward and spoke the line that launched a legend: *“’tis my son and your liegeman.”* Cublay welcomed the youth into his own household [18].
 
-![A medieval Levantine glass vessel of the twelfth or thirteenth century, the sort of small flask in which pilgrims carried oil from the Holy Land. It illustrates the kind of object the Book describes; it is not the Polos’ flask.](../assets/public-domain/I-3b-medieval-levantine-glass-oil.jpg){#fig-i-3b width=65%}
+![A Byzantine rock-crystal flask with a cross, of the tenth to twelfth century, in the Metropolitan Museum of Art. It illustrates the kind of small, precious vessel the Book describes; it is neither glass nor the Polos’ flask.](../assets/public-domain/I-3b-medieval-levantine-glass-oil.jpg){#fig-i-3b width=65%}
 
 Hold that frozen moment inside the summer hall before the court clerks rustle back to business. In one breath, a Venetian merchant has discharged a nine-year imperial promise and bound his own son into the personal service of the richest sovereign on earth.
 

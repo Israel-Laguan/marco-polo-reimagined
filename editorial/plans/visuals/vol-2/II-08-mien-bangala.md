@@ -32,7 +32,7 @@
 ### `II-8c` — Asian elephant (*Elephas maximus*) in Myanmar teak forest (`PHOTO`)
 - **Anchor:** *"Wild elephants roam the trees"* / war-elephant timber capture
 - **Target:** `manuscript/assets/field-guide/II-8c-asian-elephant-elephas-maximus.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of Asian elephants in Southeast Asian forest (avoids duplicating `III-3a`'s Sumatran rhino).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows Sri Lankan elephants in water at Yala National Park, not Southeast Asian forest, and the caption says so (corrected 2026-12-24).
 
 ### `II-8d` — Galingale (*Alpinia galanga*) and Himalayan spikenard of Bangala (`PHOTO`)
 - **Anchor:** *"Cotton drives a trade all its own, flanked by ginger, galingale, spikenard, and cane sugar"*

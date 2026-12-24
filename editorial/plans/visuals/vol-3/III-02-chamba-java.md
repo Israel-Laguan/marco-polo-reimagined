@@ -27,12 +27,12 @@
 ### `III-2b` — Resinous lignaloes (agarwood) & dark ebony (*bonus*) wood (`ARTIFACT`)
 - **Anchor:** *"piled billets of sweet lignaloes… beside dark heavy logs of a timber Marco names bonus"*
 - **Target:** `manuscript/assets/public-domain/III-2b-resinous-lignaloes-agarwood-dark.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of *Aquilaria* agarwood heartwood and/or dark ebony billets (Persian *abnūs* behind *bonus*, nn. 11–12).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows infected *Aquilaria* wood in Malaysia only, with no ebony, and the caption says so (corrected 2026-12-24).
 
 ### `III-2c` — Moluccan spice quartet: cloves, nutmeg/mace, pepper & cubebs (`PHOTO`)
 - **Anchor:** *"fragrant brown nutmegs wrapped in crimson mace… tailed cubebs, and aromatic dried cloves"*
 - **Target:** `manuscript/assets/field-guide/III-2c-moluccan-spice-quartet-cloves.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC botanical photo showing nutmeg with crimson mace aril, cloves, and tailed cubebs (*Piper cubeba*). **Caution:** Java was an entrepôt bartering rice for Moluccan spices, not the grower (nn. 16–17).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a closed nutmeg fruit on the branch in Kerala, with no mace, cloves or cubebs, and the caption says so (corrected 2026-12-24). **Caution:** Java was an entrepôt bartering rice for Moluccan spices, not the grower (nn. 16–17).
 
 ### `III-2d` — Côn Đảo (Pulo Condore) twin islands (`PHOTO`)
 - **Anchor:** *"cleanly past Sondur and Condur (Pulo Condore), twin green islands rising crisp above the delta shoals"*

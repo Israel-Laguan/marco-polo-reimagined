@@ -27,7 +27,7 @@
 ### `I-3b` — Medieval Levantine glass oil ampulla or rock-crystal vessel (`ARTIFACT`)
 - **Anchor:** *"small glass flask of oil"* / *"delicate crystal vessels as papal gifts"*
 - **Target:** `manuscript/assets/public-domain/I-3b-medieval-levantine-glass-oil.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum CC0 photo (Met / British Museum) of a 12th–13th-c. Crusader/Syrian blown-glass ampulla or rock-crystal flask.
+- **Sourcing / Style & Caution:** The placed Met photo shows a Byzantine rock-crystal flask with a cross (10th–12th c.), not a glass ampulla, and the caption says so (corrected 2026-12-24).
 
 ### `I-3c` — The two Dominican friars turn back at Layas under Templar escort (`GEN`)
 - **Anchor:** *"handed their papal credentials and crystal gifts over to the Polos, and hurried straight back aboard ship"*

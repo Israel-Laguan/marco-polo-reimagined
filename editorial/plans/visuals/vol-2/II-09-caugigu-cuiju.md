@@ -21,7 +21,7 @@
 ### `II-9a` — Karst cliff hanging coffins (*Xuanguan*) of southwestern China (Coloman) (`PHOTO`)
 - **Anchor:** *"climbers carry those chests up sheer mountain faces to hang inside great caverns"*
 - **Target:** `manuscript/assets/field-guide/II-9a-karst-cliff-hanging-coffins.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of Bo/Southwest Chinese hanging coffins in karst cliffs. **Caution:** Polo compresses diverse burial practices; Coloman’s borders are provisional (Notes 13–14).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows hanging coffins at Sagada in the Philippines, not south-western China, and the caption says so (corrected 2026-12-24). **Caution:** Polo compresses diverse burial practices; Coloman’s borders are provisional (Notes 13–14).
 
 ### `II-9b` — Yunnan / southwestern hill ponies bound for Indian markets (Anin) (`PHOTO`)
 - **Anchor:** *"strings of stout hill horses sold in great numbers to buyers from India"*

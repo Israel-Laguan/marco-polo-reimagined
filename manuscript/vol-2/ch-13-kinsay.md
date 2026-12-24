@@ -22,7 +22,7 @@ Down in the workshops, the Book sets twelve great craft guilds, each holding twe
 
 Beyond the western walls gleams the West Lake, thirty miles around by Polo’s reckoning, ringed with palaces and temples and cradling two islands crowned with grand banqueting pavilions [7]. Any citizen planning a wedding feast crosses by boat to either island. There wait silver plate, trenchers, table linen, and napkins stacked ready for a hundred simultaneous wedding parties, each celebrating undisturbed in its own set of rooms [8]. Think of a shopkeeper who has spent all morning stepping round silk bales in a narrow alley. Out here on the water, somebody else has already set the silver bowls in order.
 
-![A detail of a Southern Song West Lake handscroll, attributed to Li Song, in the Shanghai Museum. Polo’s thirty-mile circuit overstates a lake of about six miles, and the hundred wedding parties are Ramusio-only.](../assets/public-domain/II-13b-southern-song-west-lake.jpg){#fig-ii-13b width=65%}
+![A printed map of the West Lake at Hangzhou, published in 1916. Polo’s thirty-mile circuit overstates a lake of about six miles, and the hundred wedding parties are Ramusio-only.](../assets/public-domain/II-13b-southern-song-west-lake.jpg){#fig-ii-13b width=65%}
 
 Turn round from one of those lake islands and look back over the sea of wooden houses. Rising among the timber roofs stand tall stone towers where families stow valuables against fire [9]. After the conquest, ten of the Kaan’s guards keep watch atop every bridge [10]. Night watchmen strike a wooden clapper and a metal basin to mark each hour. Patrols chalk the door of any house burning a lamp past curfew and haul night-walkers before the magistrates at dawn [11].
 

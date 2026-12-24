@@ -24,7 +24,7 @@ Before leaving that bloodstained floor, look closely at one famous claim hanging
 
 Step out of the bloody hall into daylight and watch how the same city pays out a fortune without unlocking a single chest of gold. At the Kaan’s mint, clerks strip the pale inner bast from between the wood and rough bark of the mulberry tree—the very tree whose leaves feed silkworms [13]—and beat it into sheets of dark, stiff paper cut to graded sizes. Worth ranges from half a silver groat to ten gold bezants depending on the mark pressed across the sheet.
 
-![Paper mulberry (*Broussonetia papyrifera*) leaves and bark. Papermakers used this tree, which is distinct from the white mulberry (*Morus alba*) fed to silkworms.](../assets/field-guide/II-5b-paper-mulberry-broussonetia-papyrifera.jpg){#fig-ii-5b width=65%}
+![Paper mulberry (*Broussonetia papyrifera*) fruits and leaves. Papermakers used the inner bark of this tree, which is distinct from the white mulberry (*Morus alba*) fed to silkworms.](../assets/field-guide/II-5b-paper-mulberry-broussonetia-papyrifera.jpg){#fig-ii-5b width=65%}
 
 Pull up a stool beside the head clerk’s table. Lesser officers have already signed and stamped each blank sheet in turn. Now the chief master dips the Great Kaan’s seal in bright vermilion ink and presses it squarely onto the dark fibre [14]. That crimson square is all the backing a merchant gets. It turns a strip of tree bark into legal gold, and counterfeiting it carries the penalty of death.
 

@@ -22,12 +22,12 @@
 ### `II-1a` — Mongol lamellar armour and conical iron helmet (13th–14th c.) (`ARTIFACT`)
 - **Anchor:** *"horsemen arrayed in boiled leather and overlapping iron plates"*
 - **Target:** `manuscript/assets/public-domain/II-1a-mongol-lamellar-armour-and.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Met Open Access CC0 (`Met 1998.187` / Hermitage) Mongol iron lamellar plates and helmet. Complements Diagram C5 (avoiding duplication of `I-2d`'s *paiza*).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows an iron helmet in the National Museum of Mongolia, with no armour and no date in its source, and the caption says so (corrected 2026-12-24).
 
 ### `II-1b` — Turco-Mongol *naqqāra* war kettle-drums (`ARTIFACT`)
 - **Anchor:** *"until the Great Kaan’s deep naqqāra kettle-drum thunders first"*
 - **Target:** `manuscript/assets/public-domain/II-1b-turco-mongol-naqq-ra.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia/museum photo of medieval Islamic/Central Asian copper *naqqāra* kettledrums. **Caution:** Authentic practice, though Rustichello frames the battle like an Arthurian tournament (Notes 15–16).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a modern Sikh *nagara* in northern India, not a medieval copper *naqqāra*, and the caption says so (corrected 2026-12-24). **Caution:** Authentic practice, though Rustichello frames the battle like an Arthurian tournament (Notes 15–16).
 
 ### `II-1c` — Mongol composite reflex bow (horn, sinew, and birch bark) (`ARTIFACT`)
 - **Anchor:** *"archers draw short curved bows from the saddle"*

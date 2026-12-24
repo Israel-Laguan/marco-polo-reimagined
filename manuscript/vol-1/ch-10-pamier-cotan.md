@@ -36,7 +36,7 @@ Watch how the scale changes the moment the caravan drops off those frozen ridges
 
 Down off the heights at last, Cascar (Kashgar) greets the caravan with vineyards, cotton fields, walled gardens, and merchants who range far abroad. Several towns dot the oasis under the city’s name [11]. Nestorian Christians keep their churches here beside Muslim neighbours, and townsfolk speak a language of their own [12]. After twelve days of gnawing cold rations on the plateau, a rider has finally dropped into a market where traders pack goods out rather than hoarding them, and where fresh fruit hangs over garden walls. The contrast between frozen, birdless rock and shaded orchard lanes could hardly be sharper.
 
-![Earthen lanes and orchards of the oasis around Kashgar in Xinjiang, the Cascar of the Book. The photograph is modern and shows the traditional oasis landscape.](../assets/field-guide/I-10c-oasis-gardens-and-earthen.jpg){#fig-i-10c width=65%}
+![The old town of Kashgar in Xinjiang, the Cascar of the Book, seen across bare ground in 2017. The vineyards and walled gardens Polo describes are not in view.](../assets/field-guide/I-10c-oasis-gardens-and-earthen.jpg){#fig-i-10c width=65%}
 
 The Book assigns Cascar to the Great Kaan, though rival Mongol princes made allegiance on the ground far messier [13]. In these oases, you can stand in a bazaar credited to one khan and still ask whose tax-collectors actually hold the gate. To illustrate that rivalry, the narrative swings north-west for a wonder set in Samarcan (Samarkand), ruled by Caidu (Kaidu)—Cublay (Kublai)’s kinsman and bitter enemy—alongside the house of Sigatay (Chagatai), though Marco himself likely never set foot there [14].
 
@@ -54,7 +54,7 @@ Cotton gives a merchant an even sharper reason to remember this stretch. Yarcan 
 
 Next comes Pein (probably Uzun-tatïr, near Keriya), another cotton oasis with a quiet fortune hidden in its riverbeds. Waders pull smooth stones from the streams—jasper and chalcedony in the Book’s words, the prized jade of the Tarim rivers—even if the exact town site remains disputed today [24]. Picture men standing knee-deep in snowmelt water at dawn, feeling with bare toes for smooth, heavy cobbles that look dull wet grey until a dealer’s thumb rubs them dry. A broker on the bank sorts white pebbles from green by colour and weight before loading a single mule, while a mapmaker centuries later still struggles to pin that river-bank to one coordinate.
 
-![Water-worn Hotan nephrite cobbles of the kind gathered from the Yurungkash River. The Book calls the stones jasper and chalcedony; the stone is in fact jade.](../assets/public-domain/I-10d-water-worn-hotan-nephrite.jpg){#fig-i-10d width=65%}
+![A modern pendant of Hotan jade, carved with a carp and lotus. The Book calls the stones of the region’s rivers jasper and chalcedony; the stone is in fact jade.](../assets/public-domain/I-10d-water-worn-hotan-nephrite.jpg){#fig-i-10d width=65%}
 
 ![Jade gatherers search snowmelt streams in the Cotan region; the exact location of Pein is disputed. *(Modern illustration in the manner of Dunhuang and Uyghur mural painting. Not a historical artifact. This edition.)*](../assets/plates/I-10e-jade-gatherers-wading-in.png){#fig-i-10e width=68%}
 

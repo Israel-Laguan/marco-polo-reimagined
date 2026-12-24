@@ -27,7 +27,7 @@
 ### `II-13b` — Southern Song *West Lake* handscroll (*Xihu tu*, attrib. Li Song) (`PD-ART`)
 - **Anchor:** *"Beyond the western walls gleams the West Lake... ringed with palaces and temples and cradling two islands"*
 - **Target:** `manuscript/assets/public-domain/II-13b-southern-song-west-lake.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia PD-Art detail from Southern Song *West Lake* scroll (Shanghai Museum, c. 1200s). **Caution:** 30-mile circuit overstates the ~6-mile lake; 100 wedding parties are Ramusio-only (Notes 7–8).
+- **Sourcing / Style & Caution:** The placed image is a printed West Lake map of 1916 (Harvard Map Collection), not the Southern Song handscroll, and the caption says so (corrected 2026-12-24). **Caution:** 30-mile circuit overstates the ~6-mile lake; 100 wedding parties are Ramusio-only (Notes 7–8).
 
 ### `II-13c` — Song-era urban market street and graded arched bridge (*Qingming shanghe tu* detail) (`PD-ART`)
 - **Anchor:** *"Ten colossal markets... Cunningly graded street approaches allow heavy horse-carts to roll smoothly over the top"*

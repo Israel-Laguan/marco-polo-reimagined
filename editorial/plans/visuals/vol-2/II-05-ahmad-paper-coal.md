@@ -27,7 +27,7 @@
 ### `II-5b` — Paper mulberry (*Broussonetia papyrifera*) bark and leaves (`PHOTO`)
 - **Anchor:** *"strip the pale inner bast from between the wood and rough bark of the mulberry tree"*
 - **Target:** `manuscript/assets/field-guide/II-5b-paper-mulberry-broussonetia-papyrifera.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC botanical photo of *Broussonetia papyrifera*. **Caution:** Note 13 clarifies papermakers used paper mulberry, distinct from silkworm white mulberry (*Morus alba*).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the fruits and leaves, not the bark, and the caption says so (corrected 2026-12-24). **Caution:** Note 13 clarifies papermakers used paper mulberry, distinct from silkworm white mulberry (*Morus alba*).
 
 ### `II-5c` — North China anthracite coal ("black burning stones") (`PHOTO`)
 - **Anchor:** *"dig black stones out of the mountains and lay them on their hearths"*
