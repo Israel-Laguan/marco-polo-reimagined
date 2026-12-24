@@ -1,0 +1,82 @@
+# Volume III, back endpaper: the main characters, over a collage of the plates.
+id: E6
+file: E6-people-of-the-book
+cartouche: {x: 3.3, y: 0.12, w: 4.0, title: "The People of the Book", size: 18}
+collage:
+  - manuscript/assets/plates/I-3c-the-two-dominican-friars.png
+  - manuscript/assets/plates/I-7e-townsfolk-of-hormos-wading.png
+  - manuscript/assets/plates/I-8e-the-fabled-paradise-garden.png
+  - manuscript/assets/plates/I-12c-mongol-steppe-camp-on.png
+  - manuscript/assets/plates/I-5e-the-one-eyed-cobbler.png
+  - manuscript/assets/plates/I-6b-the-three-magi-peer.png
+  - manuscript/assets/plates/II-3e-unchained-lion-tiger-kneeling.png
+  - manuscript/assets/plates/II-13a-fire-alarm-watchtower-and.png
+  - manuscript/assets/plates/II-8-vochan-battle.png
+  - manuscript/assets/plates/II-14-zayton-harbour.png
+  - manuscript/assets/plates/II-9-dogs-and-tiger.png
+  - manuscript/assets/plates/II-5e-midnight-assassination-of-ahmad.png
+  - manuscript/assets/plates/III-5-pearl-divers.png
+  - manuscript/assets/plates/III-8-hormos-windcatchers.png
+  - manuscript/assets/plates/III-1b-chipangus-golden-palace-as.png
+  - manuscript/assets/plates/III-7-rukh-elephant.png
+  - manuscript/assets/plates/III-5b-arabian-warhorses-landed-on.png
+  - manuscript/assets/plates/III-4-adams-peak-pilgrims.png
+  - manuscript/assets/plates/I-1b-dawn-clash-of-venetian.png
+  - manuscript/assets/plates/II-11-xiangyang-trebuchet-turned.png
+  - manuscript/assets/plates/II-7-exploding-bamboo.png
+  - manuscript/assets/plates/II-9d-full-body-dragon-lion.png
+  - manuscript/assets/plates/III-8c-sun-drying-sardines-on.png
+  - manuscript/assets/plates/III-11-gois-pamir-crossing.png
+people:
+  - image: materials/characters/marco-1298-sheet.png
+    crop: [0.3, 0, 0.75, 1]
+    name: "Marco Polo"
+    note: "Left Venice at about seventeen, came home after twenty-four years, and told it all in a Genoese prison."
+  - image: materials/characters/niccolo-maffeo-1285-sheet.png
+    crop: [0.18, 0, 0.82, 1]
+    name: "Niccolò and Maffeo"
+    note: "Marco’s father and uncle. They had already met the Khan once, and took Marco with them the second time."
+  - image: materials/characters/rustichello-1298-sheet.png
+    crop: [0.1, 0, 0.75, 1]
+    name: "Rustichello"
+    note: "A writer of King Arthur romances from Pisa. He put Marco’s story on paper in 1298."
+  - image: materials/characters/kublai-1280-sheet.webp
+    crop: [0, 0, 0.36, 1]
+    name: "Kublai Khan"
+    note: "The Great Khan, 1260 to 1294. The Book says he made Marco his envoy."
+  - image: materials/characters/chabi-1275-sheet.png
+    crop: [0.08, 0, 0.42, 1]
+    name: "Chabi"
+    note: "Kublai’s senior empress, and the mother of his chosen heir, Chinkin."
+  - image: materials/characters/bayan-1275-sheet.png
+    crop: [0.3, 0, 0.72, 1]
+    name: "Bayan"
+    note: "Kublai’s general. Kinsay, the Song capital, surrendered to him in 1276."
+  - image: materials/characters/tedaldo-1270-sheet.png
+    crop: [0.33, 0.03, 0.67, 0.97]
+    name: "Pope Gregory X"
+    note: "Tedaldo, the churchman the Polos met at Acre. Chosen Pope in 1271, he sent two friars with them."
+  - image: materials/characters/donata-1305-sheet.png
+    crop: [0.28, 0.03, 0.7, 0.97]
+    name: "Donata"
+    note: "Marco’s wife in Venice, and mother of Fantina, Bellela and Moreta."
+  - image: materials/characters/ghazan-1295-sheet.png
+    crop: [0.28, 0.02, 0.68, 1]
+    name: "Casan"
+    note: "Ghazan, prince of Persia. He married Cocachin and became Ilkhan in 1295."
+  - image: materials/characters/cocachin-1291-sheet.png
+    crop: [0.33, 0, 0.68, 1]
+    name: "Cocachin"
+    note: "The bride of seventeen whom the Polos escorted from the Khan’s court to Persia."
+  - image: materials/characters/aijaruc-1280-sheet.png
+    cut: 28
+    tint: true
+    crop: [0.2, 0.004, 0.8, 1]
+    name: "Aijaruc"
+    note: "Caidu’s daughter. In the Book she outwrestles every suitor and wins their horses."
+  - image: materials/characters/kaidu-1280-sheet.png
+    cut: 28
+    tint: true
+    crop: [0.05, 0.004, 0.85, 1]
+    name: "Caidu"
+    note: "Kublai’s rebel cousin, lord of Great Turkey and, says the Book, never at peace with him."

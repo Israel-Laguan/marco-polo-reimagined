@@ -1,0 +1,59 @@
+# Volume III, front endpaper: the seas and the way home, with the sourced Volume III route of A1.
+id: E5
+file: E5-seas-and-return
+centre: [80, 13]
+width_km: 13400
+extent: [2, 160, -45, 66]
+roses: [[-6, 66], [16, 135]]
+rose: 0.3
+routes: [{from: A1, kind: routes, slice: [-5, null]}]
+cartouche:
+  x: 3.45
+  y: 0.35
+  w: 3.4
+  title: "The Seas and the Way Home"
+  size: 14
+  text: "Escorting a bride to Persia, then on to Venice, 1295"
+  legend:
+    - ["#1F5A85", stated, "stages the Book names"]
+    - ["#1F5A85", inferred, "course reconstructed"]
+regions:
+  - {name: Persia, at: [33, 56.5], size: 10}
+  - {name: Arabia, at: [21.5, 46.5], size: 10}
+  - {name: India, at: [21.5, 79], size: 14, spacing: 0.4}
+  - {name: Manzi, at: [27.5, 111], size: 11}
+  - {name: Cathay, at: [34.3, 109], size: 11}
+  - {name: Abash, at: [7.6, 46.6], size: 8}
+seas:
+  - {name: Sea of India, at: [5, 60], size: 12}
+  - {name: to Venice, at: [33.6, 25], size: 8}
+  - {name: Sea of Chin, at: [16.5, 117.5], size: 9}
+places:
+  - {id: zayton, name: ZAYTON, note: "likely departure", icon: city, pos: e}
+  - {id: chipangu, name: Chipangu, note: "roofs of gold", pos: "n", shift: [-50, 0], size: 3}
+  - {id: chamba, name: Chamba, note: "elephants and aloes", pos: w, size: 3}
+  - {id: java, name: Java, note: "", pos: "n", size: 3}
+  - {id: samara, name: SAMARA, note: "five months in a stockade", pos: sw}
+  - {id: angamanain, name: Angamanain, pos: s, size: 3}
+  - {id: seilan, name: SEILAN, note: "the great ruby", icon: city, pos: se}
+  - {id: maabar, name: Maabar, note: "pearl divers", pos: ne, size: 3}
+  - {id: melibar, name: Melibar, note: "corsairs and pepper", pos: w, size: 3}
+  - {id: cambaet, name: Cambaet, pos: w, size: 3}
+  - {id: hormos, name: HORMOS, note: "likely landfall", icon: city, pos: s}
+  - {id: aden, name: Aden, icon: city, pos: "n", size: 3}
+  - {id: scotra, name: Scotra, pos: e, size: 3}
+  - {id: tauris, name: Tauris, icon: city, pos: e, size: 3}
+  - {id: trebizond, name: Trebizond, pos: "n", size: 3}
+  - {id: constantinople, name: Constantinople, icon: city, pos: "n", size: 3}
+  - {id: cambaluc, name: Cambaluc, icon: palace, pos: "n", size: 3}
+scenes:
+  - {image: manuscript/assets/plates/III-8-hormos-windcatchers.png, crop: [0.02, 0.02, 0.98, 0.98], x: 4.0, y: 1.55, w: 1.4, caption: "Wind towers of Hormos"}
+  - {image: manuscript/assets/plates/III-5-pearl-divers.png, crop: [0.02, 0.02, 0.98, 0.98], x: 4.75, y: 5.05, w: 1.75, caption: "Pearl divers of Maabar"}
+  - {image: manuscript/assets/plates/III-5b-arabian-warhorses-landed-on.png, crop: [0.02, 0.02, 0.98, 0.98], x: 0.35, y: 5.95, w: 1.9, caption: "Horses shipped to India"}
+  - {image: manuscript/assets/plates/III-4-adams-peak-pilgrims.png, crop: [0.02, 0.02, 0.98, 0.98], x: 9.3, y: 3.35, w: 0.95, caption: "Adam’s Peak"}
+  - {image: archive/artwork/plates/III-9-departure-fleet.png, crop: [0.0, 0.0, 1.0, 1.0], x: 7.6, y: 6.1, w: 2.65, caption: "The bridal fleet"}
+  - {image: archive/artwork/plates/III-6-malabar-corsairs.png, crop: [0.0, 0.0, 1.0, 1.0], x: 4.35, y: 6.75, w: 2.85, caption: "Corsairs of Melibar"}
+  - {image: manuscript/assets/plates/III-7-rukh-elephant.png, crop: [0.02, 0.02, 0.98, 0.98], x: 0.35, y: 3.42, w: 1.6, caption: "The rukh of Madeigascar"}
+figures:
+  - {image: materials/characters/arghuns-envoys-1291-sheet.png, crop: [0.0, 0.05, 1.0, 1.0], x: 8.95, y: 0.15, w: 1.35, name: "Envoys of Persia"}
+  - {image: materials/characters/cocachin-1291-sheet.png, crop: [0.34, 0.0, 0.68, 1.0], x: 7.2, y: 0.25, w: 0.68, name: Cocachin}
