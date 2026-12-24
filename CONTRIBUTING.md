@@ -16,7 +16,7 @@ Thank you for helping build an open-source, historically grounded retelling of M
 ## Ground rules & editorial standards
 
 1. **Sources over assumptions.** Invent no speech, itinerary, private thoughts, page numbers, DOIs, or quotations. Every historical claim, correction, or bibliography addition must follow [`research/investigations/README.md`](research/investigations/README.md) and resolve to a verifiable work in [`manuscript/bibliography.bib`](manuscript/bibliography.bib).
-2. **Measurable voice & naming discipline.** All edits to [`manuscript/`](manuscript/) must pass `make lint` ([`tools/lint.py`](tools/lint.py)), which enforces:
+2. **Measurable voice & naming discipline.** All edits to [`manuscript/`](manuscript/) must pass `make lint` ([`tools/lint.py`](tools/lint.py), with the word lists and limits in [`editorial/rules.yaml`](editorial/rules.yaml)), which enforces:
    - ≤ 15% verbatim 7-gram overlap with Yule–Cordier
    - 0 archaisms or book first-person interjections outside marked quotes
    - Sequential Note anchors (`[1]`, `[2]`, …) matched 1:1 with `## Notes`, each opening with a reliability marker (`✓`, `~`, `✗`, `◇`, or `?`)
@@ -29,7 +29,7 @@ Thank you for helping build an open-source, historically grounded retelling of M
 
 AI tools are part of this project’s workflow—used as constrained assistants for external deep-research leads, voice-guided drafting, and period-tradition illustration plates—**never** as an unchecked authority.
 
-If you use AI tools in a contribution, you must follow these rules:
+If you use AI tools in a contribution, point them at [`AGENTS.md`](AGENTS.md) and follow these rules:
 
 1. **Disclose all AI usage.** State which tool/model you used and what role it played in the [issue form](.github/ISSUE_TEMPLATE/) or [pull request template](.github/pull_request_template.md).
 2. **Leads, not sources.** Treat AI research output as a *lead, not a source*. Never submit unverified AI citations, page numbers, DOIs, or quotations. A human must resolve every cited work against a real catalogue record, DOI, or scan and verify every quoted passage before opening a PR.

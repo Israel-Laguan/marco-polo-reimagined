@@ -137,11 +137,12 @@ Publishing follows a two-branch release flow ([`editorial/PUBLISHING.md`](editor
 |---|---|
 | [`manuscript/`](manuscript/) | Canonical Markdown for all 3 volumes, `edition.json`, `bibliography.bib`, and print-cleared `assets/` |
 | [`research/`](research/) | Base reference texts (`refs/`), `gazetteer.csv`, deep-research `investigations/`, and verified `registry/` files |
-| [`editorial/`](editorial/) | [Voice guide](editorial/VOICE-GUIDE.md), [series status](editorial/SERIES-STATUS.md), [planning board](editorial/plans/README.md), and [publishing guide](editorial/PUBLISHING.md) |
+| [`editorial/`](editorial/) | [Voice guide](editorial/VOICE-GUIDE.md), [lint rules](editorial/rules.yaml), [series status](editorial/SERIES-STATUS.md), [planning board](editorial/plans/README.md), and [publishing guide](editorial/PUBLISHING.md) |
 | [`materials/`](materials/) | Source data for maps/diagrams/timelines, plate prompts & sidecars, character/place sheets, and visual references |
-| [`tools/`](tools/) | Manuscript linter, citation & registry utilities, media generators, Pandoc/LaTeX build scripts, and CI helpers |
+| [`tools/`](tools/) | Manuscript linter, registry utilities, media generators, Pandoc/LaTeX build scripts, and CI helpers; [`tools/local/`](tools/local/) holds the checks and scripts only this book needs |
 | [`scripts/`](scripts/) | Cached manuscript-lint entrypoint used by CI |
-| [`tests/`](tests/) | `pytest` suite covering linting, citations, gazetteer, edition manifest, and release packaging |
+| [`tests/`](tests/) | `pytest` suite: engine tests on a small [sample book](tests/sample-book/), and this book's own data in [`tests/local/`](tests/local/) |
+| [`AGENTS.md`](AGENTS.md) | Instructions for AI agents: workflow, trust rules, and definition of done |
 | [`.github/`](.github/) | CI/release workflows, [issue forms](.github/ISSUE_TEMPLATE/), and [PR templates](.github/pull_request_template.md) |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributor rules, AI disclosure & trust policy, and review workflow |
 | [`docker/`](docker/) & [`styles/`](styles/) | Slim TeX CI image definition and Vale house-style rules |
