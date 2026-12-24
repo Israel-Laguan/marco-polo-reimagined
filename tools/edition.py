@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import uuid
 from pathlib import Path
 
 from paths import MANUSCRIPT
@@ -18,27 +19,51 @@ REVIEW_ITEMS = (
 )
 
 
+def roman(number):
+    digits = ""
+    for value, letters in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        digits += letters * (number // value)
+        number %= value
+    return digits
+
+
+def series_name(manifest):
+    return manifest["title"].partition(": ")[0]
+
+
+def file_suffixes(volume):
+    """The files a release holds for one volume; the cover and the endpapers are optional."""
+    return (".pdf", *(f"-{part}.pdf" for part in ("cover", "endpapers") if part in volume), ".txt", ".epub")
+
+
 def load(path=MANIFEST):
     manifest = json.loads(path.read_text(encoding="utf-8"))
+    if missing := {"version", "title", "slug", "author", "author_url", "rights", "volumes"} - manifest.keys():
+        raise ValueError(f"{path.name} needs: {', '.join(sorted(missing))}")
     if not manifest["author"].strip() or not manifest["author_url"].startswith("https://"):
         raise ValueError("The edition needs an author and an https author_url")
     if not VERSION.fullmatch(manifest["version"]) or not manifest["title"].strip():
         raise ValueError("The edition needs a title and a version such as 1.0.0-rc.1")
-    expected = [(f"vol{i}", f"vol-{i}", "I" * i) for i in range(1, 4)]
+    if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", manifest["slug"]):
+        raise ValueError("The edition needs a slug of lower-case letters, digits and hyphens")
     volumes = manifest["volumes"]
-    if [(v["id"], v["directory"], v["number"]) for v in volumes] != expected:
-        raise ValueError("List the three volumes in series order")
+    expected = [(f"vol{i}", f"vol-{i}", roman(i)) for i in range(1, len(volumes) + 1)]
+    if not volumes or [(v["id"], v["directory"], v["number"]) for v in volumes] != expected:
+        raise ValueError("List the volumes in series order: vol1, vol-1, I; vol2, vol-2, II; and so on")
     for volume in volumes:
         directory = path.parent / volume["directory"]
         actual = {p.name for p in directory.glob("*.md") if p.name != "README.md"}
         files = volume["files"]
         if not files or not volume["title"].strip() or len(set(files)) != len(files) or set(files) != actual:
             raise ValueError(f"{directory}: list every manuscript file exactly once")
-        if not (path.parent / "assets" / volume["cover"]["image"]).is_file():
+        if "cover" in volume and not (path.parent / "assets" / volume["cover"]["image"]).is_file():
             raise ValueError(f"{volume['id']}: the cover image is missing from the assets")
-        if missing := [name for name in (volume["endpapers"]["front"], volume["endpapers"]["back"])
-                       if not (path.parent / "assets" / name).is_file()]:
-            raise ValueError(f"{volume['id']}: endpaper images missing from the assets: {', '.join(missing)}")
+        if "endpapers" in volume:
+            if "cover" not in volume:
+                raise ValueError(f"{volume['id']}: endpapers need a cover, which sets their colour")
+            if missing := [name for name in (volume["endpapers"]["front"], volume["endpapers"]["back"])
+                           if not (path.parent / "assets" / name).is_file()]:
+                raise ValueError(f"{volume['id']}: endpaper images missing from the assets: {', '.join(missing)}")
     return manifest
 
 
@@ -80,7 +105,9 @@ def main():
         return
     volume = next((v for v in manifest["volumes"] if v["id"] == args.volume), None)
     if not volume:
-        parser.error("Specify vol1, vol2, or vol3")
+        parser.error(f"Specify {' or '.join(v['id'] for v in manifest['volumes'])}")
+    if args.field == "cover" and "cover" not in volume:
+        return  # build.sh reads no output as "this volume has no cover"
     metadata = {
         "title": volume["title"],
         "volume": f"Volume {volume['number']}",
@@ -90,12 +117,14 @@ def main():
         "author-url": manifest["author_url"],
         "rights": manifest["rights"],
         "author-link": manifest["author_url"].removeprefix("https://"),
+        # The same on every build of a volume, so EPUB readers keep bookmarks across editions.
+        "identifier": f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, manifest['slug'] + '/' + volume['id'])}",
     }
     if args.field == "cover":
-        name, _, subtitle = manifest["title"].partition(": ")
+        subtitle = manifest["title"].partition(": ")[2]
         cover = volume["cover"]
         metadata |= {
-            "series-name": name,
+            "series-name": series_name(manifest),
             "series-subtitle": subtitle,
             "cover-image": f"manuscript/assets/{cover['image']}",
             "cover-colour": cover["colour"],

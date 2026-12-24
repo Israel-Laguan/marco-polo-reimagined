@@ -1,6 +1,8 @@
+import json
 import sys
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import edition
@@ -14,6 +16,40 @@ class EditionTest(unittest.TestCase):
         for volume in manifest["volumes"]:
             self.assertTrue(volume["files"][0].startswith("front-01-"))
             self.assertTrue(volume["files"][-1].startswith("back-02-"))
+
+    def load(self, count, **extra):
+        """Load a manifest of `count` one-file volumes; `extra` goes into each volume."""
+        with TemporaryDirectory() as tmp:
+            volumes = []
+            for i in range(1, count + 1):
+                directory = Path(tmp, f"vol-{i}")
+                directory.mkdir()
+                (directory / "ch-01.md").write_text("# Chapter I-1\n")
+                volumes.append({"id": f"vol{i}", "directory": f"vol-{i}", "number": edition.roman(i),
+                                "title": "T", "files": ["ch-01.md"], **extra})
+            path = Path(tmp, "edition.json")
+            path.write_text(json.dumps({"version": "0.1.0", "title": "Book: Subtitle", "slug": "book", "author": "A",
+                                        "author_url": "https://example.org", "rights": "R", "volumes": volumes}))
+            return edition.load(path)
+
+    def test_any_number_of_volumes_without_covers(self):
+        self.assertEqual([edition.roman(i) for i in (1, 4, 9, 14, 19)], ["I", "IV", "IX", "XIV", "XIX"])
+        for count in (1, 4):
+            manifest = self.load(count)
+            self.assertEqual(len(manifest["volumes"]), count)
+            self.assertEqual(edition.file_suffixes(manifest["volumes"][0]), (".pdf", ".txt", ".epub"))
+        with self.assertRaisesRegex(ValueError, "series order"):
+            self.load(0)
+
+    def test_endpapers_need_a_cover_and_a_cover_needs_its_image(self):
+        with self.assertRaisesRegex(ValueError, "endpapers need a cover"):
+            self.load(1, endpapers={"front": "a.jpg", "back": "b.jpg"})
+        with self.assertRaisesRegex(ValueError, "cover image is missing"):
+            self.load(1, cover={"image": "none.png", "colour": "000000", "credit": ""})
+
+    def test_epub_identifier_never_changes(self):
+        # Readers' bookmarks hang on it: a new title or version must not touch the slug.
+        self.assertEqual(edition.load()["slug"], "the-book-of-the-million")
 
     def test_signoff_is_bound_to_owner_and_proof(self):
         candidate = {"run": "734", "attempt": "2", "head": "a" * 40}

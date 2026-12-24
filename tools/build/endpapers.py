@@ -1,6 +1,6 @@
 """Make a volume's endpapers for a hardcover printer: page 1 is the front pair, page 2 the back.
 
-Usage: endpapers.py vol1|vol2|vol3 OUT.pdf
+Usage: endpapers.py vol1|vol2|... OUT.pdf
 Each page is a 12 x 9 in spread with 0.125 in bleed at 300 ppi: the map named under `endpapers` in
 edition.json, framed in the volume's cover colour. tools/media/endpaper_maps.py draws the maps.
 """
@@ -34,6 +34,8 @@ def spread(name, colour):
 def main():
     name, out = sys.argv[1:]
     volume = next(v for v in load()["volumes"] if v["id"] == name)
+    if "endpapers" not in volume:
+        sys.exit(f"{name} has no endpapers in manuscript/edition.json")
     front, back = (spread(volume["endpapers"][side], volume["cover"]["colour"]) for side in ("front", "back"))
     front.save(out, "PDF", resolution=PPI, quality=92, save_all=True, append_images=[back])
 

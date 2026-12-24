@@ -42,7 +42,7 @@ clean-release:
 	rm -rf build/release
 
 image:
-	docker build --pull --tag million-publishing -f tools/ci/Dockerfile tools/ci
+	docker build --pull --tag book-publishing -f tools/ci/Dockerfile tools/ci
 
 image-tex:
-	docker build --pull --tag million-publishing-tex -f docker/Dockerfile.tex tools/ci
+	docker build --pull --tag book-publishing-tex -f docker/Dockerfile.tex tools/ci

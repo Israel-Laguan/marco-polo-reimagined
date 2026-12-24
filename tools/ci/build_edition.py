@@ -1,4 +1,4 @@
-"""Build the three volumes and report proof details or package a release."""
+"""Build every volume and report proof details or package a release."""
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -13,7 +13,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from edition import load
+from edition import file_suffixes, load
 from paths import ASSETS, BIBLIOGRAPHY, ROOT
 
 OUTPUT = ROOT / "build"
@@ -81,23 +81,26 @@ def build_epub(name, check):
     return sha256(epub)
 
 
-def build_volume(name, grammar):
+def build_volume(volume, grammar):
+    name = volume["id"]
     command(BUILD, name, env={**os.environ, "BOOK_STRICT": "1"})
     command(BUILD, "txt", name)
-    command(BUILD, "cover", name)
-    command(BUILD, "endpapers", name)
     pdf = OUTPUT / f"{name}.pdf"
-    cover = OUTPUT / f"{name}-cover.pdf"
     check_fonts(pdf)
-    check_fonts(cover)
     text = OUTPUT / f"{name}.txt"
     result = fingerprint(pdf)
     page_info = command("pdfinfo", pdf, text=True, stdout=subprocess.PIPE).stdout
     if "432 x 648 pts" not in page_info:
         raise ValueError(f"{pdf}: expected 6 × 9 inch trim")
     result["txt_sha256"] = sha256(text)
-    result["cover_visual_sha256"] = fingerprint(cover)["visual_sha256"]
-    result["endpapers_visual_sha256"] = fingerprint(OUTPUT / f"{name}-endpapers.pdf")["visual_sha256"]
+    if "cover" in volume:
+        command(BUILD, "cover", name)
+        cover = OUTPUT / f"{name}-cover.pdf"
+        check_fonts(cover)
+        result["cover_visual_sha256"] = fingerprint(cover)["visual_sha256"]
+    if "endpapers" in volume:
+        command(BUILD, "endpapers", name)
+        result["endpapers_visual_sha256"] = fingerprint(OUTPUT / f"{name}-endpapers.pdf")["visual_sha256"]
     result["epub_sha256"] = build_epub(name, check=grammar)
     result["layout_warnings"] = sum(
         "Overfull " in line for line in (OUTPUT / f"{name}.log").read_text(errors="replace").splitlines()
@@ -122,8 +125,9 @@ def recorded_assets(name):
                 yield path
 
 
-def pack_latex(destination, volumes):
-    names = [f"{name}{part}" for name in volumes for part in ("", "-cover")]
+def pack_latex(destination, manifest):
+    names = [f"{volume['id']}{part}" for volume in manifest["volumes"]
+             for part in ("", "-cover") if not part or "cover" in volume]
     files = {
         str(path.relative_to(ROOT)): path
         for path in {BIBLIOGRAPHY, ASSETS / "ATTRIBUTIONS.md", ROOT / "LICENSE"}
@@ -140,9 +144,9 @@ def pack_latex(destination, volumes):
         archive.writestr(
             readme,
             "Build from this directory with latexmk -lualatex -halt-on-error vol1.tex.\n"
-            "Repeat for vol2.tex and vol3.tex, and for the covers (vol1-cover.tex). The build uses LuaLaTeX, latexmk, Biber,\n"
+            "Repeat for each .tex file. The build uses LuaLaTeX, latexmk, Biber,\n"
             "biblatex-chicago, Noto Serif, Noto Serif CJK SC and DejaVu Sans.\n"
-            "The text of the book is licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).\n"
+            f"{manifest['rights']}\n"
             "Image credits are in manuscript/assets/ATTRIBUTIONS.md. LICENSE covers the code.\n",
         )
 
@@ -160,21 +164,20 @@ def build(checks, grammar):
                 result = subprocess.run(arguments, cwd=ROOT, stdout=stream, stderr=subprocess.STDOUT)
             print(report.read_text(), end="", flush=True)
             result.check_returncode()
-    names = [volume["id"] for volume in manifest["volumes"]]
     # Limit parallel builds because both LuaLaTeX and LanguageTool use substantial memory.
     with ThreadPoolExecutor(max_workers=2) as pool:
-        results = dict(pool.map(lambda name: build_volume(name, grammar), names))
-    return manifest["version"], results
+        results = dict(pool.map(lambda volume: build_volume(volume, grammar), manifest["volumes"]))
+    return manifest, results
 
 
-def release_files(version, volumes):
+def release_files(manifest):
     directory = OUTPUT / "release"
     directory.mkdir(exist_ok=True)
-    prefix = f"the-book-of-the-million-v{version}"
-    for name in volumes:
-        for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub"):
-            shutil.copyfile(OUTPUT / f"{name}{suffix}", directory / f"{prefix}-{name}{suffix}")
-    pack_latex(directory / f"{prefix}-latex.zip", volumes)
+    prefix = f"{manifest['slug']}-v{manifest['version']}"
+    for volume in manifest["volumes"]:
+        for suffix in file_suffixes(volume):
+            shutil.copyfile(OUTPUT / f"{volume['id']}{suffix}", directory / f"{prefix}-{volume['id']}{suffix}")
+    pack_latex(directory / f"{prefix}-latex.zip", manifest)
     assets = sorted(p for p in directory.iterdir() if p.name != "SHA256SUMS")
     (directory / "SHA256SUMS").write_text("".join(f"{sha256(p)}  {p.name}\n" for p in assets))
 
@@ -206,7 +209,7 @@ def main():
         return
     checks = args.mode == "proof" and not args.no_checks
     grammar = args.mode == "proof" and not args.no_grammar
-    version, results = build(checks, grammar)
+    manifest, results = build(checks, grammar)
     if args.mode in ("proof", "build"):
         (OUTPUT / "proof-files.json").write_text(json.dumps(results, indent=2) + "\n")
         return
@@ -224,11 +227,11 @@ def main():
     for name, result in results.items():
         metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256", "cover_visual_sha256",
                    "endpapers_visual_sha256")
-        if any(result[key] != proof["volumes"][name][key] for key in metrics):
+        if any(result.get(key) != proof["volumes"][name].get(key) for key in metrics):
             raise SystemExit(f"{name}: release build differs from the approved proof")
-    if version != proof["version"]:
+    if manifest["version"] != proof["version"]:
         raise SystemExit("The release version differs from the approved proof")
-    release_files(version, results)
+    release_files(manifest)
 
 
 if __name__ == "__main__":

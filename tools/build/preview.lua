@@ -1,11 +1,12 @@
 -- preview.lua: HTML / EPUB citations like the print build (BLD.T9). Runs citeproc itself:
 -- use it instead of --citeproc, with --bibliography and --csl as usual.
--- Pandoc's biblatex reader drops `shorthand`, so no CSL can print "YC": cites of the sigla are
--- written here as "YC 1.61" / "YC Add. on 2.23" inside the same parentheses as any other key in
--- the group, the keys go to nocite (Works cited still lists them), and the Abbreviations page
--- (abbreviations.md, the same prose as book.latex) goes first. Their Works cited entries lead
--- with the siglum, "YC (Polo, Marco, and Rustichello da Pisa). 1903. …", as biblatex prints them.
-local SIGLA = { yc = 'YC', ycadd = 'YC Add.' }
+-- Pandoc's biblatex reader drops `shorthand`, so no CSL can print "YC": the sigla are read from
+-- the `shorthand` fields of the bibliography, and cites of them are written here as "YC 1.61" /
+-- "YC Add. on 2.23" inside the same parentheses as any other key in the group, the keys go to
+-- nocite (Works cited still lists them), and the Abbreviations page (manuscript/abbreviations.md,
+-- as in book.latex) goes first. Their Works cited entries lead with the siglum,
+-- "YC (Polo, Marco, and Rustichello da Pisa). 1903. …", as biblatex prints them.
+local SIGLA = {} -- citation key -> siglum
 local stringify = pandoc.utils.stringify
 local used = {}
 local volume_id
@@ -78,8 +79,7 @@ local function Pandoc(doc)
     nocite:insert(pandoc.Cite({}, { pandoc.Citation(id, 'NormalCitation') }))
   end
   doc.meta.nocite = nocite
-  local dir = PANDOC_SCRIPT_FILE:match('(.*)/') or '.'
-  local f = assert(io.open(dir .. '/abbreviations.md'))
+  local f = assert(io.open('manuscript/abbreviations.md'))
   local abbr = pandoc.read(f:read('a'), 'markdown').blocks
   f:close()
   abbr:extend(doc.blocks)
@@ -128,6 +128,15 @@ local function Figure(fig)
   return pandoc.Div({ fig }, pandoc.Attr(id))
 end
 
-local function Meta(meta) volume_id = meta['volume-id'] and stringify(meta['volume-id']) end
+local function Meta(meta)
+  volume_id = meta['volume-id'] and stringify(meta['volume-id'])
+  if not meta.bibliography then return end
+  local key
+  for line in io.lines(stringify(meta.bibliography)) do
+    key = line:match('^@%w+{([^,%s]+),') or key
+    local siglum = line:match('^%s*shorthand%s*=%s*{(.-)},?%s*$')
+    if siglum then SIGLA[key] = siglum end
+  end
+end
 
 return { { Meta = Meta }, { Cite = Cite, Span = Span, Image = Image, Figure = Figure }, { Pandoc = Pandoc } }

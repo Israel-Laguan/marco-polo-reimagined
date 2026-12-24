@@ -196,6 +196,16 @@ local function Pandoc(doc)
       break
     end
   end
+  -- The key to the sigla prints above their list (book.latex); a book without sigla has no such file.
+  local key = io.open('manuscript/abbreviations.md')
+  if key then
+    local page = pandoc.List()
+    for _, b in ipairs(pandoc.read(key:read('a'), 'markdown').blocks) do
+      if b.t ~= 'Header' then page:insert(b); page:insert(raw('\\medskip')) end
+    end
+    key:close()
+    doc.meta.abbreviations = pandoc.MetaBlocks(page)
+  end
   local put = function(x) out:insert(x:walk({ Inlines = Inlines })) end
   local in_notes, first_rule, front_maps = false, false, false
   local function close_notes()

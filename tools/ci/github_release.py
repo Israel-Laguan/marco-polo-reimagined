@@ -10,7 +10,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from build_edition import sha256
-from edition import approved, load, version_key
+from edition import approved, file_suffixes, load, series_name, version_key
 from paths import ROOT
 
 OUTPUT = ROOT / "build"
@@ -187,22 +187,25 @@ def matching_assets(directory, uploaded):
 
 def publish(directory, version, commit):
     tag = f"v{version}"
+    manifest = load()
+    volumes = manifest["volumes"]
     existing = [item for item in releases() if item["tag_name"] == tag]
     if len(existing) > 1:
         raise ValueError(f"Multiple releases found for {tag}")
-    expected = {"SHA256SUMS", f"the-book-of-the-million-{tag}-latex.zip"}
-    expected.update(f"the-book-of-the-million-{tag}-vol{i}{suffix}"
-                    for i in range(1, 4) for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub"))
-    if {p.name for p in directory.iterdir()} != expected:
-        raise ValueError("The release must contain all three PDFs, covers, endpapers, text editions and EPUBs, LaTeX, and checksums")
+    expected = {"SHA256SUMS", f"{manifest['slug']}-{tag}-latex.zip"}
+    expected.update(f"{manifest['slug']}-{tag}-{volume['id']}{suffix}"
+                    for volume in volumes for suffix in file_suffixes(volume))
+    if different := {p.name for p in directory.iterdir()} ^ expected:
+        raise ValueError(f"Missing or unexpected release files: {', '.join(sorted(different))}")
+    covered = f"Volumes I–{volumes[-1]['number']}" if len(volumes) > 1 else "Volume I"
     if existing:
         release = existing[0]
     else:
         release = api("releases", data={
             "tag_name": tag,
             "target_commitish": commit,
-            "name": f"The Book of the Million {tag}",
-            "body": f"Volumes I–III, rebuilt from the approved manuscript at {commit}.",
+            "name": f"{series_name(manifest)} {tag}",
+            "body": f"{covered}, rebuilt from the approved manuscript at {commit}.",
             "draft": True,
             "prerelease": "-rc." in version,
         })
