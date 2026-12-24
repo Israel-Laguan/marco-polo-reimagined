@@ -144,9 +144,9 @@ jobs:
             echo "manuscript=true" >> "$GITHUB_OUTPUT"
           fi
       - id: image
-        name: Lowercase the ghcr namespace
+        name: Name the image after the repository (ghcr needs lower case)
         if: steps.changes.outputs.manuscript == 'true'
-        run: echo "owner=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+        run: echo "name=ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')-tex" >> "$GITHUB_OUTPUT"
       - uses: docker/setup-buildx-action@v3
         if: steps.changes.outputs.manuscript == 'true'
       - uses: docker/login-action@v3
@@ -162,15 +162,15 @@ jobs:
           context: tools/ci
           file: docker/Dockerfile.tex
           load: true
-          tags: marco-polo-tex:ci
-          cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
-          cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
+          tags: book-tex:ci
+          cache-from: type=registry,ref=${{ steps.image.outputs.name }}:buildcache
+          cache-to: type=registry,ref=${{ steps.image.outputs.name }}:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
       - name: Generate .tex and run chktex (report-only)
         if: steps.changes.outputs.manuscript == 'true'
         continue-on-error: true
         run: |
           docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
-            --env HOME=/tmp --volume "$PWD:/book" marco-polo-tex:ci \
+            --env HOME=/tmp --volume "$PWD:/book" book-tex:ci \
             python3 tools/ci/build_edition.py tex
       - name: Upload chktex report
         if: steps.changes.outputs.manuscript == 'true'
@@ -232,8 +232,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - id: image
-        name: Lowercase the ghcr namespace
-        run: echo "owner=$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
+        name: Name the image after the repository (ghcr needs lower case)
+        run: echo "name=ghcr.io/$(echo '${{ github.repository }}' | tr '[:upper:]' '[:lower:]')-tex" >> "$GITHUB_OUTPUT"
       - uses: docker/setup-buildx-action@v3
       - uses: docker/login-action@v3
         with:
@@ -246,14 +246,14 @@ jobs:
           context: tools/ci
           file: docker/Dockerfile.tex
           load: true
-          tags: marco-polo-tex:ci
-          cache-from: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache
-          cache-to: type=registry,ref=ghcr.io/${{ steps.image.outputs.owner }}/marco-polo-tex:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
+          tags: book-tex:ci
+          cache-from: type=registry,ref=${{ steps.image.outputs.name }}:buildcache
+          cache-to: type=registry,ref=${{ steps.image.outputs.name }}:buildcache,mode=max,oci-mediatypes=true,compression=zstd,ignore-error=true
       - name: Build PDF and TXT in the slim image
         run: |
           docker run --rm --user "$(id -u):$(id -g)" --tmpfs /tmp:exec \
             --env HOME=/tmp --env SOURCE_DATE_EPOCH="${{ steps.prep.outputs.epoch }}" \
-            --volume "$PWD:/book" marco-polo-tex:ci \
+            --volume "$PWD:/book" book-tex:ci \
             python3 tools/ci/build_edition.py build --no-checks --no-grammar
       - name: Summarize checks
         run: python3 tools/ci/github_release.py summarize

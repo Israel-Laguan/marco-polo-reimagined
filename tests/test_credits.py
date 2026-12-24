@@ -27,6 +27,11 @@ class CreditsTest(unittest.TestCase):
         self.assertIn("**I.3** Library. [CC BY 4.0](https://example.org/by). Cropped.", text)
         self.assertIn("Front: Library. [CC BY 4.0](https://example.org/by). Cropped. Back: [A (1).jpg]", text)
 
+    def test_page_names_only_the_kinds_of_image_in_the_volume(self):
+        self.assertEqual(credits.credits("I", ["No figures."], TABLE, []), "")
+        text = credits.credits("I", ["![D](../assets/diagrams/d.svg)\n\n![T](../assets/timelines/t.svg)"], TABLE, [])
+        self.assertEqual(text, "# Image credits\n\nThe timelines and diagrams were made for this edition.\n")
+
     def test_image_without_a_credit_stops_the_build(self):
         with self.assertRaisesRegex(ValueError, "field-guide/new.jpg"):
             credits.credits("I", ["![New](../assets/field-guide/new.jpg)"], TABLE, [])

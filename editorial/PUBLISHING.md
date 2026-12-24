@@ -2,7 +2,7 @@
 
 ## Prepare a proof
 
-1. Branch from `staging` and edit the canonical Markdown. Use [the edition manifest](../manuscript/edition.json) to add or reorder manuscript files. Place artwork cleared for print under `manuscript/assets/` and update its [credit](../manuscript/assets/ATTRIBUTIONS.md).
+1. Branch from `staging` and edit the canonical Markdown. Use [the edition manifest](../manuscript/edition.json) to add or reorder manuscript files and volumes. A volume’s `cover` and `endpapers` are optional. Never change `slug`: it names the release files and identifies the EPUBs, so readers would lose their bookmarks. Place artwork cleared for print under `manuscript/assets/` and update its [credit](../manuscript/assets/ATTRIBUTIONS.md).
 2. Open a PR to `staging`. Review the checks and download the proof from the Actions run. The proof contains PDF, cover, endpaper, TXT and EPUB files, per-volume LanguageTool and ChkTeX reports, and typesetting logs.
 3. Before a release, open the proof's EPUB on a phone or e-reader and check that Notes pop up and plates zoom (the build checks size and `epubcheck` but cannot check a reader). Merge after addressing the findings that affect your change. The merge runs **Integrated staging proof** on the updated branch.
 

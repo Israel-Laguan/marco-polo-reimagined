@@ -26,13 +26,13 @@ case "$1" in
 esac
 name=${1:-}
 if [[ ! $name =~ ^[[:alnum:]][[:alnum:]_-]*$ ]]; then
-    echo "Usage: $0 [html|epub|txt|cover|endpapers] vol1|vol2|vol3 or $0 NAME FILE.md..." >&2
+    echo "Usage: $0 [html|epub|txt|cover|endpapers] vol1|vol2|... or $0 NAME FILE.md..." >&2
     exit 2
 fi
 shift
 volume=
 case "$name" in
-    vol[123])
+    vol[1-9]|vol[1-9][0-9])
         [[ $# == 0 ]] || { echo "A volume takes its reading order from manuscript/edition.json" >&2; exit 2; }
         volume="manuscript/vol-${name#vol}"
         arguments=$(python3 tools/edition.py arguments "$name")
@@ -43,7 +43,7 @@ case "$name" in
         files=()
         for file in "$@"; do
             case "$file" in
-                vol-[123]/*) file="manuscript/$file" ;;
+                vol-[1-9]/*|vol-[1-9][0-9]/*) file="manuscript/$file" ;;
             esac
             files+=("$file")
         done
@@ -62,10 +62,14 @@ if [[ -n $volume && $format != cover ]]; then
     files+=("$out/$name-credits.md")
 fi
 
+cover_arguments=
+if [[ $format == cover || $format == epub ]]; then
+    cover_arguments=$(python3 tools/edition.py cover "$name") # empty when the volume has no cover
+fi
+
 # build_cover NAME PAGES: the full wrap for a book of PAGES pages.
 build_cover() {
-    local target=$1 pages=$2 arguments
-    arguments=$(python3 tools/edition.py cover "$name")
+    local target=$1 pages=$2 arguments=$cover_arguments
     mapfile -t arguments <<< "$arguments"
     pandoc -f markdown "${arguments[@]}" -M "pages=$pages" -t latex \
         --template tools/build/cover.latex --lua-filter tools/build/cover.lua -o "$out/$target.tex"
@@ -77,6 +81,7 @@ build_cover() {
     fi
 }
 if [[ $format == cover ]]; then
+    [[ -n $cover_arguments ]] || { echo "$name has no cover in manuscript/edition.json" >&2; exit 1; }
     [[ -f $out/$name.pdf ]] || { echo "Build $name first: the spine width depends on its page count" >&2; exit 1; }
     build_cover "$name-cover" "$(pdfinfo "$out/$name.pdf" | awk '/^Pages:/ {print $2}')"
     echo "$out/$name-cover.pdf"
@@ -91,25 +96,23 @@ if [[ $format != latex ]]; then
     if [[ $format == html ]]; then
         BOOK_HTML_ASSETS=$(python3 -c 'import os, sys; print(os.path.relpath("manuscript/assets", sys.argv[1]))' "$out")
         export BOOK_HTML_ASSETS
-        if [[ $name == vol1 ]]; then
-            options+=(--include-in-header tools/build/parallel-text.html)
-        fi
+        options+=(--include-in-header tools/build/parallel-text.html)
     fi
     if [[ $format == epub ]]; then
         # Small JPEG copies of the raster masters; their directory goes first on the resource path.
         python3 tools/build/epub_images.py "$out/epub-assets" $(printf '%s\n' "${files[@]}" | grep '\.md$')
         options+=(--resource-path="$out/epub-assets/$(basename "$volume")" --css tools/build/epub.css --toc-depth=2
                  --lua-filter tools/build/epub.lua)
-        # The covers are the two 6 x 9 in panels of a wrap whose spine is 0.5 in (200 pages).
-        build_cover "$name-epub-cover" 200
-        pdftoppm -r 200 -x 1325 -y 25 -W 1200 -H 1800 -jpeg -singlefile "$out/$name-epub-cover.pdf" "$out/$name-front"
-        pdftoppm -r 200 -x 25 -y 25 -W 1200 -H 1800 -jpeg -singlefile "$out/$name-epub-cover.pdf" \
-            "$out/epub-assets/$(basename "$volume")/back-cover"
-        options+=(--epub-cover-image="$out/$name-front.jpg"
-                 -M "back-cover-text=$(pdftotext -x 9 -y 9 -W 432 -H 648 "$out/$name-epub-cover.pdf" - | tr -s '\n\f' ' ')")
-        # Same identifier and dates on every build of a volume: readers keep bookmarks across
-        # editions, and a rebuild is byte-identical.
-        options+=(-M "identifier=urn:uuid:$(python3 -c 'import sys, uuid; print(uuid.uuid5(uuid.NAMESPACE_URL, "the-book-of-the-million/" + sys.argv[1]))' "$name")")
+        if [[ -n $cover_arguments ]]; then
+            # The covers are the two 6 x 9 in panels of a wrap whose spine is 0.5 in (200 pages).
+            build_cover "$name-epub-cover" 200
+            pdftoppm -r 200 -x 1325 -y 25 -W 1200 -H 1800 -jpeg -singlefile "$out/$name-epub-cover.pdf" "$out/$name-front"
+            pdftoppm -r 200 -x 25 -y 25 -W 1200 -H 1800 -jpeg -singlefile "$out/$name-epub-cover.pdf" \
+                "$out/epub-assets/$(basename "$volume")/back-cover"
+            options+=(--epub-cover-image="$out/$name-front.jpg"
+                     -M "back-cover-text=$(pdftotext -x 9 -y 9 -W 432 -H 648 "$out/$name-epub-cover.pdf" - | tr -s '\n\f' ' ')")
+        fi
+        # Same dates on every build: a rebuild is byte-identical.
         export SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH:-$(git log -1 --format=%ct 2>/dev/null || echo 315532800)}
     fi
     writer=$format
