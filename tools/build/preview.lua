@@ -88,7 +88,7 @@ local function Pandoc(doc)
 end
 
 local function Span(span)
-  -- The manuscript's comparative quotation source is for tools/comparanda.py.
+  -- The manuscript's comparative quotation source is for tools/local/comparanda.py.
   -- A literal src attribute on an HTML span is invalid in the EPUB output.
   if span.attributes.src then
     span.attributes.src = nil

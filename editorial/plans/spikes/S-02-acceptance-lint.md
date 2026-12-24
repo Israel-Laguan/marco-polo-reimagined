@@ -62,10 +62,10 @@ _2026-10-21. The first part was investigated with the seed scripts; the lint bui
 
 Fix the Ramusio list first.
 
-**Built** (`tools/lint.py` 492 lines, `tools/yule.py` 111 lines, stdlib only)
+**Built** (`tools/lint.py` 492 lines, `tools/local/yule.py` 111 lines, stdlib only)
 - **Errors vs warnings.** Errors are mechanical rule breaks and decide pass/fail. Warnings are heuristics for the human read: "So/Thus" restatements, repeated openers, stub Notes, average sentence length, Ramusio flag count vs first draft, and name variants.
 - **Ramusio list rebuilt** from the column-0 main text of Yule's chapters: 152 passages, with no sidenotes, captions or Cordier brackets. The seed file is regenerated from it. The 74 junk lines had caused **no** false hits: the T3 unflagged counts are unchanged (53 → 53), so the task files stand.
-- **Ramusio after a re-voice.** Paraphrase defeats both n-gram and content-word matching (tested on II-2: 0 hits either way). The lint therefore errors on near-verbatim passages that lack a flag or a ◇ Note. For re-voiced text it falls back to `tools/ramusio-manifest.json`, which lists the 89 passages in 29 files that the first draft (commit `1204156`) reproduced, and warns when a chapter flags fewer.
+- **Ramusio after a re-voice.** Paraphrase defeats both n-gram and content-word matching (tested on II-2: 0 hits either way). The lint therefore errors on near-verbatim passages that lack a flag or a ◇ Note. For re-voiced text it falls back to `tools/local/ramusio-manifest.json`, which lists the 89 passages in 29 files that the first draft (commit `1204156`) reproduced, and warns when a chapter flags fewer.
 - **Quotation verification.** Each failure is labelled *invented?* (< 50% of 5-grams in Yule) or *misquoted*. All 13 epigraphs the critique flagged fail. So do 7 more that are real lines with small edits:
   - an added or swapped word: I-12 adds "And"; II-10 has "So" for "And"; II-15 has "He" for "this King Caidu"; III-7 has "they" for "the people of those isles";
   - spliced speech with no ellipsis (I-3);
@@ -113,4 +113,4 @@ _Closed 2026-10-21._
 
 
 ## S-19 follow-up (2026-11-12)
-The `refs/` directory now includes comparative texts, but `tools/yule.py` still explicitly loads only its two Polo volumes. Keep its 7-gram metric Yule-only. Source-aware comparative quotation checks, including source boundaries and OCR/scan verification, are assigned to `BLD.T10`; they are not implemented yet. See `S-19` and `registry/comparanda.md`.
+The `refs/` directory now includes comparative texts, but `tools/local/yule.py` still explicitly loads only its two Polo volumes. Keep its 7-gram metric Yule-only. Source-aware comparative quotation checks, including source boundaries and OCR/scan verification, are assigned to `BLD.T10`; they are not implemented yet. See `S-19` and `registry/comparanda.md`.

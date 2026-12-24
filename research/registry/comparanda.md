@@ -80,7 +80,7 @@ This covers the requested witnesses and actual Note sites where they occur, rath
 
 ## Quotation lookup (BLD.T10, 2026-11-17)
 
-`tools/comparanda.py` checks a non-Yule quotation against **one named source** only. Each `refs/` file has a registry entry with line-range segments marked as the witness's own text, an editor's text (preface, notes, tables) or another author's text. A quotation passes only when it occurs, after the same normalisation the Yule check uses (editorial `[insertions]` dropped, `…` splits allowed in order), inside one *author* segment of the named source. A match only in an editor's text, in another author's text in the same file, in another file or in Yule is reported as `wrong-source` and never passes. A near miss is reported with its 5-gram coverage (`misquoted or OCR`). A pass is still OCR evidence: check the scan before printing.
+`tools/local/comparanda.py` checks a non-Yule quotation against **one named source** only. Each `refs/` file has a registry entry with line-range segments marked as the witness's own text, an editor's text (preface, notes, tables) or another author's text. A quotation passes only when it occurs, after the same normalisation the Yule check uses (editorial `[insertions]` dropped, `…` splits allowed in order), inside one *author* segment of the named source. A match only in an editor's text, in another author's text in the same file, in another file or in Yule is reported as `wrong-source` and never passes. A near miss is reported with its 5-gram coverage (`misquoted or OCR`). A pass is still OCR evidence: check the scan before printing.
 
 | Source | Segment map | Status |
 |---|---|---|
@@ -92,11 +92,11 @@ This covers the requested witnesses and actual Note sites where they occur, rath
 | Ibn Battuta (Lee); Rashid / Montecorvino / Andrew (Cathay III); Zhao Rugua | the editors' footnotes are interleaved with the translation; several volumes contain multiple authors | refused (`unmapped`) until passages are mapped against the scans |
 | *Ancient Accounts* (1733) | none | refused (`not-cleared`) until translation rights are checked |
 
-Rockhill page numbers here are the printed page numbers. The exact OCR line ranges are in `tools/comparanda.py` and were checked against [the page images of the same scan](https://archive.org/details/journeywilliamr01ruysgoog). Unchecked passages and page boundaries are outside these partial maps. The first page of Carpini includes details supplied from Benedict, an example of why the full chapter range cannot be used as author text.
+Rockhill page numbers here are the printed page numbers. The exact OCR line ranges are in `tools/local/comparanda.py` and were checked against [the page images of the same scan](https://archive.org/details/journeywilliamr01ruysgoog). Unchecked passages and page boundaries are outside these partial maps. The first page of Carpini includes details supplied from Benedict, an example of why the full chapter range cannot be used as author text.
 
 **Manuscript syntax, adopted 2026-11-18:** use a bracketed span naming the source, `[“quoted words”]{src=hayton}`, and a normal `[@key, locator]` to the edition quoted. The reader sees the quotation and citation. See [Markdown conventions](../../editorial/plans/registry/markdown-conventions.md) for epigraphs and the scan command.
 
-**Migration path:** map the passages used before tagging them in each chapter's `.T4`. `python3 tools/comparanda.py --scan` reports tagged spans for review. The first scan found zero tagged quotations. A blocking check can follow when the tagged scan is clean and the maps cover every quoted passage. The Yule-only `quote_verify` check and 7-gram verbatim metric retain their existing scope.
+**Migration path:** map the passages used before tagging them in each chapter's `.T4`. `python3 tools/local/comparanda.py --scan` reports tagged spans for review. The first scan found zero tagged quotations. A blocking check can follow when the tagged scan is clean and the maps cover every quoted passage. The Yule-only `quote_verify` check and 7-gram verbatim metric retain their existing scope.
 
 ### Quotation worklist for chapter review (2026-11-18)
 

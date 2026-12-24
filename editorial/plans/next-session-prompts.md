@@ -73,7 +73,7 @@ Run python3 tools/lint.py on the changed files from book/ and show that no new e
 ### 4. Yule chapter locators on every Note (APP.T5), then per-work keys (APP.T6)
 
 ```text
-Do task APP.T5 in editorial/plans/tasks/cross/APP-apparatus.md: for each Note with no [@yc, …] locator, match its body paragraph against Yule's chapters with tools/cite_locate.py (5-gram overlap) and add the locator only where the task's threshold is met (≥ 8 shared 5-grams and at least twice the runner-up, inside the chapter's Yule range). Write the unmatched Notes to the worklist the task names. Do not change any claim or marker. Then, if time allows, start APP.T6 (per-work keys for "As cited in Yule" names), logging every decision.
+Do task APP.T5 in editorial/plans/tasks/cross/APP-apparatus.md: for each Note with no [@yc, …] locator, match its body paragraph against Yule's chapters with tools/local/cite_locate.py (5-gram overlap) and add the locator only where the task's threshold is met (≥ 8 shared 5-grams and at least twice the runner-up, inside the chapter's Yule range). Write the unmatched Notes to the worklist the task names. Do not change any claim or marker. Then, if time allows, start APP.T6 (per-work keys for "As cited in Yule" names), logging every decision.
 Run python3 tools/lint.py and the tests from book/ before and after; the only change should be fewer Notes without a source. Avoid chapters another chat is re-voicing (II-03, II-04, II-08 this round).
 ```
 

@@ -1,6 +1,6 @@
 # Visual Encyclopedia — Deep Research Prompts (Post-Pass 2)
 
-**Created:** 2026-12-07 · **Feeds:** [visual-sources.md](../registry/visual-sources.md), [visual-sources.csv](../registry/visual-sources.csv), and `manuscript/assets/ATTRIBUTIONS.md` · **Preceded by:** `tools/media/source_research.py` (Pass 2: 157 `wiki-found`, 4 `local-ready`, 33 `planned-gen`, 7 `needs-focused-research`)
+**Created:** 2026-12-07 · **Feeds:** [visual-sources.md](../registry/visual-sources.md), [visual-sources.csv](../registry/visual-sources.csv), and `manuscript/assets/ATTRIBUTIONS.md` · **Preceded by:** `tools/local/source_research.py` (Pass 2: 157 `wiki-found`, 4 `local-ready`, 33 `planned-gen`, 7 `needs-focused-research`)
 
 Two copy-ready prompts, each capped at **10 items**, to resolve:
 1. **Prompt V-1 (10 items):** All **7** remaining `needs-focused-research` slots plus the **3** highest-priority off-target Pass 2 matches.

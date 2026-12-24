@@ -102,7 +102,7 @@ _Created after the gating spikes close. Expected shapes:_
 
 ### I-02.T2 — Ramusio flags and labels to the S-03 convention
 - **Status:** done (2026-11-23) · **Depends:** S-03 ✓, `I-02.T3` (the flags are written during the re-voice pass)
-- **Now:** 0 reproductions from `tools/ramusio-manifest.json` (green 0/0); the final-return anecdotes and Pipino's first-sight-of-a-son are flagged in the body.
+- **Now:** 0 reproductions from `tools/local/ramusio-manifest.json` (green 0/0); the final-return anecdotes and Pipino's first-sight-of-a-son are flagged in the body.
 - **Do:**
   - Every Ramusio-only (or Pipino-, Jacopo-, Zelada-only) passage gets a 3–6-word inline flag naming its source, one flag per contiguous passage; a wholly Ramusian paragraph opens by saying so. — applied: the Pipino first-sight-of-a-son passage is flagged inline (aside [19]); the Ramusio final-return material is named in the closing paragraph before [20].
   - Its Note carries the label "Ramusio-only." (or the matching name) straight after the lead marker. The label is provenance and sits beside a reliability marker; ◇ is not used for it. — Note [24] → "Pipino-only."; Note [25] → "Ramusio-only.".

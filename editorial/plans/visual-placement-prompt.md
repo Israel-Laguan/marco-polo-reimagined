@@ -8,7 +8,7 @@ Paste this prompt into the next chat to complete the visual-encyclopedia rollout
 Complete the 201-slot visual-encyclopedia rollout for *The Book of the Million* and verify the full print build:
 
 1. **Fetch & prepare the remaining 166 image assets (from `research/registry/visual-sources.csv`):**
-   - Write and run a Python helper (`tools/media/fetch_visuals.py`) to download all 162 `wiki-found` images into their exact target paths from `editorial/plans/visuals/vol-{1,2,3}/*.md` (`manuscript/assets/field-guide/` for `PHOTO`, `manuscript/assets/public-domain/` for `ARTIFACT`/`PD-ART`), converting/normalizing extensions so actual binary headers (`JPG`/`PNG`) match extensions (`book.lua` requirement) and verifying width ≥ 878 px (≥ 1350 px preferred).
+   - Write and run a Python helper (`tools/local/fetch_visuals.py`) to download all 162 `wiki-found` images into their exact target paths from `editorial/plans/visuals/vol-{1,2,3}/*.md` (`manuscript/assets/field-guide/` for `PHOTO`, `manuscript/assets/public-domain/` for `ARTIFACT`/`PD-ART`), converting/normalizing extensions so actual binary headers (`JPG`/`PNG`) match extensions (`book.lua` requirement) and verifying width ≥ 878 px (≥ 1350 px preferred).
    - Handle special post-processing noted in `research/registry/visual-sources.csv`:
      - `I-5a` and `II-3a` (`.tif` on Commons): convert to `.jpg` (sRGB).
      - `III-4a` and `III-6b` (Omont 1907 pls. 70 & 73, IA leaves `n174` & `n180`): rotate 90° clockwise and crop to the miniature.

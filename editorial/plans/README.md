@@ -105,7 +105,7 @@ These are reader-facing errors with concrete fixes already in the critique. Safe
 |---|---|
 | `MED.T1` | **Done 2026-11-17.** Correct the mis-captioned images in I-F2, II-F2, III-F2 ([MED](tasks/cross/MED-existing-media.md)) |
 | `DOC.T1` | **Done 2026-11-17.** Replace `/workspace/...` paths ([DOC](tasks/cross/DOC-status-docs.md)) |
-| `HOT.1` | **Done** (verified 2026-11-17: all 13 epigraphs in the listed files are verbatim Yule–Cordier, checked against `refs/`). Replace the invented or misquoted epigraphs. The critique gives verified Yule replacements with line numbers (content plan W1.1). **Check each replacement against the existing chapter epigraphs.** Three of the Vol. II suggestions duplicate the ch-01, ch-10 and ch-13 epigraphs, so pick other verified lines for those. After fixing a quotation, run `python3 tools/cite_convert.py --pass A --apply <file>`: the credit is set from where the quotation sits in Yule (S-24). |
+| `HOT.1` | **Done** (verified 2026-11-17: all 13 epigraphs in the listed files are verbatim Yule–Cordier, checked against `refs/`). Replace the invented or misquoted epigraphs. The critique gives verified Yule replacements with line numbers (content plan W1.1). **Check each replacement against the existing chapter epigraphs.** Three of the Vol. II suggestions duplicate the ch-01, ch-10 and ch-13 epigraphs, so pick other verified lines for those. After fixing a quotation, run `python3 tools/local/cite_convert.py --pass A --apply <file>`: the credit is set from where the quotation sits in Yule (S-24). |
 | `HOT.2` | **Done 2026-11-17** (lint `scaffolding` check now 0 in all 49 files). Strip the scaffolding leaks: "Soft …:" labels, instructions to self, pasted outline lists, meta lines (W1.3) |
 | `HOT.3` | **Done 2026-11-17** (II-05 body and Note [7], III-12 open question 5 and Note [13]; II-11 had no Po-lo claim left). Fix "Po-lo" = Bolad in II-5, II-11 and III-12. The correction is in Yule–Cordier's own addenda, so S-06 is not needed (W1.2). |
 
@@ -175,7 +175,7 @@ Each chapter file holds: header metrics, the backlog by category (with critique 
 ## Definition of done (S-02)
 
 A manuscript file is **done** when:
-- **the lint is green:** `python3 tools/lint.py <file>` (run from the repository root) exits 0, with no errors. The thresholds below are the values in `tools/lint.py`:
+- **the lint is green:** `python3 tools/lint.py <file>` (run from the repository root) exits 0, with no errors. The thresholds below are the values in [`editorial/rules.yaml`](../rules.yaml):
 
   | Check | Narrative | Essay (III-12) | Front/back |
   |---|---|---|---|
@@ -196,7 +196,7 @@ A manuscript file is **done** when:
   | Place names: book form from `gazetteer.csv`, modern/alternate form only as a first-mention gloss (`name_policy`) *(S-04)* | error | — | — |
   | People's names: the same rule against `registry/characters.yaml` (`name_policy`, tagged *(S-05)*) | error | — | — |
 
-- **every lint warning has been looked at during the human read.** Warnings are heuristics for "So/Thus" restatements, repeated paragraph openers, stub Notes, average sentence > 25 words, fewer Ramusio flags than the first draft carried (`tools/ramusio-manifest.json`), and spellings close to a gazetteer name. Marked quotations in the essay and front/back may cite non-Yule sources, so the lint warns about a missing match in those files.
+- **every lint warning has been looked at during the human read.** Warnings are heuristics for "So/Thus" restatements, repeated paragraph openers, stub Notes, average sentence > 25 words, fewer Ramusio flags than the first draft carried (`tools/local/ramusio-manifest.json`), and spellings close to a gazetteer name. Marked quotations in the essay and front/back may cite non-Yule sources, so the lint warns about a missing match in those files.
 - every backlog item is resolved or explicitly deferred with a reason;
 - its media hooks are placed or deferred;
 - a human has read it for voice.

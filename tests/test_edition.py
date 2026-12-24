@@ -9,14 +9,6 @@ import edition
 
 
 class EditionTest(unittest.TestCase):
-    def test_manifest_orders_every_manuscript_file(self):
-        manifest = edition.load()
-        self.assertRegex(manifest["version"], edition.VERSION)
-        self.assertEqual([len(volume["files"]) for volume in manifest["volumes"]], [17, 19, 16])
-        for volume in manifest["volumes"]:
-            self.assertTrue(volume["files"][0].startswith("front-01-"))
-            self.assertTrue(volume["files"][-1].startswith("back-02-"))
-
     def load(self, count, **extra):
         """Load a manifest of `count` one-file volumes; `extra` goes into each volume."""
         with TemporaryDirectory() as tmp:
@@ -46,10 +38,6 @@ class EditionTest(unittest.TestCase):
             self.load(1, endpapers={"front": "a.jpg", "back": "b.jpg"})
         with self.assertRaisesRegex(ValueError, "cover image is missing"):
             self.load(1, cover={"image": "none.png", "colour": "000000", "credit": ""})
-
-    def test_epub_identifier_never_changes(self):
-        # Readers' bookmarks hang on it: a new title or version must not touch the slug.
-        self.assertEqual(edition.load()["slug"], "the-book-of-the-million")
 
     def test_signoff_is_bound_to_owner_and_proof(self):
         candidate = {"run": "734", "attempt": "2", "head": "a" * 40}

@@ -91,7 +91,7 @@ _Created after the gating spikes close. Expected shapes:_
 
 ### I-09.T2 — Ramusio flags and labels to the S-03 convention
 - **Status:** done (2026-11-24; Notes [10], [19], [20], [21] labelled `Ramusio-only.`, Note [18] `Ramusio-only in part.`, Note [29] `Zelada and Ramusio.`) · **Depends:** S-03 ✓, `I-09.T3` (the flags are written during the re-voice pass)
-- **Now:** 2 Ramusio-only passage(s) reproduced from the first draft (`tools/ramusio-manifest.json`; Yule brackets). The manifest catches only near-verbatim passages, so read the covered Yule range for brackets the re-voice has paraphrased.
+- **Now:** 2 Ramusio-only passage(s) reproduced from the first draft (`tools/local/ramusio-manifest.json`; Yule brackets). The manifest catches only near-verbatim passages, so read the covered Yule range for brackets the re-voice has paraphrased.
 - **Do:**
   - Every Ramusio-only (or Pipino-, Jacopo-, Zelada-only) passage gets a 3–6-word inline flag naming its source, one flag per contiguous passage; a wholly Ramusian paragraph opens by saying so.
   - Its Note carries the label "Ramusio-only." (or the matching name) straight after the lead marker. The label is provenance and sits beside a reliability marker; ◇ is not used for it.

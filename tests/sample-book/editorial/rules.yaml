@@ -1,0 +1,40 @@
+# Rules for the sample book: small limits and other words than the real book, so the tests show that the data decides.
+essays: [essay]
+checks:
+  narrative: [verbatim, slang, budgets, asides, quotes, quote_verify, recaps, openers, length, sentence, scaffolding,
+              citations, markers, tags, names, name_policy, captions, headings, cite_keys, epigraph_credit,
+              unkeyed_scholars]
+  essay: [slang, citations]
+  frontback: [slang, length, citations, headings]
+banned:
+  slang:
+    message: 'slang: “{}”'
+    patterns: ['(?i)\bgonna\b']
+budgets:
+  - message: '“Suddenly” ×{n} (> {limit}) at {lines}'
+    limit: 1
+    patterns: ['\bSuddenly\b']
+attribution:
+  limit: 2
+  subjects: ['Anna']
+  verbs: [says, adds]
+asides: {words: 10, per_chapter: 1, exit: '\bAnyway\b'}
+quotes: {words: 5, per_chapter: 2, per_paragraph: 1}
+recaps: {open: '^So far', close: 'the chapter has'}
+length:
+  narrative: [40, 200]
+  essay: [0, 200]
+  frontback: [0, 100]
+sentence_words: 25
+scaffolding: ['(?i)\btodo\b']
+notes:
+  stub_words: 4
+  retired_markers: '★'
+  retired_label: {pattern: 'Dispute:', message: 'uses a retired label'}
+tags: {allowed: [A, B], folders: [vol-1/], where: Volume I chapters only}
+epigraph_credit:
+  forms: ['^The Old Book, Part \d, ch\. \d+$']
+  message: 'epigraph credit should read “The Old Book, Part 1, ch. 3”'
+base_text: {name: Old Book, files: [old-book.txt], ngram: 7, verbatim_pct: 20}
+names:
+  not_places: []

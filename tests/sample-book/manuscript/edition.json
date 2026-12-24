@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0",
+  "slug": "sample-book",
+  "title": "The Sample Book: Test Data for the Engine",
+  "author": "Sample Author",
+  "author_url": "https://example.org/author",
+  "rights": "Test data.",
+  "volumes": [
+    {
+      "id": "vol1",
+      "directory": "vol-1",
+      "number": "I",
+      "title": "The Lamp",
+      "files": ["front-01-before.md", "ch-01-harbour.md"]
+    }
+  ]
+}
