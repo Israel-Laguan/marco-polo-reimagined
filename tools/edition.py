@@ -20,6 +20,8 @@ REVIEW_ITEMS = (
 
 def load(path=MANIFEST):
     manifest = json.loads(path.read_text(encoding="utf-8"))
+    if not manifest["author"].strip() or not manifest["author_url"].startswith("https://"):
+        raise ValueError("The edition needs an author and an https author_url")
     if not VERSION.fullmatch(manifest["version"]) or not manifest["title"].strip():
         raise ValueError("The edition needs a title and a version such as 1.0.0-rc.1")
     expected = [(f"vol{i}", f"vol-{i}", "I" * i) for i in range(1, 4)]
@@ -32,6 +34,8 @@ def load(path=MANIFEST):
         files = volume["files"]
         if not files or not volume["title"].strip() or len(set(files)) != len(files) or set(files) != actual:
             raise ValueError(f"{directory}: list every manuscript file exactly once")
+        if not (path.parent / "assets" / volume["cover"]["image"]).is_file():
+            raise ValueError(f"{volume['id']}: the cover image is missing from the assets")
     return manifest
 
 
@@ -64,7 +68,7 @@ def approved(proof, owner, comments, approvals):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("field", choices=["version", "arguments"])
+    parser.add_argument("field", choices=["version", "arguments", "cover"])
     parser.add_argument("volume", nargs="?")
     args = parser.parse_args()
     manifest = load()
@@ -79,9 +83,26 @@ def main():
         "volume": f"Volume {volume['number']}",
         "volume-id": volume["number"],
         "series": manifest["title"],
+        "author": manifest["author"],
+        "author-url": manifest["author_url"],
+        "rights": manifest["rights"],
+        "author-link": manifest["author_url"].removeprefix("https://"),
     }
+    if args.field == "cover":
+        name, _, subtitle = manifest["title"].partition(": ")
+        cover = volume["cover"]
+        metadata |= {
+            "series-name": name,
+            "series-subtitle": subtitle,
+            "cover-image": f"manuscript/assets/{cover['image']}",
+            "cover-colour": cover["colour"],
+            "cover-credit": cover["credit"],
+        }
     for key, value in metadata.items():
         print("-M", f"{key}={value}", sep="\n")
+    if args.field == "cover":
+        print("manuscript/back-covers.md")
+        return
     for name in volume["files"]:
         print(Path("manuscript") / volume["directory"] / name)
 

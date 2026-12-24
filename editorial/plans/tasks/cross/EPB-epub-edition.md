@@ -37,12 +37,12 @@ Drafted here so the scope is visible. T1, T2 and T4 become `ready` only when S-2
 - **Done when:** every volume is within the budget; no file under `manuscript/assets/` changes; a test checks that the image step doesn't run again when nothing has changed.
 
 ### EPB.T3 — Book shell: metadata, CSS, navigation
-- **Status:** built 2026-12-14 (author metadata open) · **Depends:** —
+- **Status:** built 2026-12-14 (author added 2026-12-24) · **Depends:** —
 - **Do:** EPUB metadata from `edition.json` (title, volume, author line, `en`, version), a checked-in identifier per volume, and `SOURCE_DATE_EPOCH` for the dates. Write `tools/build/epub.css` per `epub-plan.md` § 3 (reader font, theme-safe colours, figure sizing, scrolling tables). Add landmarks for the start of text, *Works cited* and the glossary. Embed a glyph subset only if S-29 calls for one.
 - **Done when:** two builds of the same tree are byte-identical; the OPF carries the full metadata; Vol. I reads correctly in Thorium in light and dark themes.
 
 ### EPB.T4 — Covers
-- **Status:** backlog · **Depends:** S-29
+- **Status:** built 2026-12-24 (`tools/build/cover.latex`: title over the volume's plate; library-view check pending in S-29) · **Depends:** S-29
 - **Do:** produce one cover per volume in the option S-29 chose. Credit any plate used in `manuscript/assets/ATTRIBUTIONS.md`, and pass it as `--epub-cover-image`.
 - **Done when:** the three covers can be told apart at library-thumbnail size, and each is credited.
 
@@ -65,5 +65,5 @@ Drafted here so the scope is visible. T1, T2 and T4 become `ready` only when S-2
 
 - `tools/build/epub_images.py` (JPEG ≤ 1,600 px q80, SVG copied, cached on source hash), `epub.lua` (noteref and footnote asides, repo links dropped), `epub.css`, fixed `urn:uuid` per volume, `SOURCE_DATE_EPOCH` from the commit date, `--toc-depth=2`; `preview.lua` sets short alt text and `.png` → `.jpg`.
 - `tools/ci/build_edition.py`: builds the EPUB per volume, fails over 40 MB, runs `epubcheck` when the full image is used; `release_files` and `github_release.py` ship `volN.epub`. The EPUB hash is recorded in the proof file but **not** compared at release, because the EPUB date follows the commit date and differs between the proof and the merge commit.
-- Tests: `tests/test_epub_images.py`, `tests/test_epub_notes.py`; `test_release_delivery.py` expects 11 assets.
-- Open: S-29 device pass, covers (T4), author line, `epubcheck` result, Kindle and Kobo popups, the T7 device read.
+- Tests: `tests/test_epub_images.py`, `tests/test_epub_notes.py`; `test_release_delivery.py` expects 14 assets, including the covers.
+- Open: S-29 device pass, `epubcheck` result, Kindle and Kobo popups, the T7 device read.

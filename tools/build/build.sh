@@ -22,11 +22,11 @@ fi
 
 format=latex
 case "$1" in
-    html|epub|txt) format=$1; shift ;;
+    html|epub|txt|cover) format=$1; shift ;;
 esac
 name=${1:-}
 if [[ ! $name =~ ^[[:alnum:]][[:alnum:]_-]*$ ]]; then
-    echo "Usage: $0 [html|epub|txt] vol1|vol2|vol3 or $0 NAME FILE.md..." >&2
+    echo "Usage: $0 [html|epub|txt|cover] vol1|vol2|vol3 or $0 NAME FILE.md..." >&2
     exit 2
 fi
 shift
@@ -52,6 +52,32 @@ esac
 
 out=${BOOK_OUTPUT_DIR:-build}
 mkdir -p "$out"
+if [[ -n $volume && $format != cover ]]; then
+    python3 tools/build/credits.py "$name" > "$out/$name-credits.md"
+    files+=("$out/$name-credits.md")
+fi
+
+# build_cover NAME [PAGES]: the full wrap for a book of PAGES pages, or only the front.
+build_cover() {
+    local target=$1 pages=${2:-} arguments
+    arguments=$(python3 tools/edition.py cover "$name")
+    mapfile -t arguments <<< "$arguments"
+    pandoc -f markdown "${arguments[@]}" ${pages:+-M "pages=$pages"} -t latex \
+        --template tools/build/cover.latex --lua-filter tools/build/cover.lua -o "$out/$target.tex"
+    latexmk -lualatex -interaction=nonstopmode -halt-on-error -recorder -outdir="$out" "$out/$target.tex" \
+        >"$out/$target.build.log" 2>&1 || { tail -60 "$out/$target.build.log" >&2; return 1; }
+    if grep -E 'Missing character|Overfull' "$out/$target.log"; then
+        echo "$out/$target: missing glyphs or text that does not fit" >&2
+        return 1
+    fi
+}
+if [[ $format == cover ]]; then
+    [[ -f $out/$name.pdf ]] || { echo "Build $name first: the spine width depends on its page count" >&2; exit 1; }
+    build_cover "$name-cover" "$(pdfinfo "$out/$name.pdf" | awk '/^Pages:/ {print $2}')"
+    echo "$out/$name-cover.pdf"
+    exit
+fi
+
 common=(-f markdown-subscript-superscript --lua-filter tools/build/map-links.lua
         --bibliography manuscript/bibliography.bib)
 if [[ $format != latex ]]; then
@@ -69,6 +95,9 @@ if [[ $format != latex ]]; then
         python3 tools/build/epub_images.py "$out/epub-assets" $(printf '%s\n' "${files[@]}" | grep '\.md$')
         options+=(--resource-path="$out/epub-assets/$(basename "$volume")" --css tools/build/epub.css --toc-depth=2
                  --lua-filter tools/build/epub.lua)
+        build_cover "$name-front"
+        pdftoppm -r 200 -jpeg -singlefile "$out/$name-front.pdf" "$out/$name-front"
+        options+=(--epub-cover-image="$out/$name-front.jpg")
         # Same identifier and dates on every build of a volume: readers keep bookmarks across
         # editions, and a rebuild is byte-identical.
         options+=(-M "identifier=urn:uuid:$(python3 -c 'import sys, uuid; print(uuid.uuid5(uuid.NAMESPACE_URL, "the-book-of-the-million/" + sys.argv[1]))' "$name")")
