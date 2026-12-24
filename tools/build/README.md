@@ -7,8 +7,9 @@ Run builds from the repo root or invoke the script by its absolute path.
 | `tools/build/build.sh vol1` | Volume I PDF and generated LaTeX in `build/` |
 | `tools/build/build.sh txt vol2` | Volume II UTF-8 text with notes and works cited |
 | `tools/build/build.sh html vol3` | Volume III HTML preview |
-| `tools/build/build.sh epub vol3` | Volume III EPUB: popup Notes, JPEG copies of the images (`epub_images.py`), `epub.css`; the front cover; at most 40 MB per volume |
+| `tools/build/build.sh epub vol3` | Volume III EPUB: popup Notes, JPEG copies of the images (`epub_images.py`), `epub.css`; the front cover, and the back cover as the last page; at most 40 MB per volume |
 | `tools/build/build.sh cover vol1` | Volume I print cover (back, spine and front with 0.125 in bleed) from [back-covers.md](../../manuscript/back-covers.md) and the author, image and colour in [edition.json](../../manuscript/edition.json). Build the volume first: its page count sets the spine width |
+| `tools/build/build.sh endpapers vol1` | Volume I endpapers for a hardcover: two 12 × 9 in spreads with 0.125 in bleed at 300 ppi. The maps come from [endpaper_maps.py](../media/endpaper_maps.py) and are listed under `endpapers` in [edition.json](../../manuscript/edition.json) |
 | `tools/build/build.sh NAME FILE.md...` | A proof of the files in the supplied order |
 | `tools/build/build.sh` | The typographic sample |
 | `tools/build/build.sh media` | Refresh the manuscript’s maps and timelines |

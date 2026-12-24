@@ -40,7 +40,7 @@ In the autumn of 1298, a Venetian merchant named Marco Polo sat in a Genoese pri
 | **II** | *The Realm of Kublai* | 15 chapters · Kublai’s court, Cambaluc, paper money, Kinsay, Zayton, and the Mongol horizon | [Volume II index](manuscript/vol-2/README.md) |
 | **III** | *Seas, Return, and After* | 12 chapters · Chipangu, the Indian Ocean, Princess Cocachin’s return, Venice, and a closing reliability essay | [Volume III index](manuscript/vol-3/README.md) |
 
-- **Download formatted editions:** Print-ready 6×9 in PDFs with separate wraparound covers, UTF-8 plain-text editions, and buildable LaTeX source packages are published on [GitHub Releases](https://github.com/Israel-Laguan/marco-polo-reimagined/releases).
+- **Download formatted editions:** Print-ready 6×9 in PDFs with separate wraparound covers and hardcover endpapers, UTF-8 plain-text editions, and buildable LaTeX source packages are published on [GitHub Releases](https://github.com/Israel-Laguan/marco-polo-reimagined/releases).
 - **Current status:** See [Series Status](editorial/SERIES-STATUS.md) and the [volume outline](editorial/outline-summary.md).
 
 ---

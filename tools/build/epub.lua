@@ -75,6 +75,10 @@ function Pandoc(doc)
   for k in pairs(refs) do
     if not notes[k] then io.stderr:write('epub.lua: chapter ' .. k:gsub(':', ' has a citation [') .. '] with no Note\n') end
   end
+  if doc.meta['back-cover-text'] then -- set by build.sh; the alt text carries the words in the picture
+    out:insert(pandoc.Div({ pandoc.Para({ pandoc.Image(
+      'Back cover. ' .. stringify(doc.meta['back-cover-text']), 'back-cover.jpg') }) }, pandoc.Attr('', { 'back-cover' })))
+  end
   doc.blocks = out
   return doc
 end

@@ -50,14 +50,16 @@ def credit(cells):
     return CC.sub(licence_link, text.replace("[File:", "[")) + "."
 
 
-def credits(number, sources, table):
+def credits(number, sources, table, endpapers):
     figures = [path for source in sources for path in FIGURE.findall(source)]
     listed = [(n, path) for n, path in enumerate(figures, 1) if path.split("/")[0] not in (*OWN, AI)]
     ai = ", ".join(f"{number}.{n}" for n, path in enumerate(figures, 1) if path.split("/")[0] == AI)
-    if missing := [path for _, path in listed if path not in table]:
+    if missing := [path for _, path in listed if path not in table] + [path for path in endpapers if path not in table]:
         raise ValueError(f"no credit in ATTRIBUTIONS.md: {', '.join(missing)}")
     entries = "\n\n".join(f"**{number}.{n}** {credit(table[path])}" for n, path in listed)
-    return f"{INTRO.format(ai=ai)}\n::: imagecredits\n\n{entries}\n\n:::\n"
+    return (f"{INTRO.format(ai=ai)}\n::: imagecredits\n\n{entries}\n\n"
+            f"**Endpapers of the hardcover** Front: {credit(table[endpapers[0]])} Back: {credit(table[endpapers[1]])}"
+            "\n\n:::\n")
 
 
 def main():
@@ -65,7 +67,7 @@ def main():
     sources = [(MANUSCRIPT / volume["directory"] / name).read_text(encoding="utf-8") for name in volume["files"]]
     table = rows((ASSETS / "ATTRIBUTIONS.md").read_text(encoding="utf-8"))
     print((MANUSCRIPT / "copyright.md").read_text(encoding="utf-8"))
-    print(credits(volume["number"], sources, table))
+    print(credits(volume["number"], sources, table, [*volume["endpapers"].values()]))
 
 
 if __name__ == "__main__":

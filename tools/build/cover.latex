@@ -1,16 +1,12 @@
-% cover.latex: pandoc template for the covers. With `pages` it sets the full wrap (back, spine,
-% front, 0.125 in bleed) for the printer; without, only the 6 x 9 in front, for the EPUB.
+% cover.latex: pandoc template for the covers: back, spine and front of a book of `pages` pages, with
+% 0.125 in bleed. The EPUB build crops its two covers from it.
 \documentclass[10pt]{article}
 \newlength\spine
-$if(pages)$
 % shortcut: 0.0025 in per page (cream paper), change to the printer's figure before ordering print
 \setlength\spine{\dimexpr0.0025in*$pages$\relax}
 \newlength\bleed \setlength\bleed{0.125in}
 \newlength\wrapwidth \setlength\wrapwidth{\dimexpr12in+\spine+2\bleed\relax}
 \usepackage[paperwidth=\wrapwidth,paperheight=9.25in,margin=0pt]{geometry}
-$else$
-\usepackage[paperwidth=6in,paperheight=9in,margin=0pt]{geometry}
-$endif$
 % Same faces as book.latex.
 \usepackage{fontspec}
 \setmainfont{Noto Serif}
@@ -50,7 +46,6 @@ $endif$
 \begin{document}
 \begin{tikzpicture}[remember picture,overlay]
   \fill[cloth] (current page.south west) rectangle (current page.north east);
-$if(pages)$
   \front{$$(current page.east)+(-3in-\bleed,0)$$}
   \node[text=cream,rotate=-90,font=\fontsize{12}{14}\selectfont] at (current page.center)
     {\makebox[8in]{\textbf{\seriesname}\hfill $volume$\enspace\textit{$title$}\hfill $author$}};
@@ -67,8 +62,5 @@ $if(pages)$
       \textbf{$author$}\\\href{$author-url$}{$author-link$}\par\medskip
       Cover: $cover-credit$\par
     \end{minipage}};
-$else$
-  \front{current page.center}
-$endif$
 \end{tikzpicture}
 \end{document}

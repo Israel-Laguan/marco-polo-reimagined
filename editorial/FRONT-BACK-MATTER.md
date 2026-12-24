@@ -53,5 +53,6 @@ Further reading for Volume III is placed as a concise one-page guide in [Back Ma
 |------|------|
 | [Media credits](../manuscript/assets/ATTRIBUTIONS.md) | Map, illustration, and other figure sources |
 | [Gazetteer](../research/gazetteer.csv) | Place-name authority |
-| [Back covers](../manuscript/back-covers.md) | Text of the three back covers, approved 2026-12-24. The build sets it in each `volN-cover.pdf` |
+| [Back covers](../manuscript/back-covers.md) | Text of the three back covers, approved 2026-12-24. The build sets it in each `volN-cover.pdf` and on the last page of each EPUB |
+| [Endpapers](../tools/build/endpapers.py) | I: the world in 1271; the travels. II: the Mongol world; frontiers and wars. III: the seas and the way home; the people of the Book. Text and places are in `materials/figures/data/E*.yaml`. The build makes `volN-endpapers.pdf` for a hardcover printer |
 | [Voice guide](VOICE-GUIDE.md) | Voice and apparatus rules for chapters and companions |

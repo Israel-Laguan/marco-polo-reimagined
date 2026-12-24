@@ -36,6 +36,9 @@ def load(path=MANIFEST):
             raise ValueError(f"{directory}: list every manuscript file exactly once")
         if not (path.parent / "assets" / volume["cover"]["image"]).is_file():
             raise ValueError(f"{volume['id']}: the cover image is missing from the assets")
+        if missing := [name for name in (volume["endpapers"]["front"], volume["endpapers"]["back"])
+                       if not (path.parent / "assets" / name).is_file()]:
+            raise ValueError(f"{volume['id']}: endpaper images missing from the assets: {', '.join(missing)}")
     return manifest
 
 
