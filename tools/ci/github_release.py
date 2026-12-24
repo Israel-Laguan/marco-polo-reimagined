@@ -191,10 +191,10 @@ def publish(directory, version, commit):
     if len(existing) > 1:
         raise ValueError(f"Multiple releases found for {tag}")
     expected = {"SHA256SUMS", f"the-book-of-the-million-{tag}-latex.zip"}
-    expected.update(f"the-book-of-the-million-{tag}-vol{i}.{suffix}"
-                    for i in range(1, 4) for suffix in ("pdf", "txt", "epub"))
+    expected.update(f"the-book-of-the-million-{tag}-vol{i}{suffix}"
+                    for i in range(1, 4) for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub"))
     if {p.name for p in directory.iterdir()} != expected:
-        raise ValueError("The release must contain all three PDFs, text editions and EPUBs, LaTeX, and checksums")
+        raise ValueError("The release must contain all three PDFs, covers, endpapers, text editions and EPUBs, LaTeX, and checksums")
     if existing:
         release = existing[0]
     else:

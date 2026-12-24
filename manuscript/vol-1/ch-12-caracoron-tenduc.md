@@ -14,7 +14,7 @@ See [the map of the desert and Tangut road, I-11](ch-11-lop-tangut.md#map-of-the
 
 At the far side of that waste stands Caracoron (Karakorum), the first city the Tartars held after riding out of their native pastures in the Book’s telling [3]. An earthen rampart rings the town for want of stone, guarding a citadel and a governor’s palace [4]. Earlier Franciscan envoys knew its foreign merchant quarters and the famous mechanical silver tree pouring drinks at court. Modern excavations have shown the great hall in the south-west was a Buddhist temple, leaving open whether Marco ever saw the city himself [5].
 
-![The Orkhon Valley steppe and a thirteenth-century granite tortoise at Karakorum. The Great Hall excavated there was a Buddhist temple, not Ögedei’s palace, and Marco’s visit to the city is unproven.](../assets/field-guide/I-12b-orkhon-valley-steppe-and.jpg){#fig-i-12b width=65%}
+![The walled monastery of Erdene Zuu and its white stupa, on the steppe beside the ruins of Karakorum. The monastery is later than Polo. The Great Hall excavated at Karakorum was a Buddhist temple, not Ögedei’s palace, and Marco’s visit to the city is unproven.](../assets/field-guide/I-12b-orkhon-valley-steppe-and.jpg){#fig-i-12b width=65%}
 
 To explain how the Tartars won that capital, the Book rides back out onto the grass. Once, it recalls, their clans paid a tenth of their beasts and goods to a lord called Unc Can (Toghrul)—known across Europe as Prester John, the fabled Christian king of the East [6]. Growing uneasy at their numbers, Unc Can tried to scatter them across his lands. Instead, they drifted north across the desert and cut off his tribute altogether [7].
 
@@ -62,7 +62,7 @@ Back at Campichu, the road strikes east to Erguiul (the Liangzhou region) with a
 
 ![A musk deer (*Moschus*) showing its long upper canine tusks. Polo takes the scent pod for congealed blood and counts four tusks instead of two; the trophy he is said to have brought to Venice is Ramusio-only.](../assets/field-guide/I-12e-hornless-musk-deer-moschus.jpg){#fig-i-12e width=65%}
 
-![A shaggy domestic yak on the Qinghai–Gansu plateau. The story that Marco brought white yak-hair back to Venice is found only in Ramusio.](../assets/field-guide/I-12d-shaggy-highland-yak-bos.jpg){#fig-i-12d width=65%}
+![A domestic yak (*Bos grunniens*), saddled and decorated, beside Yamdrok Lake in Tibet. The story that Marco brought white yak-hair back to Venice is found only in Ramusio.](../assets/field-guide/I-12d-shaggy-highland-yak-bos.jpg){#fig-i-12d width=65%}
 
 Imagine a Venetian neighbour standing in Marco’s courtyard back home, turning a shaggy white yak-tail and a dried deer’s jawbone over in his hands. Words on parchment can be doubted over dinner, yet a tangible trophy pulled out of a sea-chest forces even a sceptic to lean closer and ask where on earth such beasts grazed.
 

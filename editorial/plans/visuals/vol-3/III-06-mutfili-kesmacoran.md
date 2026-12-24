@@ -23,7 +23,7 @@
 ### `III-6a` — Kākatīya Motupalli Charter Pillar (*Abhayaśāsana*, 1244–45) or Rudrama Devi relief (`ARTIFACT`)
 - **Anchor:** *"Carved on a temple pillar in 1244–45, Ganapatideva's edict sets harbour tolls plainly"*
 - **Target:** `manuscript/assets/public-domain/III-6a-k-kat-ya-motupalli.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the Motupalli pillar or Rudrama Devi sculpture. **Caution:** Inscriptions prove Rudrama Devi ruled as daughter and male-titled heir, not Polo’s grieving widow (nn. 2–3).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows carved stonework above a doorway of the Motupalli temple, not the charter pillar or a Rudrama Devi sculpture, and the caption says so (corrected 2026-12-24). **Caution:** Inscriptions prove Rudrama Devi ruled as daughter and male-titled heir, not Polo’s grieving widow (nn. 2–3).
 
 ### `III-6b` — The Valley of Diamonds: meat and white eagles (`PD-ART`)
 - **Anchor:** *"hurl dripping slabs straight down over sheer ledges… Great white eagles… swoop after fresh meat"*
@@ -33,7 +33,7 @@
 ### `III-6c` — Betel leaf (*Piper betle*, *tembul*) & areca nut (`PHOTO`)
 - **Anchor:** *"chew spiced tembul (betel) leaves blended with camphor, sweet spices, and quicklime"*
 - **Target:** `manuscript/assets/field-guide/III-6c-betel-leaf-piper-betle.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of fresh betel leaves with areca nut and lime. **Caution:** *Tembul* chewing and face-spitting duel are Ramusio-only (nn. 22–23).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows betel leaves on the plant, with no areca nut or lime, and the caption says so (corrected 2026-12-24). **Caution:** *Tembul* chewing and face-spitting duel are Ramusio-only (nn. 22–23).
 
 ### `III-6d` — Malabar black pepper vines (*Piper nigrum*) & natural indigo cakes (`PHOTO`)
 - **Anchor:** *"Dark green pepper gardens… Indigo dyers… slice thick dry dye-cakes weighing four ounces apiece"*

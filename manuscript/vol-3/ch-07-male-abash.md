@@ -47,7 +47,7 @@ Swing past Madeigascar into Zanghibar (Zanzibar and the Swahili coast), pitched 
 
 Best of all stands Marco’s quiet roadside sketch of the giraffe. Its short body slopes steeply downward toward brief hind legs, balanced by towering forelegs and a slender long neck. Above those shoulders, a gentle little red-and-white spotted head rises three paces high in the air [26]. Set those cool proportions beside European bestiary guesses, and you hear a crisp observer’s eye cutting straight through hearsay. Less reliable sits Zanghibar’s battlefield picture. Bare warriors ride camels and elephants crowned with tall wooden castles holding ten to sixteen fighters armed with lances, swords, and stones. First, grooms dose each beast with wine to stir battle fury—handing African elephants an Indian war-role that medieval Arabic geographers explicitly denied [27].
 
-![A reticulated giraffe and a Somali black-headed white sheep, East African animals the Book describes accurately, in contrast with its war-elephants of Zanghibar.](../assets/field-guide/III-7d-reticulated-giraffe-somali-black.jpg){#fig-iii-7d width=65%}
+![Two male reticulated giraffes sparring with their necks at San Francisco Zoo. The Book describes the giraffe accurately, in contrast with its war-elephants of Zanghibar.](../assets/field-guide/III-7d-reticulated-giraffe-somali-black.jpg){#fig-iii-7d width=65%}
 
 Before turning north out of these southern waters, Marco pauses to count the whole charted ocean on mariners’ rolls: 12,700 inhabited and desert islands washing across India’s sea, ringed by thirteen mainland kingdoms of India the Greater from Maabar to Kesmacoran and eight mainland kingdoms of India the Lesser between Chamba (Champa) and Mutfili (Motupalli) [28].
 
@@ -55,7 +55,7 @@ Before turning north out of these southern waters, Marco pauses to count the who
 
 Step ashore at last upon the cool plateau of Abash (Ethiopian highlands), which the Book honours as Middle India [29]. Six sovereign kings rule these high plains—three Christian and three Muslim—under one supreme Christian monarch holding court in the mountainous centre while his Saracen vassals guard lower eastern marches [30].
 
-![A medieval Ethiopian highland church or illuminated gospel leaf, standing for the Christian kingdom of Abash. The “baptism with fire” conflates scarification with religious rites, and the 1288 war on Aden is unverified.](../assets/public-domain/III-7e-ethiopian-highland-rock-hewn.jpg){#fig-iii-7e width=65%}
+![The rock-hewn Church of Saint George at Lalibela, in the Ethiopian highlands, standing for the Christian kingdom of Abash. The “baptism with fire” conflates scarification with religious rites, and the 1288 war on Aden is unverified.](../assets/public-domain/III-7e-ethiopian-highland-rock-hewn.jpg){#fig-iii-7e width=65%}
 
 Walk through an Abash market town and note every neighbour’s brow marked cleanly beside the font. Christian subjects carry three hot-iron scars—one running straight from forehead down to mid-nose, one branding each cheek—as a solemn mark of noble birth completing baptism by water. Jewish subjects carry two cheek scars, Muslims one crisp line descending from brow toward the nose [31]. Long ago, priests remind visitors proudly, Messer St Thomas preached through these valleys and won their fathers to Christ before crossing the ocean to his martyrdom in Maabar [32].
 

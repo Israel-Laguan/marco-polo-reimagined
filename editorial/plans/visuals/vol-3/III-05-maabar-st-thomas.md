@@ -42,7 +42,7 @@
 ### `III-5e` — Wild Indian peacocks (*Pavo cristatus*) & Mylapore shrine tradition (`PHOTO`)
 - **Anchor:** *"quiet dusty lanes lead inland to Mailapur… wild peacocks strutted round the saint at prayer"*
 - **Target:** `manuscript/assets/field-guide/III-5e-wild-indian-peacocks-pavo.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of wild Indian peafowl in Tamil Nadu (note current San Thome church is 19th-c.). **Caution:** Peacock-arrow martyrdom and 1288 granary miracle are local legends; palm tax is Ramusio-only (nn. 39–44).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a single peacock feather, not birds in Tamil Nadu, and the caption says so (corrected 2026-12-24). **Caution:** Peacock-arrow martyrdom and 1288 granary miracle are local legends; palm tax is Ramusio-only (nn. 39–44).
 
 ## Completion Checklist
 

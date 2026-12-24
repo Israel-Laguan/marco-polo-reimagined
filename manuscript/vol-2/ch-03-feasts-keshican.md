@@ -22,7 +22,7 @@ At the center of the hall, near the Emperor’s dais, stands an astonishing piec
 
 ![The *Dushan* Jade Wine Basin, carved in 1265 for Khubilai and now in Tuancheng, Beijing. Polo describes a golden cistern, partly in Ramusio alone, while Odoric saw a great jade jar.](../assets/public-domain/II-3b-the-1265-dushan-jade.jpg){#fig-ii-3b width=65%}
 
-![Yuan gilt-silver banquet tableware of the late thirteenth to early fourteenth century: stem-cup, saucer, and dish. Surviving court vessels are gilt silver, not the solid gold of Polo’s epic scale.](../assets/public-domain/II-3c-yuan-gilt-silver-banquet.jpg){#fig-ii-3c width=65%}
+![A Liao silver ewer in its warming bowl, with a small Yuan silver cup at the right, in the National Museum of China, Beijing. Both are silver, not the solid gold of Polo’s epic scale.](../assets/public-domain/II-3c-yuan-gilt-silver-banquet.jpg){#fig-ii-3c width=65%}
 
 At every door stand two colossal wardens armed with heavy staves [9]. If an entering guest so much as clips the wooden threshold with the toe of his shoe, the staves come down [10]: the guards will strip the robes from his back on the spot, or beat him bloody unless he pays an immediate fine. This is not arbitrary cruelty; it is sacred Mongol custom. To nomadic tent-dwellers, the threshold of a dwelling is sacred to the hearth-spirits, and treading upon it brings disaster to the master of the house. Friars Carpini and Rubruck both recorded the taboo when they rode across the steppes, and Odoric found it unchanged a generation after Polo. Ushers stationed outside patiently explain the rule to nervous foreign envoys—though enforcement is politely relaxed on the way out, when courtiers who have drunk too much spiced wine can hardly be expected to mind their footing.
 

@@ -28,12 +28,12 @@
 ### `II-7b` — Yunnan bronze cowrie-shell currency container (Dian / Carajan tradition) (`ARTIFACT`)
 - **Anchor:** *"eighty white cowrie shells count out one weight of silver"*
 - **Target:** `manuscript/assets/public-domain/II-7b-yunnan-bronze-cowrie-shell.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia/museum photo of a Yunnan bronze cowrie vessel filled with *Monetaria moneta* (distinct from `III-2e`'s loose coastal cowries). **Caution:** 8:1 and 6:1 silver-to-gold ratios are Polo’s reports (Notes 22, 24).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the ox-topped lid of a Western Han Dian cowrie container; no shells are visible, and the caption says so (corrected 2026-12-24). **Caution:** 8:1 and 6:1 silver-to-gold ratios are Polo’s reports (Notes 22, 24).
 
 ### `II-7c` — Traditional Tibetan red coral and turquoise necklace (`ARTIFACT`)
 - **Anchor:** *"Coral fetches a handsome price from buyers who hang it around women’s necks and sacred images"*
 - **Target:** `manuscript/assets/public-domain/II-7c-traditional-tibetan-red-coral.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum CC photo (Met / Rubin) of finished Tibetan coral ornaments (pairing with raw coral branches in `I-9d`). **Caution:** Date museum piece clearly if later than 13th c. (Note 7).
+- **Sourcing / Style & Caution:** The placed image is a hand-coloured postcard (“Tibetan Lady”) of Ani Chokyi, Darjeeling, 1890s, not a museum necklace, and the caption says so (corrected 2026-12-24). **Caution:** Date museum piece clearly if later than 13th c. (Note 7).
 
 ### `II-7d` — Native crocodilian — Carajan’s "two-legged serpent" (`PHOTO`)
 - **Anchor:** *"a huge two-legged serpent here with eyes wider than bread loaves... A native crocodilian is the usual reading"*
@@ -43,7 +43,7 @@
 ### `II-7e` — Jinsha River (*Brius*) gorge and Dali (Talifu) basin (`PHOTO`)
 - **Anchor:** *"brings the road to the Brius (Jinsha River crossing)... Ten days farther west stands Talifu (Dali)"*
 - **Target:** `manuscript/assets/field-guide/II-7e-jinsha-river-brius-gorge.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC landscape of the Jinsha River gorge or Dali/Erhai basin beneath Cangshan (Notes 17, 23).
+- **Sourcing / Style & Caution:** The placed Wikimedia panorama shows the Yalong–Jinsha confluence at Panzhihua, Sichuan, not the gorge or the Dali basin (Notes 17, 23), and the caption says so (corrected 2026-12-24).
 
 ### `II-7f` — Couvade and split wooden debt-tally in Zardandan (`GEN`)
 - **Anchor:** *"the father climbs under the covers for forty days, cradling the newborn... split it cleanly down the middle"*

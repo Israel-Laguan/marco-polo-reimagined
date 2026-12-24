@@ -32,7 +32,7 @@
 ### `I-8c` — Monumental Oriental plane tree (*Platanus orientalis*) with mottled bark (`PHOTO`)
 - **Anchor:** *"One side of its bark shows green, the other white ... rough as a chestnut bur"*
 - **Target:** `manuscript/assets/field-guide/I-8c-monumental-oriental-plane-tree.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of an ancient Persian *chinar* (*Platanus orientalis*). **Caution:** Oriental plane is Marsden/Yule’s proposal; species and site remain disputed (Notes 9–10).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a plane signed “Chinar, age 400 years (approx.)”; its source gives no location, so the caption no longer says Iran (corrected 2026-12-24). **Caution:** Oriental plane is Marsden/Yule’s proposal; species and site remain disputed (Notes 9–10).
 
 ### `I-8d` — Mountain crag and fortress ruins of Alamut, Alborz Mountains (`PHOTO`)
 - **Anchor:** *"Behind a massive fortress blocking a narrow mountain pass ... associated with Alamut"*

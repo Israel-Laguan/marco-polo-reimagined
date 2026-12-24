@@ -46,7 +46,7 @@ class ReleaseDeliveryTest(unittest.TestCase):
                 assets[:] = [asset for asset in assets if asset.get("id") != 99]
             else:
                 self.assertEqual(args[:4], ("gh", "api", "--method", "PATCH"))
-                self.assertEqual(len(assets), 11)
+                self.assertEqual(len(assets), 17)
                 draft["draft"] = False
                 publications += 1
 
@@ -54,7 +54,7 @@ class ReleaseDeliveryTest(unittest.TestCase):
             directory = Path(tmp)
             prefix = f"the-book-of-the-million-v{version}"
             names = ["SHA256SUMS", f"{prefix}-latex.zip"] + [
-                f"{prefix}-vol{i}.{suffix}" for i in range(1, 4) for suffix in ("pdf", "txt", "epub")
+                f"{prefix}-vol{i}{suffix}" for i in range(1, 4) for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub")
             ]
             for name in names:
                 (directory / name).write_text(name)

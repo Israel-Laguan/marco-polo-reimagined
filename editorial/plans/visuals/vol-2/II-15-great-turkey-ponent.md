@@ -27,7 +27,7 @@
 ### `II-15b` — The Terek River and North Caucasus steppe (winter 1262–63 battleground) (`PHOTO`)
 - **Anchor:** *"Alaü (Hülegü) and Barca pitch rival camps"* / historical Terek clash
 - **Target:** `manuscript/assets/field-guide/II-15b-the-terek-river-and.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the Terek River / North Caucasus plain (avoids duplicating `I-4c`'s Derbent walls). **Caution:** Polo reverses the outcome—Berke defeated Hülegü’s army under Abaqa on the frozen Terek in 1262–63 (Notes 29–30).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the upper Terek in Mtskheta-Mtianeti, Georgia, not the North Caucasus plain, and the caption says so (corrected 2026-12-24). **Caution:** Polo reverses the outcome—Berke defeated Hülegü’s army under Abaqa on the frozen Terek in 1262–63 (Notes 29–30).
 
 ### `II-15c` — Mongol birch-bark quiver with light arrows and heavy broadheads (`ARTIFACT`)
 - **Anchor:** *"thirty light arrows for long-range volleys and thirty heavy broadheads for close work"*
@@ -37,7 +37,7 @@
 ### `II-15d` — Ilkhanid cavalry / court folio (*Jami' al-Tawarikh* or Diez Albums) (`PD-ART`)
 - **Anchor:** *"Off come the iron fetters... Argon rides out at the head of the very army that hauled him there in chains"*
 - **Target:** `manuscript/assets/public-domain/II-15d-ilkhanid-cavalry-court-folio.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia PD-Art folio from Edinburgh Or. 20 (CC BY) or Berlin Diez A fol. 70 (PD-Art, S-22 cue C6). **Caution:** Polo misdates Arghun’s accession to 1286 (historically 1284) and telescopes Baraq and Abaqa’s deaths (Notes 11, 15).
+- **Sourcing / Style & Caution:** The placed Wikimedia image shows Jonah and the whale from a *Jami' al-Tawarikh* of about 1400 (Met 33.113), not Ilkhanid cavalry, and the caption says so (corrected 2026-12-24). **Caution:** Polo misdates Arghun’s accession to 1286 (historically 1284) and telescopes Baraq and Abaqa’s deaths (Notes 11, 15).
 
 ### `II-15e` — Steppe marmot (*Marmota sibirica* / *M. bobak*) — "Pharaoh’s rats" (`PHOTO`)
 - **Anchor:** *"All summer, hunters dine on abundant little burrowing marmots Polo names Pharaoh’s rats"*

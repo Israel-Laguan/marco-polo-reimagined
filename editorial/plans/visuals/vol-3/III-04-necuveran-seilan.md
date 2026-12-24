@@ -32,7 +32,7 @@
 ### `III-4c` — Rough alluvial Sri Lankan gemstones (Ratnapura) (`PHOTO`)
 - **Anchor:** *"river-washed sapphires, bright yellow topazes, deep violet amethysts, and fiery garnets"*
 - **Target:** `manuscript/assets/field-guide/III-4c-rough-alluvial-sri-lankan.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of uncut Sri Lankan sapphires, rubies, and garnets. **Caution:** Sendemain’s forearm-long ruby is gem romance (nn. 14–15).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows rough Yogo sapphires from Montana, USA, not Sri Lankan stones, and the caption says so (corrected 2026-12-24). **Caution:** Sendemain’s forearm-long ruby is gem romance (nn. 14–15).
 
 ### `III-4d` — Polonnaruwa-era sculpture of Śākyamuni Buddha (Gal Vihara) (`ARTIFACT`)
 - **Anchor:** *"had the young prince only received baptism, he would have shone as a great saint of Our Lord Jesus Christ"*

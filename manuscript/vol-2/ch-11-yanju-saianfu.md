@@ -10,7 +10,7 @@
 
 Step ashore at Coiganju (Huai’an) and watch how one canal junction feeds an entire province [1]. Heavy river barges slide into its timber basins packed with northern wheat, pine logs, dried beans, and country produce. Fat hemp sacks of boiled salt file back out along radiating channels to provision forty dependent towns [2]. For any merchant keeping accounts, this quay shows at a glance what enters Manzi (southern China) and what fills the Great Kaan’s tax chest. Leave those shouting porters behind and climb onto a narrow stone-paved causeway rising high above endless water [3]. Wide flood basins, wind-stirred reed beds, and mirror-still lakes stretch clean to the skyline on both sides. Along this elevated stone spine runs the only dry-shod highway into the province, carrying every rider, porter, and pack beast above the marshes.
 
-![The raised stone embankment of the Grand Canal at Gaoyou, Jiangsu, beside the lake the Book calls Cayu. The photograph is modern.](../assets/field-guide/II-11c-elevated-grand-canal-stone.jpg){#fig-ii-11c width=65%}
+![The old stone embankment of the Grand Canal at the Pingjin Weir site, Gaoyou, Jiangsu, beside the lake the Book calls Cayu. The surviving stonework is later than Polo, and the photograph is modern.](../assets/field-guide/II-11c-elevated-grand-canal-stone.jpg){#fig-ii-11c width=65%}
 
 See [the map of the canal spine, II-10](ch-10-manzi-sung.md#map-of-the-canal-spine).
 
@@ -38,7 +38,7 @@ Before turning south toward the Yangzi, the Book swings sharply west to notice t
 
 From Nanghin, the Book turns south-west toward a far grander prize: Saianfu (Xiangyang) and its twin river fortress of Fancheng across the Han [19]. Guarding the strategic corridor from northern China into the middle Yangzi plain, Saianfu ruled twelve subject cities and boasted busy silk looms, timber yards, and crowded markets [20]. According to Polo, it held out staunchly against Cublay for three full years after every other city of Manzi had yielded. Deep, broad waters ringed the fortress on three sides. That left the Great Kaan’s army only the northern strip of dry ground to trench and picket, while agile Song supply boats slipped rice, salt, and arrows through the blockade by night [21].
 
-![The riverside brick walls and moat of Xiangyang (Saianfu) on the Han River. The surviving walls are mostly Ming and Qing on the Song–Yuan footprint, and the siege ended in March 1273, before the Polos arrived.](../assets/field-guide/II-11b-city-walls-and-han.jpg){#fig-ii-11b width=65%}
+![A heritage plaque on the brick city wall of Xiangyang (Saianfu). The surviving walls are mostly Ming and Qing on the Song–Yuan footprint, and the siege ended in March 1273, before the Polos arrived.](../assets/field-guide/II-11b-city-walls-and-han.jpg){#fig-ii-11b width=65%}
 
 Here Rustichello clears the stage for a stirring family triumph. Gallopers ride north from the camp to Cambaluc, warning Cublay that his commanders cannot starve the town while victuals still slip past the pickets by water [22]. The Kaan replies impatiently that take the fortress they must, and devise a way how. Up step Niccolò, Maffeo, and young Marco before the imperial throne [23]. They promise the Emperor they can break the deadlock without waiting another season. Riding in their own train are two skilled Western masters, a German and a Nestorian Christian, who know how to build giant siege engines casting three-hundred-pound boulders across wide water [24].
 

@@ -1,0 +1,81 @@
+# Volume II, back endpaper: realms about 1290 and the wars the Book tells. Areas are the sourced ones of A2, A7 and A14.
+id: E4
+file: E4-frontiers-and-wars
+projection: albers
+centre: [86, 36]
+parallels: [22, 50]
+width_km: 11600
+extent: [5, 170, -18, 82]
+roses: [[8, 88], [15, 143]]
+areas:
+  - {from: A14, kind: areas, slice: [0, 3]}
+  - {from: A2, kind: areas, slice: [3, 4], colour: "#3F7F78"}
+  - {from: A7, kind: areas, colour: "#3F7F78"}
+cartouche:
+  x: 0.35
+  y: 5.45
+  w: 2.85
+  title: "Frontiers and Wars"
+  size: 14.5
+  text: "The house of Chinghis divided"
+  legend:
+    - ["#6FA39A", area, "the Great Khan (Yuan)"]
+    - ["#D0A85A", area, "Chagatai and Caidu"]
+    - ["#CC8468", area, "the Ilkhans of Persia"]
+    - ["#B89B74", area, "the Golden Horde"]
+    - ["", note, "Neighbouring kingdoms are in violet."]
+    - ["", note, "Areas are approximate."]
+regions:
+  - {name: Golden Horde, at: [53.2, 55], size: 11}
+  - {name: Ilkhanate, at: [30.8, 58], size: 8.5, spacing: 0.15}
+  - {name: Chagatai, at: [40.4, 67], size: 8, spacing: 0.15}
+  - {name: Cathay, at: [37, 110], size: 11}
+  - {name: Manzi, at: [27.8, 112], size: 10}
+  - {name: Tebet, at: [32, 90], size: 10, colour: "#4F3A6E"}
+  - {name: Sultans of Delhi, at: [27.2, 77], size: 7.4, spacing: 0.08, colour: "#4F3A6E"}
+  - {name: Rosia, at: [56.5, 38], size: 8, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Hungary, at: [47.3, 19.8], size: 6.6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Poland, at: [52.3, 19.5], size: 6.6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Byzantium, at: [42.4, 24.6], size: 6.2, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Turcomania, at: [40.4, 31.6], size: 6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Lesser Hermenia, at: [37.8, 32.4], size: 5.4, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Egypt, at: [27.6, 28.8], size: 6.6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Yemen, at: [15.8, 45.4], size: 6.6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Gozurat, at: [22.8, 71.8], size: 6.2, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Mutfili, at: [17.6, 79.3], size: 6.6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Maabar, at: [10.6, 78.2], size: 6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Seilan, at: [7.6, 82.8], size: 6.2, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Bangala, at: [24.2, 89.6], size: 6.4, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Mien, at: [20.8, 95.4], size: 7, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Locac, at: [15.4, 100.8], size: 6.4, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Khmers, at: [12.8, 104.6], size: 6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Dai Viet, at: [19.6, 103.6], size: 6, spacing: 0.06, colour: "#4F3A6E"}
+  - {name: Cauly, at: [37, 127.6], size: 6.2, spacing: 0.06, colour: "#4F3A6E"}
+mountains:
+  - [[44.2, 6.8], [46.3, 8.5], [47, 12.5]]
+  - [[43.4, 41], [42.3, 46.5]]
+  - [[34, 47.5], [30.5, 52]]
+  - [[35.5, 69], [37.8, 73.5], [35, 77], [31, 80], [28.5, 85], [27.8, 91], [28.5, 96]]
+  - [[41, 72.5], [42, 78], [43.2, 85], [42.8, 92]]
+  - [[50, 86], [48, 91], [46, 97]]
+places:
+  - {id: cambaluc, name: CAMBALUC, note: "Ahmad murdered, 1282", icon: palace, pos: w}
+  - {at: [44.5, 123], name: Nayan’s revolt, note: "crushed by Kublai, 1287", icon: battle, pos: e}
+  - {id: saianfu, name: Saianfu, note: "falls after five years, 1273", icon: battle, pos: w, size: 3}
+  - {id: kinsay, name: KINSAY, note: "the Song surrender, 1276", icon: battle, pos: e}
+  - {at: [33.6, 129.9], name: Chipangu, note: "invasions fail, 1274 and 1281", icon: battle, pos: se, size: 3}
+  - {id: vochan, name: Vochan, note: "elephants routed, 1277", icon: battle, pos: e, size: 3}
+  - {id: chamba, name: Chamba, note: "war, 1282–84", icon: battle, pos: e, size: 3}
+  - {id: baudas, name: BAUDAS, note: "the Caliph falls, 1258", icon: battle, pos: s}
+  - {at: [43.3, 46.2], name: The Terek, note: "Barca beats the Ilkhan’s army, 1263", icon: battle, pos: "n", size: 3}
+  - {id: sarai, name: Sarai, icon: tent, pos: ne, size: 3}
+  - {id: tauris, name: Tauris, icon: city, pos: w, size: 3}
+  - {id: caracoron, name: Caracoron, note: "Caidu’s raids", icon: battle, pos: "n", size: 3}
+  - {id: chandu, name: Chandu, icon: palace, pos: w, size: 3}
+figures:
+  - {image: materials/characters/hulagu-1258-sheet.png, crop: [0.3, 0.0, 0.7, 1.0], x: 0.75, y: 3.2, w: 0.8, name: Hulagu}
+  - {image: materials/characters/kaidu-1280-sheet.png, crop: [0.05, 0.0, 0.85, 1.0], x: 4.35, y: 0.95, w: 1.55, name: Caidu}
+  - {image: materials/characters/nayan-1287-sheet.png, crop: [0.28, 0.0, 0.75, 1.0], x: 8.95, y: 0.35, w: 1.0, name: Nayan}
+  - {image: materials/characters/bayan-1275-sheet.png, crop: [0.3, 0.0, 0.72, 1.0], x: 9.2, y: 4.2, w: 0.9, name: Bayan}
+scenes:
+  - {image: archive/artwork/plates/II-11-xiangyang-trebuchet-revised.png, crop: [0.02, 0.03, 0.98, 0.97], x: 8.35, y: 6.2, w: 1.75, caption: "The siege engine of Saianfu"}

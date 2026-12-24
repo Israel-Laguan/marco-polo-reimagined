@@ -22,7 +22,7 @@
 ### `II-4a` — Central Asian golden eagle (*Aquila chrysaetos*, *bürküt*) (`PHOTO`)
 - **Anchor:** *"On open ground there are eagles trained for wolves"*
 - **Target:** `manuscript/assets/field-guide/II-4a-central-asian-golden-eagle.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a Central Asian *berkutchi* golden eagle on gloved fist. **Caution:** Living continuity of steppe *búrġút* wolf-hunting (Note 5).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a wild golden eagle flying in Switzerland, not a *berkutchi* with a bird on the fist, and the caption says so (corrected 2026-12-24). **Caution:** Living continuity of steppe *búrġút* wolf-hunting (Note 5).
 
 ### `II-4b` — Inner Asian / Mongolian working mastiff (*Chinuchi* hounds) (`PHOTO`)
 - **Anchor:** *"two thousand handlers have one or more mastiffs in their charge"*

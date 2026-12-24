@@ -1,0 +1,66 @@
+% cover.latex: pandoc template for the covers: back, spine and front of a book of `pages` pages, with
+% 0.125 in bleed. The EPUB build crops its two covers from it.
+\documentclass[10pt]{article}
+\newlength\spine
+% shortcut: 0.0025 in per page (cream paper), change to the printer's figure before ordering print
+\setlength\spine{\dimexpr0.0025in*$pages$\relax}
+\newlength\bleed \setlength\bleed{0.125in}
+\newlength\wrapwidth \setlength\wrapwidth{\dimexpr12in+\spine+2\bleed\relax}
+\usepackage[paperwidth=\wrapwidth,paperheight=9.25in,margin=0pt]{geometry}
+% Same faces as book.latex.
+\usepackage{fontspec}
+\setmainfont{Noto Serif}
+\usepackage[final]{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\definecolor{cloth}{HTML}{$cover-colour$}
+\definecolor{cream}{HTML}{FBF5E6}
+\usepackage[hidelinks,pdftitle={$series$. $volume$: $title$},pdfauthor={$author$}]{hyperref}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\newcommand\seriesname{$series-name$}
+
+% 4.2 x 5.6 in window: the 1,350 x 1,800 px plates print at 321 dpi.
+\newsavebox\coverart
+\sbox\coverart{\includegraphics{$cover-image$}}
+\newcommand\artwork{%
+  \begin{tikzpicture}
+    \clip (0,0) rectangle (4.2in,5.6in);
+    \ifdim\dimexpr\wd\coverart*4/3\relax<\ht\coverart
+      \node[inner sep=0pt] at (2.1in,2.8in) {\includegraphics[width=4.2in]{$cover-image$}};
+    \else
+      \node[inner sep=0pt] at (2.1in,2.8in) {\includegraphics[height=5.6in]{$cover-image$}};
+    \fi
+  \end{tikzpicture}}
+
+% #1: centre of the front panel
+\newcommand\front[1]{%
+  \node[text=cream,align=center,font=\fontsize{27}{32}\selectfont\bfseries] at ($$(#1)+(0,3.72in)$$) {\seriesname};
+  \node[text=cream,align=center,font=\fontsize{12}{15}\selectfont\itshape] at ($$(#1)+(0,3.32in)$$) {$series-subtitle$};
+  \node[draw=cream,line width=1.2pt,inner sep=4pt] at ($$(#1)+(0,0.2in)$$) {\artwork};
+  \node[text=cream,align=center,font=\fontsize{18}{22}\selectfont\bfseries] at ($$(#1)+(0,-3.1in)$$) {$volume$};
+  \node[text=cream,align=center,font=\fontsize{16}{20}\selectfont\itshape] at ($$(#1)+(0,-3.45in)$$) {$title$};
+  \node[text=cream,align=center,font=\fontsize{12}{15}\selectfont] at ($$(#1)+(0,-3.95in)$$) {$author$};}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[cloth] (current page.south west) rectangle (current page.north east);
+  \front{$$(current page.east)+(-3in-\bleed,0)$$}
+  \node[text=cream,rotate=-90,font=\fontsize{12}{14}\selectfont] at (current page.center)
+    {\makebox[8in]{\textbf{\seriesname}\hfill $volume$\enspace\textit{$title$}\hfill $author$}};
+  \node[text=cream,anchor=north,inner sep=0pt] at ($$(current page.north west)+(3in+\bleed,-0.75in-\bleed)$$)
+    {\begin{minipage}[t]{4.7in}\setlength\parskip{0.6\baselineskip}\fontsize{11}{15.5}\selectfont
+      {\raggedright\fontsize{15}{19}\selectfont\bfseries $headline$\par}\vspace{0.4\baselineskip}
+      $blurb$
+
+      {\itshape\let\emph\textup $series-blurb$\par}
+    \end{minipage}};
+  % the lower right corner stays free for a barcode (2 x 1.2 in)
+  \node[text=cream,anchor=south west,inner sep=0pt] at ($$(current page.south west)+(0.65in+\bleed,0.6in+\bleed)$$)
+    {\begin{minipage}[b]{2.5in}\raggedright\fontsize{8}{10.5}\selectfont
+      \textbf{$author$}\\\href{$author-url$}{$author-link$}\par\medskip
+      Cover: $cover-credit$\par
+    \end{minipage}};
+\end{tikzpicture}
+\end{document}

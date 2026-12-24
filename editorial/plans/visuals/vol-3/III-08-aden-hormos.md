@@ -42,7 +42,7 @@
 ### `III-8e` — Surviving Persian Gulf wind-catchers (*bādgīr*) (`PHOTO`)
 - **Anchor:** *"a hooded plaster chimney-scoop turned squarely into the sea breeze"*
 - **Target:** `manuscript/assets/field-guide/III-8e-surviving-persian-gulf-wind.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of Gulf/southern Iranian *bādgīr* towers (Bandar Kong or Qeshm). **Caution:** Surviving towers post-date Polo; Old Hormuz stood on the Minab mainland before c. 1300 (nn. 30–31).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the interior of the Dolat Abad wind-catcher at Yazd, inland, not Gulf-coast towers, and the caption says so (corrected 2026-12-24). **Caution:** Surviving towers post-date Polo; Old Hormuz stood on the Minab mainland before c. 1300 (nn. 30–31).
 
 ## Completion Checklist
 

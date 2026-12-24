@@ -28,7 +28,7 @@
 ### `I-12b` — Orkhon Valley steppe and carved stone tortoise of Karakorum (`PHOTO`)
 - **Anchor:** *"stands Caracoron (Karakorum), the first city the Tartars held"*
 - **Target:** `manuscript/assets/field-guide/I-12b-orkhon-valley-steppe-and.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the 13th-c. granite tortoise stele-base at Karakorum. **Caution:** Excavated Great Hall was a Buddhist temple, not Ögedei’s palace; Marco’s visit is unproven (Notes 3, 5).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows Erdene Zuu monastery beside the Karakorum ruins, not the granite tortoise, and the caption says so (corrected 2026-12-24). **Caution:** Excavated Great Hall was a Buddhist temple, not Ögedei’s palace; Marco’s visit is unproven (Notes 3, 5).
 
 ### `I-12c` — Mongol steppe camp on the move with felt *gers* and black-felt ox-wagons (`GEN`)
 - **Anchor:** *"round houses of wooden rods wrapped in felt ... Black-felt wagons roll behind teams of oxen or camels"*
@@ -38,7 +38,7 @@
 ### `I-12d` — Shaggy highland yak (*Bos grunniens*) on the Tangut–Tibetan plateau (`PHOTO`)
 - **Anchor:** *"sturdy highland yaks out-pull lowland oxen at the plough ... white yak-hair"*
 - **Target:** `manuscript/assets/field-guide/I-12d-shaggy-highland-yak-bos.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a white/shaggy domestic yak in Qinghai/Gansu. **Caution:** Bringing white yak-hair to Venice is Ramusio-only (Notes 37–38).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a saddled, decorated black yak at Yamdrok Lake, Tibet, not Qinghai/Gansu, and the caption says so (corrected 2026-12-24). **Caution:** Bringing white yak-hair to Venice is Ramusio-only (Notes 37–38).
 
 ### `I-12e` — Hornless musk deer (*Moschus*) showing elongated upper canine tusks (`PHOTO`)
 - **Anchor:** *"a small, hornless deer with sharp fangs whose belly-sac yields the scent"*

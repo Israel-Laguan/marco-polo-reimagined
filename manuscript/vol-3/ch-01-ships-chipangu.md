@@ -51,7 +51,7 @@ History parts one sweeping shipwreck tale into two distinct expeditions, sailing
 
 Divers working the seabed off Takashima (Takashima Kōzaki site area) in 2011 and 2014 raised Chinese-framed hull timbers from the shattered 1281 fleet [46]. Yet cold timber on the sea-floor tells only the carpenter’s half of a disaster. A diver measures iron nail patterns and bulkhead spacing; only a chronicle remembers panic in the dark when anchor ropes parted. Several recovered Takashima ribs even carry deep char and scorch marks, clear scars of fire and fighting before the storm dragged those hulls down [47].
 
-![A ceramic *tetsuhau* bomb or stone anchor stock recovered from the 1281 Yuan fleet wreck sites in Imari Bay. The Book runs the invasions of 1274 and 1281 together under a single year.](../assets/public-domain/III-1c-1281-takashima-wreck-artifact.jpg){#fig-iii-1c width=65%}
+![A memorial stone to the Mongol invasions at Takashima, Japan, where the Yuan fleet was wrecked in 1281. The Book runs the invasions of 1274 and 1281 together under a single year.](../assets/public-domain/III-1c-1281-takashima-wreck-artifact.jpg){#fig-iii-1c width=65%}
 
 One stubborn watchtower adds a final camp-fire marvel before the armada closes [48]. Eight captured defenders turn every Mongol sword-edge until baffled conquerors club them slowly to death with wooden staves. Cutting open their arms, the soldiers dig out small enchanted pebbles tucked beneath the skin [49]. Whatever truth rests in Asian amulet lore, iron-proof stones make a grim pocket-prize for armies sent east to bring back slabs of palace gold.
 

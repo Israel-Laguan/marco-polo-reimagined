@@ -42,11 +42,11 @@ Most of all, Marco delights in Suju’s six thousand cut-stone bridges, vaulted 
 
 ![The 1247 *Pingjiang tu* stone city map of Song Suzhou, in the Suzhou Stone Inscription Museum. It shows about three hundred real bridges against Polo’s six thousand.](../assets/public-domain/II-12b-the-1247-pingjiang-tu.jpg){#fig-ii-12b width=65%}
 
-![A high-arched stepped stone bridge over a Suzhou canal. Surviving spans are mostly Ming and Qing rebuildings in the Song–Yuan style, not bridges Polo saw.](../assets/field-guide/II-12c-high-arched-granite-canal.jpg){#fig-ii-12c width=65%}
+![The Precious Belt Bridge, a long, low bridge of many arches beside the Grand Canal south of Suzhou. The present bridge is a later rebuilding, not one Polo saw.](../assets/field-guide/II-12c-high-arched-granite-canal.jpg){#fig-ii-12c width=65%}
 
 Wander through Suju’s spice and herb squares before passing the southern watergate. Fresh ginger heaps fill wide cedar baskets beside dark medicinal roots. The Book announces that true medicinal rhubarb and fresh green ginger flourish across neighbouring hills—so richly that one Venetian groat buys forty crisp pounds of fresh ginger [31]. True medicinal rhubarb in fact rode south along mountain rivers from Tangut and western heights rather than crowding damp canal banks. Even fresh green ginger largely arrived by water in packed bamboo panniers [32]. Happier still is Polo’s pair of civic translations: he explains that *Suju* signifies “Earth” and the royal metropolis waiting ahead, Kinsay (Hangzhou), means “Heaven” [33]. Foreign traders had simply half-caught the ancient Chinese proverb praising Paradise above and Su-Hang below—turning an affectionate local compliment into a literal dictionary gloss [34].
 
-![Fresh ginger (*Zingiber officinale*) rhizomes of the kind the Book places in Jiangnan. Medicinal rhubarb did not grow near Suzhou, and Polo likely confused it with the Gansu city of Sukchur.](../assets/field-guide/II-12d-fresh-green-ginger-zingiber.jpg){#fig-ii-12d width=65%}
+![Leafy shoots of ginger (*Zingiber officinale*), whose rhizome is the fresh ginger the Book places in Jiangnan. Medicinal rhubarb did not grow near Suzhou, and Polo likely confused it with the Gansu city of Sukchur.](../assets/field-guide/II-12d-fresh-green-ginger-zingiber.jpg){#fig-ii-12d width=65%}
 
 Come down from Suju’s high granite steps for a breath and feel the road quicken toward the Qiantang basin. One crisp stage south sits Vuju (Huzhou)—carefully distinct from the southern hill city of that name waiting past Kinsay—followed by Vughin (Wujiang), loud with clacking shuttles and rising steam from dye vats. Beyond Vughin waits Changan (Jiaxing), a trim market town packed with glossy sendal and cheap game birds [35].
 

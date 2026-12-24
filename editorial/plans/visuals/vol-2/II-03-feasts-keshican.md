@@ -32,7 +32,7 @@
 ### `II-3c` — Yuan gilt-silver banquet tableware (stem-cup, saucer, dish) (`ARTIFACT`)
 - **Anchor:** *"a heavy gold pitcher called a vernique... flanked by two deep golden drinking cups with handles"*
 - **Target:** `manuscript/assets/public-domain/II-3c-yuan-gilt-silver-banquet.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Met Open Access CC0 (`Met 1997.33.1–.6`, late 13th–early 14th c.; S-22 cue C25). **Caution:** Surviving Yuan court vessels are gilt-silver rather than pure solid gold on Polo’s epic scale (Note 7).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a Liao silver ewer with warming bowl and a Yuan silver cup, not the Met tableware, and the caption says so (corrected 2026-12-24). **Caution:** Surviving Yuan court vessels are gilt-silver rather than pure solid gold on Polo’s epic scale (Note 7).
 
 ### `II-3d` — Threshold wardens and silk-muffled cupbearers in the banquet hall (`GEN`)
 - **Anchor:** *"two colossal wardens armed with heavy staves... tie cloths of fine silk and beaten gold thread over their mouths"*

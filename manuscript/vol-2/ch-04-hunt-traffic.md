@@ -22,7 +22,7 @@ If a cat riding pillion seems like something only the Kaan could arrange, think 
 
 The animals Polo calls lions have black, red and white stripes. A tiger is what you would see if you could look through the cover of the cart, where it travels with a little dog for company. For boar, bear or wild cattle, the cart takes the downwind approach [4], which gives the tiger a chance to surprise an animal quite capable of fighting back. On open ground there are eagles trained for wolves [5]. Polo grants the wolf about as much chance as he gives a deer once it hears the Kaan's dogs.
 
-![A Central Asian *berkutchi* with a golden eagle (*Aquila chrysaetos*) on the gloved fist. The photograph is modern, and the steppe tradition of hunting wolves with eagles lives on.](../assets/field-guide/II-4a-central-asian-golden-eagle.jpg){#fig-ii-4a width=65%}
+![A wild golden eagle (*Aquila chrysaetos*) in flight, photographed in Switzerland. Central Asian falconers fly the same species, and the steppe tradition of hunting wolves with eagles lives on.](../assets/field-guide/II-4a-central-asian-golden-eagle.jpg){#fig-ii-4a width=65%}
 
 Those dogs belong to the two masters of hounds, Baian and Mingan, whom the Book calls *Chinuchi* [6]. One brother’s men wear red livery, the other’s blue. In each corps, two thousand handlers have one or more mastiffs in their charge. Polo puts ten thousand men under each brother and sends one flank out with about five thousand dogs. Listen for one of those dogs barking across open country and you get some idea of what the Kaan is buying with all that manpower. The brothers ride out on opposite flanks and feed men and dogs into the line until, in the Book's telling, it takes a full day to ride from one end to the other [7].
 

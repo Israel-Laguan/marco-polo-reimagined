@@ -22,7 +22,7 @@ Down in the workshops, the Book sets twelve great craft guilds, each holding twe
 
 Beyond the western walls gleams the West Lake, thirty miles around by Polo’s reckoning, ringed with palaces and temples and cradling two islands crowned with grand banqueting pavilions [7]. Any citizen planning a wedding feast crosses by boat to either island. There wait silver plate, trenchers, table linen, and napkins stacked ready for a hundred simultaneous wedding parties, each celebrating undisturbed in its own set of rooms [8]. Think of a shopkeeper who has spent all morning stepping round silk bales in a narrow alley. Out here on the water, somebody else has already set the silver bowls in order.
 
-![A detail of a Southern Song West Lake handscroll, attributed to Li Song, in the Shanghai Museum. Polo’s thirty-mile circuit overstates a lake of about six miles, and the hundred wedding parties are Ramusio-only.](../assets/public-domain/II-13b-southern-song-west-lake.jpg){#fig-ii-13b width=65%}
+![A printed map of the West Lake at Hangzhou, published in 1916. Polo’s thirty-mile circuit overstates a lake of about six miles, and the hundred wedding parties are Ramusio-only.](../assets/public-domain/II-13b-southern-song-west-lake.jpg){#fig-ii-13b width=65%}
 
 Turn round from one of those lake islands and look back over the sea of wooden houses. Rising among the timber roofs stand tall stone towers where families stow valuables against fire [9]. After the conquest, ten of the Kaan’s guards keep watch atop every bridge [10]. Night watchmen strike a wooden clapper and a metal basin to mark each hour. Patrols chalk the door of any house burning a lamp past curfew and haul night-walkers before the magistrates at dawn [11].
 
@@ -50,7 +50,7 @@ Now walk round behind the main market squares. Ten colossal markets—each half 
 
 Pepper carries a ledger all its own. On the quay, a customs officer swears to Marco that Kinsay alone absorbs forty-three loads of black pepper every single day, each load weighing two hundred and twenty-three pounds [33]. Do the quick kitchen arithmetic in your head for a second: nearly ten thousand pounds of black spice emptying onto city docks between sunrise and supper. A sharp harbour clerk certainly knows how to count spice sacks. Yet a merchant who ships wholesale knows the real question to ask next: how many of those sacks stayed in Kinsay’s cooking pots, and how many rode right back out on canal barges?
 
-![Dried black peppercorns (*Piper nigrum*) in trade sacks. The Book’s forty-three loads a day is Ramusio-only and likely reflects regional redistribution.](../assets/field-guide/II-13d-dried-black-peppercorns-piper.jpg){#fig-ii-13d width=65%}
+![Dried black peppercorns (*Piper nigrum*). The Book’s forty-three loads a day is Ramusio-only and likely reflects regional redistribution.](../assets/field-guide/II-13d-dried-black-peppercorns-piper.jpg){#fig-ii-13d width=65%}
 
 Once market shutters close, wealth heads out onto the West Lake. Pleasure barges decked in timber carry furnished cabins seating tables and chairs for twenty guests. Crews pole them smoothly from the flat roof overhead while diners slide open painted windows to watch lakeside gardens and monasteries drift past [34]. On shore, six-seat curtained carriages roll down broad avenues to lakeside pavilions until dusk [35]. Anyone with silver to spare sees the City of Heaven from almost every angle except that of the sweating boatman poling overhead.
 
