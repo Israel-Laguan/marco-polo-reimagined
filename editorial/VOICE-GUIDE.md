@@ -16,6 +16,8 @@ Read the source, then retell the scene in your own sentences. Turn catalogues in
 
 ## Measurable rules
 
+`tools/lint.py` checks these. The exact word lists and limits are in [`rules.yaml`](rules.yaml): change a limit in both places.
+
 | Rule | Limit | Notes |
 |---|---|---|
 | Verbatim Yule (words in shared 7-grams, narrative incl. epigraph) | **≤ 15%** | Pilot: 80% → 3%. I-1: 7%. |
@@ -136,7 +138,7 @@ Style: *Chicago Manual of Style*, 18th ed., **author-date**, used inside the Not
 2. **Keys** live in `plans/registry/bibliography.bib`. The lint rejects a key that isn't there and flags many modern scholars named in a Note without a matching mapped key. This is a check for omissions, not proof that a work supports a claim: ambiguous names, sources cited through Yule, and which work belongs to each claim still need a reader's review (BLD.T8, APP.T6). Keys are `authorYEARword` (S-12); the base text uses its siglum (`yc`, `ycadd`).
 3. **No page numbers you haven't seen.** Book/chapter locators for primary texts are always fine.
 4. **Old books are cited by their print edition.** A digitisation (Project Gutenberg, Internet Archive…) goes in the bibliography entry as the access route, never as the work's date.
-5. **Epigraph credit**, one form: `> — Marco Polo, Book 2, ch. 12 (Yule–Cordier)`; ranges `chs. 9–11`; `Prologue, ch. 3` / `Prologue, preamble`; a Ramusio-only epigraph adds the source: `(Ramusio; Yule–Cordier)`. A non-Polo epigraph names its author, work and year. A paraphrase ends in *(adapted)*; a later tradition in *(tradition)*. `tools/cite_convert.py --pass A` sets Polo credits from the quotation itself.
+5. **Epigraph credit**, one form: `> — Marco Polo, Book 2, ch. 12 (Yule–Cordier)`; ranges `chs. 9–11`; `Prologue, ch. 3` / `Prologue, preamble`; a Ramusio-only epigraph adds the source: `(Ramusio; Yule–Cordier)`. A non-Polo epigraph names its author, work and year. A paraphrase ends in *(adapted)*; a later tradition in *(tradition)*. `tools/local/cite_convert.py --pass A` sets Polo credits from the quotation itself.
 6. **Works cited** at the end of each volume, generated from the keys that volume cites.
 
 ### Tags (whole-chapter verdict, Vols. II–III)
@@ -158,7 +160,7 @@ Integrate vivid details from Ramusio, Pipino, Jacopo d'Acqui, or the Zelada Lati
 
 Give the Note an accurate provenance label such as “Ramusio-only.” or “Ramusio-only in part,” and explain which detail it applies to. Yule's brackets identify the source of his edition. If a checked witness also carries the passage, narrow the claim to the part unique to the later witness or cite the older text that carries it. A Note may say “Not Ramusio-only” when it identifies and cites that witness. The provenance label and the reliability verdict answer separate questions.
 
-For near-verbatim Ramusio matches, lint flags a missing provenance label in the paragraph's Notes and warns when the paragraph has no anchor. Review the bracketed base text and `tools/ramusio-manifest.json` by hand for paraphrases and for the precise scope and placement of each anchor.
+For near-verbatim Ramusio matches, lint flags a missing provenance label in the paragraph's Notes and warns when the paragraph has no anchor. Review the bracketed base text and `tools/local/ramusio-manifest.json` by hand for paraphrases and for the precise scope and placement of each anchor.
 
 ### ★ → marker sweep rules (for `APP.T2`)
 

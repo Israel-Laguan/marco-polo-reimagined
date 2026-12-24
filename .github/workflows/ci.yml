@@ -35,7 +35,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .cache/manuscript-lint
-          key: ms-lint-${{ runner.os }}-${{ github.ref_name }}-${{ hashFiles('tools/lint.py', 'tools/cite_rules.py', 'research/gazetteer.csv') }}
+          key: ms-lint-${{ runner.os }}-${{ github.ref_name }}-${{ hashFiles('tools/*.py', 'tools/local/*.py', 'editorial/rules.yaml', 'research/gazetteer.csv') }}
           restore-keys: |
             ms-lint-${{ runner.os }}-${{ github.ref_name }}-
             ms-lint-${{ runner.os }}-main-

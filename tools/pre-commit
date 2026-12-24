@@ -105,7 +105,7 @@ def main():
 
     # Materialize the index in isolation so partial staging, unstaged changes and
     # the generator's output never leak into the check or alter the working tree.
-    specs = [*staged, ":(glob)tools/*.py", "tools/ramusio-manifest.json",
+    specs = [*staged, ":(glob)tools/*.py", ":(glob)tools/local/*.py", "editorial/rules.yaml",
              "research/gazetteer.csv", ":(glob)research/refs/*.txt", BASELINE,
              BIB, REGISTRY + "characters.yaml", REGISTRY + "name-keys.csv"]
     if bibliography_changed:

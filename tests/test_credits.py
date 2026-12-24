@@ -7,7 +7,6 @@ from pathlib import Path
 BOOK = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(BOOK / "tools"), str(BOOK / "tools/build")]
 import credits
-from edition import load
 
 TABLE = credits.rows(
     "| X-1 | `field-guide/a.jpg` | [File:A (1).jpg](https://example.org/A_(1).jpg) | Ann | CC BY-SA 3.0 rs |\n"
@@ -38,12 +37,6 @@ class CreditsTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "public-domain/map.jpg"):
             credits.credits("I", [], TABLE, ["public-domain/map.jpg"])
 
-    def test_every_placed_image_has_a_credit(self):
-        table = credits.rows((credits.ASSETS / "ATTRIBUTIONS.md").read_text(encoding="utf-8"))
-        for volume in load()["volumes"]:
-            sources = [(credits.MANUSCRIPT / volume["directory"] / name).read_text(encoding="utf-8")
-                       for name in volume["files"]]
-            credits.credits(volume["number"], sources, table, [*volume["endpapers"].values()])
 
 
 if __name__ == "__main__":

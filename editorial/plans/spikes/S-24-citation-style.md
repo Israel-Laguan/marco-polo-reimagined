@@ -12,14 +12,14 @@ Which modern citation style replaces "cite modern scholars by well-known positio
 - **The LaTeX build (S-08) needs a mechanism** (biblatex). Without one the bibliography has to be kept by hand.
 
 ## Inputs
-- Audit: `python3 tools/cite_audit.py` (run from the repository root)
+- Audit: `python3 tools/local/cite_audit.py` (run from the repository root)
 - `registry/bibliography.bib` (seeded with the two base-text entries, verified)
 - `VOICE-GUIDE.md` § Notes rules 2 and § Apparatus (lines 98, 150, 153)
 - S-12 (keys for every scholar), S-19 (translations for the comparative witnesses), S-08 (build)
 
 ## Findings (audit, 2026-10-22)
 
-`tools/cite_audit.py` over the 49 manuscript files (695 Notes):
+`tools/local/cite_audit.py` over the 49 manuscript files (695 Notes):
 
 | Form | Count | Conversion |
 |---|---|---|
@@ -51,7 +51,7 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 7. **Bibliography placement:** a *Works cited* at the end of each volume, listing only the works cited in that volume. (Alternative: one consolidated list at the end of Vol. III. Decide with the user.)
 
 ## Method (once approved)
-1. **Pass A (now, mechanical):** `tools/cite_convert.py --pass A` (dry run; `--apply` to write) converts epigraph attributions and `Book N.roman` locators to the new forms. Review the dry-run diff, apply, run the lint.
+1. **Pass A (now, mechanical):** `tools/local/cite_convert.py --pass A` (dry run; `--apply` to write) converts epigraph attributions and `Book N.roman` locators to the new forms. Review the dry-run diff, apply, run the lint.
 2. **Pass B (after the CIT research comes back):** the input is the four prompts in [`research/prompts/CIT-sources-and-epigraphs.md`](../../../research/investigations/prompts/CIT-sources-and-epigraphs.md). CIT-A to CIT-C list all 211 authorities named in the Notes, each with a context snippet. CIT-D sources the non-Polo epigraphs for HOT.1. Then the same script, using the resulting name → key map, converts unambiguous scholar mentions in the Notes to keys. It lists every ambiguous mention (Wood, May, Jackson, Morgan) with file and line; those are resolved by hand.
 3. **Remainder:** during each chapter's W4 / `.T4`, any citation still not converted is done by hand. The lint enforces this from then on.
 4. Extend the lint (S-02):
@@ -63,7 +63,7 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 ## Output (definition of done)
 - [x] Decision approved (style, sigla, epigraph form, bibliography placement)
 - [x] `VOICE-GUIDE.md`: Notes rule 2 and § Apparatus rewritten for the new style
-- [x] `tools/cite_convert.py` passes A and B and citation lint rules; check limitations and remaining claim-level review are recorded in BLD.T8.
+- [x] `tools/local/cite_convert.py` passes A and B and citation lint rules; check limitations and remaining claim-level review are recorded in BLD.T8.
 - [x] Passes A and B applied; the remaining named ambiguous modern citations reviewed or removed. Via-YC and other claim-level checks remain assigned to APP.T5–T6 and chapter `.T4` work.
 - [x] Front-matter *List of abbreviations*; back-matter *Works cited* wired into the build (with S-08). **Wired 2026-11-10 (S-08):** one PDF per volume prints its *Abbreviations* (`\printbiblist{shorthand}`) and *Works cited*; the base text prints "(YC 2.8)"; no `refsection` needed. The explanatory prose was added and checked in all three volume builds on 2026-11-11 (APP.T7).
 
@@ -77,7 +77,7 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 ## Decision
 **2026-10-22, approved by the user:** Chicago author-date in the Notes (proposal items 1–6 as written); epigraph credit `— Marco Polo, Book 2, ch. 12 (Yule–Cordier)`; *Works cited* at the end of each volume. Base-text keys are the sigla themselves (`yc`, `ycadd`).
 
-**Pass A, applied 2026-10-22** (`tools/cite_convert.py --pass A --apply`):
+**Pass A, applied 2026-10-22** (`tools/local/cite_convert.py --pass A --apply`):
 - 30 epigraph credits converted, each book and chapter taken from where the quotation sits in Yule (not from the old credit). 1 Ramusio epigraph set by hand (III-10).
 - 50 Roman locators in the Notes converted: 43 to `[@yc, …]`, 7 used inside sentences to `YC …`.
 - Lint before and after: no file gained or lost an error; the passing count is unchanged.
@@ -99,10 +99,10 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 
 **HOT.1 and pass B, 2026-10-22:**
 - HOT.1: the 15 misquoted Polo epigraphs now quote Yule exactly; six that would duplicate another chapter's epigraph were swapped for other verified lines. No `epigraph_credit`, `roman_locators` or epigraph `quote_verify` errors remain.
-- Pass B (`tools/cite_convert.py --pass B`): 105 mentions → `Name [-@key]`, 2 pure lists → `[@a; @b]`, in 49 Note lines. Converted only modern scholarship (rule `key`, plus per-context Wood/Moule/Allsen/de Rachewiltz/Morgan/Jackson); primary sources (Rubruck, Ibn Baṭṭūṭa, Pegolotti, Juvaini…) are reclassified via YC, since the Notes know them through Yule, not Gibb or Jackson. Lint unchanged (1,012 errors before and after; same files pass).
+- Pass B (`tools/local/cite_convert.py --pass B`): 105 mentions → `Name [-@key]`, 2 pure lists → `[@a; @b]`, in 49 Note lines. Converted only modern scholarship (rule `key`, plus per-context Wood/Moule/Allsen/de Rachewiltz/Morgan/Jackson); primary sources (Rubruck, Ibn Baṭṭūṭa, Pegolotti, Juvaini…) are reclassified via YC, since the Notes know them through Yule, not Gibb or Jackson. Lint unchanged (1,012 errors before and after; same files pass).
 - Left for each chapter's `.T4`: `plans/status/pass-b-worklist.md` — 555 via-YC mentions (each needs its YC chapter), 7 needs-edition, 5 by hand (de Rachewiltz on Mongol administration ×2; Allsen with no topic ×3).
 
-**Locating the 'via YC' mentions, 2026-10-22:** `tools/cite_locate.py` searches Yule's text case-sensitively, first in the Yule chapters that the manuscript chapter covers (from `outline-volumes.md`), then in Yule's Introduction, then elsewhere. Result for the 555 worklist mentions: 453 in range, 36 in the Introduction, 53 elsewhere in Yule, 13 not found. Yule cites most sources under his own spellings (Yuen-shi, Mêng-liang-lu, Yakut, De Sacy), which are now aliases. Five sources need outside research (`plans/research/prompts/CIT-batch-remaining.md`); the three translators (Boyle, Gibb, Thackston) and de Rachewiltz's translation take their modern keys.
+**Locating the 'via YC' mentions, 2026-10-22:** `tools/local/cite_locate.py` searches Yule's text case-sensitively, first in the Yule chapters that the manuscript chapter covers (from `outline-volumes.md`), then in Yule's Introduction, then elsewhere. Result for the 555 worklist mentions: 453 in range, 36 in the Introduction, 53 elsewhere in Yule, 13 not found. Yule cites most sources under his own spellings (Yuen-shi, Mêng-liang-lu, Yakut, De Sacy), which are now aliases. Five sources need outside research (`plans/research/prompts/CIT-batch-remaining.md`); the three translators (Boyle, Gibb, Thackston) and de Rachewiltz's translation take their modern keys.
 
 **Batches A and B intake, 2026-10-22:**
 - Five research items came back with partial answers. Batch A (Mengliang lu, Chuogeng lu): neither Chinese edition is confirmed; the translations named are Moule's and Gernet's English studies, and the free-copy URLs are not confirmed. Batch B (Marāṣid, Tsung tien, Columbus): the research output's references do not support its claims (e.g. one review cited for Rusconi's edition is about another book), so the citations are not used as evidence.
@@ -125,7 +125,7 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 
 **By-products, 2026-10-22:** `registry/enrichment.md` § 1 collects what the citation research turned up beyond its questions (21 items: corrections, details, newer sources, free copies, locator systems). The main one is verified directly: the Palm Hall Palladius matched to Polo's Cane Palace is in **Dadu**, not Shangdu (*Nancun chuogeng lu* juan 21; attested 1311, rebuilt 1324–25 per *Yuan shi* juan 29), so the YC 1.61 identification fails; a Shangdu palm-fibre tower is attested by Sa Dula. Correction to the batch A/B intake: Gernet's 1958 review of Moule's *Quinsai* does exist (CrossRef).
 
-**Pass C, 2026-10-22** (`tools/cite_locate.py --apply-via-yc --write`): 244 Note lines gain one sentence "As cited in Yule: Name, Name [@yc, n.n]; …", grouped by Yule chapter, for every via-YC mention the locator placed in the chapter's own range or in Yule's Introduction. Names only, no per-work keys: one surname can be two people (Baber = the emperor Babur in Vol. I, E. C. Baber in Vol. II; Major's Australia book, not his *India*), so keys are added per Note at each chapter's `.T4`. Excluded after a hand check: "Salt" in II-07 (the word), "Major" in III-01 (Major Sykes), "Relations" everywhere (a French book title). Left on the worklist: the 53 "elsewhere" hits, 13 not found, and the by-hand and needs-edition rows. Lint unchanged (1,012 errors before and after).
+**Pass C, 2026-10-22** (`tools/local/cite_locate.py --apply-via-yc --write`): 244 Note lines gain one sentence "As cited in Yule: Name, Name [@yc, n.n]; …", grouped by Yule chapter, for every via-YC mention the locator placed in the chapter's own range or in Yule's Introduction. Names only, no per-work keys: one surname can be two people (Baber = the emperor Babur in Vol. I, E. C. Baber in Vol. II; Major's Australia book, not his *India*), so keys are added per Note at each chapter's `.T4`. Excluded after a hand check: "Salt" in II-07 (the word), "Major" in III-01 (Major Sykes), "Relations" everywhere (a French book title). Left on the worklist: the 53 "elsewhere" hits, 13 not found, and the by-hand and needs-edition rows. Lint unchanged (1,012 errors before and after).
 
 **Rewording, I-13:** the Cane Palace Note [4] and the aside it anchors no longer use Palladius's Palm Hall as confirmation; Note [4] now gives Sa Dula's palm-fibre tower and marks the Palm Hall match ✗ (Dadu, 1311, rebuilt 1324–25), citing *Nancun chuogeng lu* juan 21, *Mishujian zhi* juan 5 and *Yuan shi* juan 29 (new entries, texts read on Wikisource). The aside is one word shorter than before. No other chapter repeats the invented deathbed clause (E3 checked).
 
@@ -136,7 +136,7 @@ The most-named sources: Wood 110 (both Woods), Larner 29, Vogel 29, Haw 26, Pall
 - **Chinese editions:** *Yuan shi* Zhonghua shuju 1976 and *Yanmen ji* Shanghai guji 1982 have Open Library records; *Mishujian zhi* (Gao Rongsheng, 1992) stays claimed. Added as addenda to the existing entries.
 - **Chen Gaohua: verified** (Silkroad Press, 2015; ISBN in the *JEAL* review). New entries: `chen2015capital`, `steinhardt2015capital`, `gil1987libro`, `shawcross2023materiality`, `polo1484consuetudinibus`.
 
-**Pass B rerun, 2026-11-10** (with the S-12 name map, `tools/cite_convert.py --pass B --apply`):
+**Pass B rerun, 2026-11-10** (with the S-12 name map, `tools/local/cite_convert.py --pass B --apply`):
 - 11 chapters, 17 citations. From S-12: Hsiao (II-01); Schottenhammer + Chen Dasheng (II-14, III-12); Needham (II-05, III-01, III-12). Older map rows that newer Notes had not picked up: *Secret History* (I-12, III-12), *Tsung tien* (I-13), *Ch'ue keng lu* (II-03), *Mengliang lu* ×2 (II-13), Pridham (III-05), *Marāṣid* (III-08), Gibb, Thackston, Boyle (III-12).
 - **Tool fixed after the first apply**, which put keys inside italic titles (`*Secret History [-@…]*`) and cited `columbus1991libro` twice in III-11 Note [6]. Now a key goes after a closing `*` (and `”`), and a key already cited in the Note is not repeated. The bad output was corrected in place: III-11 is back to its original text, and the other five sit outside the italics.
 - **Needham by hand:** "Needham [-@tsien1985paper]" would print "Needham (1985)", but Tsien and Golas wrote vols. 5.1 and 5.13. The script now keys only Needham's own vol. 4.3. II-05 and III-12 name Tsien and Golas for paper money and coal, and II-05 cites vol. 3 (`needham1959mathematics`, added) for astronomy.

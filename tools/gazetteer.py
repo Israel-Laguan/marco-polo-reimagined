@@ -5,7 +5,7 @@ usage: python3 tools/gazetteer.py check              validate gazetteer.csv (sch
        python3 tools/gazetteer.py report [--md]      name-usage diff: non-canonical forms used per chapter
        python3 tools/gazetteer.py tables <1|2|3>     print the front-matter place tables for one volume
 
-Policy (gazetteer-readme.md): `book_name` is the Yule form the chapters use; every other spelling lives in
+Policy (gazetteer-readme.md): `book_name` is the form the chapters use; every other spelling lives in
 `aliases`. In prose the book form is used throughout; a modern or alternate form may appear only as a gloss
 beside the book form (first mention per chapter), never bare.
 """
@@ -17,6 +17,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from paths import MANUSCRIPT as BOOK, RESEARCH
+from rules import RULES
 
 GAZ = RESEARCH / "gazetteer.csv"
 COLUMNS = ("id,book_name,aliases,modern_name,latitude,longitude,volume,sequence,leg,reliability,"
@@ -44,22 +45,16 @@ TABLE_GROUPS = {
 }
 ROMAN_VOLUMES = {"1": "I", "2": "II", "3": "III"}
 
-# Rows whose chapters cannot be told apart by form alone (same book_name, different place).
-SCOPE = {
-    "sinju-1": ("vol-1/",), "sinju-2": ("vol-2/",),
-    "vuju-1": ("vol-2/ch-12",), "vuju-2": ("vol-2/ch-14",),
-    # The similarly named Yellow River and Sea of Azov places have no map rows.
-    "caiju": ("vol-2/ch-12",), "tana": ("vol-3/",),
-}
-# Rows whose book form and modern form are identical in practice: no first-mention gloss required.
-SKIP_GLOSS = {"venice", "genoa", "java", "aden", "acre"}
-# Region rows are labels, not places to gloss.
-SKIP_GLOSS |= {"persia", "cathay", "manzi", "turcomania", "rosia", "greater-hermenia", "lesser-hermenia", "georgiania"}
-# Common terms and names of distinct features that appear in their own right.
-NOT_A_VARIANT = {"Great Desert", "Male", "Lop", "Jurchen", "Calachan"}
+# Which rows apply where, and which forms need no gloss: `names` in editorial/rules.yaml.
+_NAMES = RULES.get("names", {})
+SCOPE = {row: tuple(files) for row, files in _NAMES.get("only_in", {}).items()}
+SKIP_GLOSS = set(_NAMES.get("no_gloss", []))
+NOT_A_VARIANT = set(_NAMES.get("not_variants", []))
 
 
 def load():
+    if not GAZ.exists():
+        return []
     with open(GAZ, encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))
 
@@ -76,17 +71,7 @@ def form_re(form):
     return re.compile(r"(?<![\w’'-])" + re.escape(plain(form)) + r"(?![\w-])")
 
 
-def canonical_rel(rel):
-    rel = rel.removeprefix("proposed-voice/")
-    if rel.endswith("/proposed.md"):
-        rel = rel[:-len("/proposed.md")] + ".md"
-    if rel == "vol-3/colophon-and-closing.md":
-        rel = "vol-3/ch-12-reliability-essay.md"
-    return rel
-
-
 def in_place_scope(row, rel):
-    rel = canonical_rel(rel)
     prefixes = SCOPE.get(row["id"])
     return prefixes is None or rel.startswith(prefixes)
 
@@ -127,13 +112,11 @@ def is_gloss(p, start, forms):
     return any(head.endswith(f) for f in forms)
 
 
-# The report and the lint rule cover the narrative chapters. Front/back matter and the modern-reception
-# chapters (III-10 to III-12) legitimately use modern forms.
-RULE_SKIP = ("vol-3/ch-10", "vol-3/ch-11", "vol-3/ch-12")
+# The report and the lint rule cover the narrative chapters; front and back matter may use modern forms.
+RULE_SKIP = tuple(_NAMES.get("skip_chapters", []))
 
 
 def in_rule_scope(rel):
-    rel = canonical_rel(rel)
     name = rel.split("/")[1]
     return name.startswith("ch-") and not rel.startswith(RULE_SKIP)
 

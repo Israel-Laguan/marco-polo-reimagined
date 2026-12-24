@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gazetteer  # noqa: E402
 
 from paths import ASSETS, MANUSCRIPT as BOOK, MATERIALS, REGISTRY as REG
+from rules import RULES
 PEOPLE = REG / "characters.yaml"
 CARDS = REG / "character-cards.yaml"
 FIELDS = "id book_name aliases also gloss born died dates group role relations book_says verify chapters".split()
@@ -33,20 +34,19 @@ REF_KEYS = ["cue", "source", "use", "seen", "for"]
 REF_USES = {"own sheet", "edit OK", "look only", "not saved", "text"}
 ATTACHABLE = {"own sheet", "edit OK"}
 SPIKES = re.compile(r"S-\d\d")
-# Files where a person's form means something else (I-12's *Argons* are a people of Tenduc, not the Ilkhan).
-SCOPE_OUT = {"arghun": ("vol-1/ch-12",)}
+# Files where a person's form means something else.
+SCOPE_OUT = RULES.get("names", {}).get("people_not_in", {})
 
 _CACHE = {}
 
 
 def in_scope(pid, rel):
-    rel = gazetteer.canonical_rel(rel)
     return not any(rel.startswith(s) for s in SCOPE_OUT.get(pid, ()))
 
 
 def load():
     if "p" not in _CACHE:
-        _CACHE["p"] = yaml.safe_load(PEOPLE.read_text(encoding="utf-8"))["people"]
+        _CACHE["p"] = yaml.safe_load(PEOPLE.read_text(encoding="utf-8"))["people"] if PEOPLE.exists() else []
     return _CACHE["p"]
 
 

@@ -11,7 +11,7 @@
 | CIT-D | Sources for the non-Polo epigraphs | 4 questions | `plans/research/results/CIT-D-raw.md` |
 
 **Intake** (in this repo, following the trust rules in `plans/research/README.md`):
-- CIT-A to CIT-C become entries in `plans/registry/bibliography.bib`, plus the name → key map that `tools/cite_convert.py --pass B` reads. Each ambiguous name (Frances Wood vs John Wood, the two Andersons, "Hall") is then settled Note by Note from its context.
+- CIT-A to CIT-C become entries in `plans/registry/bibliography.bib`, plus the name → key map that `tools/local/cite_convert.py --pass B` reads. Each ambiguous name (Frances Wood vs John Wood, the two Andersons, "Hall") is then settled Note by Note from its context.
 - Most 19th-century names reach us only through Yule's notes. Where a Note relies on Yule's report of a writer we have not read, the citation says so ("John Wood 1841, in YC 1.32 n."). The intake checks which case applies by searching `refs/`.
 - CIT-D feeds HOT.1. The 15 misquoted Polo epigraphs are fixed locally from `refs/` and need no research.
 - **Overlap:** S-12 Task A asks for a subset of CIT-A. If these prompts run first, skip S-12 Task A. S-12 Tasks B–D (editions, translations, core reading) still apply.

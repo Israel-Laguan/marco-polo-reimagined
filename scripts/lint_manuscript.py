@@ -20,12 +20,11 @@ import lint  # noqa: E402
 
 # Inputs that change a chapter's verdict; bump the cache when any of these move.
 CODE_INPUTS = [
-    ROOT / "tools" / "lint.py",
-    ROOT / "tools" / "cite_rules.py",
-    ROOT / "tools" / "gazetteer.py",
-    ROOT / "tools" / "characters.py",
-    ROOT / "tools" / "yule.py",
-    ROOT / "tools" / "ramusio-manifest.json",
+    *sorted((ROOT / "tools").glob("*.py")),
+    *sorted((ROOT / "tools" / "local").glob("*.py")),
+    *sorted((ROOT / "research" / "refs").glob("*.txt")),
+    ROOT / "editorial" / "rules.yaml",
+    ROOT / "manuscript" / "bibliography.bib",
     ROOT / "research" / "gazetteer.csv",
     ROOT / "research" / "registry" / "characters.yaml",
     ROOT / "research" / "registry" / "name-keys.csv",

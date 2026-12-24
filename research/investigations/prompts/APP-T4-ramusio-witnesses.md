@@ -14,7 +14,7 @@
 - **R and Z only:** relabel "Zelada- and Ramusio-only." and name the Zelada Latin in the inline flag (model: III-3, Note 10).
 - **Also in an older witness:** drop the label and flag for the part the older witness carries; say in the Note what that witness has, citing the edition (`VOICE-GUIDE.md` § Apparatus conventions, *Ramusio and later layers*).
 - **Cannot tell:** leave the label; note "exclusivity unchecked" in the Note only if a source suggests otherwise.
-- Never edit `tools/ramusio-manifest.json` to make the lint pass; if a passage is no longer Ramusian, record the decision in the chapter's `.T2` and in `APP.T4`.
+- Never edit `tools/local/ramusio-manifest.json` to make the lint pass; if a passage is no longer Ramusian, record the decision in the chapter's `.T2` and in `APP.T4`.
 
 ---
 

@@ -10,11 +10,17 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/ci"))
 import github_release
+from edition import file_suffixes, load
 
 
 class ReleaseDeliveryTest(unittest.TestCase):
     def test_upload_failure_leaves_a_retryable_draft(self):
         version, sha = "1.0.0-rc.1", "a" * 40
+        manifest = load()
+        prefix = f"{manifest['slug']}-v{version}"
+        names = ["SHA256SUMS", f"{prefix}-latex.zip"] + [
+            f"{prefix}-{volume['id']}{suffix}" for volume in manifest["volumes"] for suffix in file_suffixes(volume)
+        ]
         draft = None
         assets = []
         interrupted = False
@@ -46,16 +52,12 @@ class ReleaseDeliveryTest(unittest.TestCase):
                 assets[:] = [asset for asset in assets if asset.get("id") != 99]
             else:
                 self.assertEqual(args[:4], ("gh", "api", "--method", "PATCH"))
-                self.assertEqual(len(assets), 17)
+                self.assertEqual(len(assets), len(names))
                 draft["draft"] = False
                 publications += 1
 
         with TemporaryDirectory() as tmp:
             directory = Path(tmp)
-            prefix = f"the-book-of-the-million-v{version}"
-            names = ["SHA256SUMS", f"{prefix}-latex.zip"] + [
-                f"{prefix}-vol{i}{suffix}" for i in range(1, 4) for suffix in (".pdf", "-cover.pdf", "-endpapers.pdf", ".txt", ".epub")
-            ]
             for name in names:
                 (directory / name).write_text(name)
             with patch.dict(os.environ, GITHUB_REPOSITORY="owner/book"), \

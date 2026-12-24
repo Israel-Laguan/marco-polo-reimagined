@@ -1,0 +1,137 @@
+# What tools/lint.py enforces in this book: which checks run, word lists and limits. The why is in VOICE-GUIDE.md.
+#
+# A pattern is a Python regular expression. Write it in single quotes, with '' for an apostrophe;
+# start it with (?i) to ignore case. Quoted text is never searched, except for scaffolding.
+
+# Checks by kind of file. front-* and back-* files are "frontback"; the names in `essays` are "essay";
+# every other chapter is "narrative". A check that is not listed does not run.
+essays: [reliability-essay]
+checks:
+  narrative: [verbatim, first_person, archaism, you_must_know, budgets, asides, quotes, quote_verify, recaps, openers,
+              length, sentence, scaffolding, citations, markers, tags, ramusio, names, name_policy, captions, headings,
+              cite_keys, roman_locators, epigraph_credit, unkeyed_scholars]
+  essay: [verbatim, first_person, archaism, you_must_know, quote_verify, length, sentence, scaffolding, citations,
+          markers, tags, names, captions, headings, cite_keys, roman_locators, epigraph_credit, unkeyed_scholars]
+  frontback: [verbatim, first_person, archaism, you_must_know, quote_verify, length, scaffolding, citations, markers,
+              tags, names, captions, headings, cite_keys, roman_locators, epigraph_credit, unkeyed_scholars]
+
+# Never allowed outside quotation marks. Each entry is a check of its own; {} in the message is the match.
+banned:
+  first_person:
+    message: 'Book first person outside quotes: “{}”'
+    patterns:
+      - '\b(I will tell|I tell you|I assure you|I can tell you|I can assure|I have been telling|I am going to)\b'
+      - '\b(I will relate|What more shall I say|I should have told|And why should I|I will quit|Now I will)\b'
+      - '\b(I ought to mention|Let me tell you|we will quit|We could tell you)\b'
+  archaism:
+    message: 'archaism outside quotes: “{}”'
+    patterns:
+      - '(?i)\b(hath|doth|foison|certes|sundry|whilst|thereof|insomuch|wherein|to wit|existeth|natheless)\b'
+      - '(?i)\b(fain|wot|wist|trowed|gat)\b'
+      - '(?i)[’'']tis\b'
+  you_must_know:
+    message: '“You must know” outside quotes'
+    patterns: ['[Yy]ou must know']
+
+# Allowed up to `limit` times in a chapter.
+budgets:
+  - message: '“Anyway” ×{n} (> {limit}) at {lines}'
+    limit: 1
+    patterns: ['\bAnyway\b']
+  - message: 'formula hinges ×{n} (> {limit})'
+    limit: 3
+    patterns:
+      - 'Marco Polo (starts by )?narrat|\bPolo narrates\b|[Aa]ccording to the [Bb]ook|next he mentions'
+      - 'Then (Polo|he) describes|Tradition has it'
+attribution:   # "Polo then says": the limit is for each verb
+  limit: 4
+  subjects: ['Polo', 'Marco', '[Hh]e', 'the [Bb]ook', 'the text', 'Ramusio', 'Yule', 'Rustichello', 'Pipino']
+  verbs: [says, explains, adds, insists, notes, tells, describes, mentions, reports, records, claims, remarks,
+          observes, writes, relates, declares, assures, gives]
+
+asides:        # paragraphs that open with a dash
+  words: 80
+  per_chapter: 4
+  exit: '\b(Anyway|[Ss]o much for|[Bb]ack to|[Tt]o return|[Rr]eturning to|[Ll]et us return|[Ee]nough (of|about)|Now the Book|Now back)\b'
+quotes:        # marked quotations: *“…”*
+  words: 25
+  per_chapter: 8
+  per_paragraph: 2
+recaps:
+  open: '^(The Book has|The book has|So far the Book|Having (told|shown))'
+  close: 'Here the chapter|For the present|has done what|stops short of|the chapter has|This chapter has'
+length:        # words, [least, most] (S-07)
+  narrative: [1800, 3200]
+  essay: [2500, 3500]
+  frontback: [0, 1200]
+sentence_words: 25   # average; a warning
+
+# Working notes that must not reach the reader; searched in the whole file, Notes included.
+scaffolding:
+  - '\bSoft\b[^.:\n]{0,40}:'
+  - '/workspace'
+  - '(?i)\bdrafter\b'
+  - '(^|[.;:]\s+)Narrate\b'
+  - '(?i)\b(the|campaign) outline\b|\boutline([’''-]s|-volumes|-summary|\s+[IV]+-\d+|\s+beats?|\s+end matter)'
+  - 'SERIES-STATUS'
+  - '(?i)placeholder'
+  - '(?i)dispute hook'
+  - '(?i)first-draft'
+  - '(?i)asides? (has|have) to be honest'
+  - '(?i)honesty restores'
+  - '(?i)project gazetteer'
+  - '(?i)\bsoft ID\b'
+  - '(?i)\bopen questions? \d'
+  - '\b(likely_visited|reported_only)\b'
+  - '[Gg]azetteer:?[^.;\n]{0,40}\*(visited|likely visited|uncertain|reported only)\*'
+
+notes:
+  stub_words: 6            # a shorter Note gets a warning
+  retired_markers: '★☆'    # S-03: the markers are ✓ ~ ✗ ◇ ?
+  retired_label:
+    pattern: '\bDispute( hook| stance)?:'
+    message: 'uses a retired “Dispute:” label (use ? and say what is contested)'
+tags:                      # S-03: one tag line in each chapter of these folders, none elsewhere
+  allowed: [V, R, M, reception]
+  folders: [vol-2/, vol-3/]
+  where: Vols. II-III chapters only
+epigraph_credit:           # S-24
+  forms:
+    - '^Marco Polo, (Book [1-4], chs?\. \d+(–\d+)?|Prologue, (chs?\. \d+(–\d+)?|preamble)) \([^)]*\)$'
+    - '\((?:c\. )?\d{4}\)|\*\((adapted|tradition)\)\*\s*$'
+  message: >-
+    epigraph credit not in S-24 form (“Marco Polo, Book 2, ch. 12 (Yule–Cordier)”,
+    a dated non-Polo source, or *(adapted)* / *(tradition)*)
+
+# The text this book retells, in research/refs/. Used by verbatim and quote_verify.
+base_text:
+  name: Yule
+  files: [yule-vol1.txt, yule-vol2.txt]
+  ngram: 7                 # words in a row that count as copied
+  verbatim_pct: 15
+
+# Names. The forms are in research/gazetteer.csv, research/registry/characters.yaml and name-keys.csv.
+names:
+  # Not misspellings of a place. Caidu is a person in characters.yaml, not a variant of the place Caindu.
+  not_places: [Book, Books, Notes, Note, Polo, Marco, Kaan, Khan, Great, Ramusio, Yule, Caidu, Mongolica]
+  # Common terms and names of distinct features that appear in their own right.
+  not_variants: [Great Desert, Male, Lop, Jurchen, Calachan]
+  # Book form and modern form are identical in practice, or the row is a region and not a place to gloss.
+  no_gloss: [venice, genoa, java, aden, acre,
+             persia, cathay, manzi, turcomania, rosia, greater-hermenia, lesser-hermenia, georgiania]
+  # The modern-reception chapters legitimately use modern forms.
+  skip_chapters: [vol-3/ch-10, vol-3/ch-11, vol-3/ch-12]
+  # Rows that count only in these chapters: same book_name, different place.
+  # The Yellow River Caiju and the Sea of Azov Tana have no map rows.
+  only_in:
+    sinju-1: [vol-1/]
+    sinju-2: [vol-2/]
+    vuju-1: [vol-2/ch-12]
+    vuju-2: [vol-2/ch-14]
+    caiju: [vol-2/ch-12]
+    tana: [vol-3/]
+  # Files where a person's form means something else: I-12's *Argons* are a people of Tenduc, not the Ilkhan.
+  people_not_in:
+    arghun: [vol-1/ch-12]
+  # Scholars' surnames that are also common words.
+  ambiguous_scholars: [Hall]

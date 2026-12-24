@@ -51,7 +51,7 @@ S-09 ✓ (pipeline, 2026-11-10) · S-06 ✓ (dates, closed 2026-11-03) · S-10 �
 S-09 closed 2026-11-10. Visual system: `multimedia-plan.md` § Visual system (values in `materials/figures/style.yaml`).
 - **Timelines:** `materials/figures/data/B#.yaml` (format in `tools/media/timeline.py`'s header; copy `B5.yaml`) → `python3 tools/media/timeline.py B#`.
 - **Schematics ("schematic build", done 2026-11-19):** a body in `materials/figures/diagrams/C#-name.tex` (header comment names sources) → `python3 tools/media/diagram.py C#` (shares `timeline.tex`'s preamble via `timeline.standalone`; prints the size and flags anything over 4.5 × 5.4 in). Sources beyond the Book: facts.md § Schematic data.
-- **Charts (done 2026-11-19):** `tools/media/.venv/bin/python tools/media/charts.py C#` (matplotlib, `style.yaml`, `--test`; data inline with a source per row; sources in facts.md § Schematic data). Output in `media/diagrams/`.
+- **Charts (done 2026-11-19):** `tools/media/.venv/bin/python tools/local/charts.py C#` (matplotlib, `style.yaml`, `--test`; data inline with a source per row; sources in facts.md § Schematic data). Output in `media/diagrams/`.
 - **Done when** (every task): the `.pdf` + `.svg` are in `media/timelines/` or `media/diagrams/` at 4.5 in wide and no taller than 5.4 in, every date carries its `facts.md` row id, and the chapter links the `.svg`.
 
 ### DIA.B1 — Polo family, 1254–1324
