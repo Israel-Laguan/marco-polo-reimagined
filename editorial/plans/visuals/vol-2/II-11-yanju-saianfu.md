@@ -22,7 +22,7 @@
 ### `II-11a` — Latin tombstone of Caterina Vilioni (1342), Yangzhou (Yanju) (`ARTIFACT`)
 - **Anchor:** *"Later fourteenth-century Latin gravestones uncovered in the city prove that other Italian merchants lived, traded, and died along these canals"*
 - **Target:** `manuscript/assets/public-domain/II-11a-latin-tombstone-of-caterina.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the 1342 Gothic-script Latin stele (Yangzhou Museum). **Caution:** Proves an Italian community a generation later, NOT Marco’s claimed governorship (Notes 10–15).
+- **Sourcing / Style & Caution:** Wikimedia CC BY-SA photo of the 1342 Gothic-script Latin stele in Yangzhou Museum, cropped above the museum label. It replaced a scan from a modern book on 2026-12-24. **Caution:** Proves an Italian community a generation later, NOT Marco’s claimed governorship (Notes 10–15).
 
 ### `II-11b` — City walls and Han River waterfront of Xiangyang (Saianfu) (`PHOTO`)
 - **Anchor:** *"Saianfu (Xiangyang) and its twin river fortress of Fancheng across the Han"*
