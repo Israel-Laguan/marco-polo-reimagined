@@ -37,7 +37,7 @@
 ### `III-2d` — Côn Đảo (Pulo Condore) twin islands (`PHOTO`)
 - **Anchor:** *"cleanly past Sondur and Condur (Pulo Condore), twin green islands rising crisp above the delta shoals"*
 - **Target:** `manuscript/assets/field-guide/III-2d-c-n-o-pulo.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC coastal view of Côn Đảo archipelago off southern Vietnam—the classic monsoon seamark (n. 22).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows Đất Dốc beach on Côn Sơn, the largest of the Côn Đảo islands off southern Vietnam—the classic monsoon seamark (n. 22; replaced 2026-12-24).
 
 ### `III-2e` — Indian Ocean money cowries (*Monetaria moneta*) (`PHOTO`)
 - **Anchor:** *"small glossy cowry shells—the 'porcelain' coinage… circulate briskly in the markets here"*

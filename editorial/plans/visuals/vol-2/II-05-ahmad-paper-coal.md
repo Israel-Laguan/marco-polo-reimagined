@@ -37,7 +37,7 @@
 ### `II-5d` — Yuan printed almanac (*Tacuin*) or Guo Shoujing astronomical instrument (`ARTIFACT`)
 - **Anchor:** *"a single Venetian groat buys a little printed Tacuin weather-almanac"*
 - **Target:** `manuscript/assets/public-domain/II-5d-yuan-printed-almanac-tacuin.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a Yuan Khara-Khoto/Dunhuang printed calendar fragment or Song–Yuan armillary sphere (flag if Ming copy). **Caution:** *Tacuin* passage and 5,000 astrologers are Ramusio-only (Note 35).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the 1276 Gaocheng observatory, not a printed almanac, and the caption says so (replaced 2026-12-24; the earlier photo showed a modern bust of Guo Shoujing). **Caution:** *Tacuin* passage and 5,000 astrologers are Ramusio-only (Note 35).
 
 ### `II-5e` — Midnight assassination of Ahmad Fanakati (*Achmath*) in Dadu (`GEN`)
 - **Anchor:** *"Inside the great hall, lamps blaze round a figure seated high on the dais... Chenchu swings a sword"*

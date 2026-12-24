@@ -60,7 +60,7 @@ Hold that frozen moment inside the summer hall before the court clerks rustle ba
 
 After that, the pace shifts from caravan survival to court schooling. Young Marco learned the manners of the Mongol court, picked up its spoken tongues, and—by the Book’s proud boast—mastered four distinct scripts [19]. Which four alphabets he actually read or wrote is never named, and in a chancellery where imperial decrees and stone gates spoke in ’Phags-pa Mongol, Uighur, Arabic, Persian, Chinese, and Tibetan, there is a vast gulf between conversing at table, recognizing an edict’s seal, and keeping a bilingual clerk at your elbow [20].
 
-![The six-script inscription of 1345 at Juyongguan, the Cloud Platform near Beijing. It is later than Marco’s years at court, so it serves only as a comparison; the Prologue never names which languages and scripts Marco claimed to know.](../assets/public-domain/I-3d-six-script-yuan-imperial.jpg){#fig-i-3d width=65%}
+![The six-script inscription of the 1340s on the east wall of the Cloud Platform at Juyongguan, near Beijing. It is later than Marco’s years at court, so it serves only as a comparison; the Prologue never names which languages and scripts Marco claimed to know.](../assets/public-domain/I-3d-six-script-yuan-imperial.jpg){#fig-i-3d width=65%}
 
 Soon the emperor tested his new retainer on a six-month ride to a distant province—Carajan (Yunnan), in the wild south-west [21]. Six months out and six months back gave a sharp-eyed twenty-something plenty of time to discover what separates an unforgettable envoy from a dull one.
 

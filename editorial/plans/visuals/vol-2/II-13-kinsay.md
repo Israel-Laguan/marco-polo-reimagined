@@ -37,7 +37,7 @@
 ### `II-13d` — Dried black peppercorns (*Piper nigrum*) — Kinsay’s daily 43-load spice trade (`PHOTO`)
 - **Anchor:** *"Kinsay alone absorbs forty-three loads of black pepper every single day"*
 - **Target:** `manuscript/assets/field-guide/II-13d-dried-black-peppercorns-piper.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of dried black peppercorns in trade sacks/scales (distinct from `III-6d`'s living vines). **Caution:** Ramusio-only; ~10,000 lb/day likely reflects regional redistribution (Note 33).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows dried black peppercorns (replaced 2026-12-24, so that it no longer repeats `III-6d`). **Caution:** Ramusio-only; ~10,000 lb/day likely reflects regional redistribution (Note 33).
 
 ### `II-13e` — Hemp-clad mourners burning paper horses, armour, and spirit money (`GEN`)
 - **Anchor:** *"mourners dressed in coarse hemp follow the bier with music. They cast cut-out paper horses, armour, gold coins, and silk robes into the funeral fire"*

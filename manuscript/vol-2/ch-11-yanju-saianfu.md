@@ -10,7 +10,7 @@
 
 Step ashore at Coiganju (Huai’an) and watch how one canal junction feeds an entire province [1]. Heavy river barges slide into its timber basins packed with northern wheat, pine logs, dried beans, and country produce. Fat hemp sacks of boiled salt file back out along radiating channels to provision forty dependent towns [2]. For any merchant keeping accounts, this quay shows at a glance what enters Manzi (southern China) and what fills the Great Kaan’s tax chest. Leave those shouting porters behind and climb onto a narrow stone-paved causeway rising high above endless water [3]. Wide flood basins, wind-stirred reed beds, and mirror-still lakes stretch clean to the skyline on both sides. Along this elevated stone spine runs the only dry-shod highway into the province, carrying every rider, porter, and pack beast above the marshes.
 
-![The raised stone embankment of the Grand Canal at Gaoyou, Jiangsu, beside the lake the Book calls Cayu. The photograph is modern.](../assets/field-guide/II-11c-elevated-grand-canal-stone.jpg){#fig-ii-11c width=65%}
+![The old stone embankment of the Grand Canal at the Pingjin Weir site, Gaoyou, Jiangsu, beside the lake the Book calls Cayu. The surviving stonework is later than Polo, and the photograph is modern.](../assets/field-guide/II-11c-elevated-grand-canal-stone.jpg){#fig-ii-11c width=65%}
 
 See [the map of the canal spine, II-10](ch-10-manzi-sung.md#map-of-the-canal-spine).
 

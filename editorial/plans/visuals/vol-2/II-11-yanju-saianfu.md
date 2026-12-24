@@ -32,7 +32,7 @@
 ### `II-11c` — Elevated Grand Canal stone embankment beside Lake Gaoyou (Cayu) (`PHOTO`)
 - **Anchor:** *"narrow stone-paved causeway rising high above endless water... green paddies lie sunken far below"*
 - **Target:** `manuscript/assets/field-guide/II-11c-elevated-grand-canal-stone.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the Grand Canal embankment at Gaoyou/Baoying, Jiangsu (Note 3).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the old stone embankment at the Pingjin Weir site, Gaoyou, Jiangsu (Note 3; replaced 2026-12-24). **Caution:** The surviving stonework is later than Polo.
 
 ### `II-11d` — The 1049 Northern Song Iron Pagoda (*Tieta*) of Kaifeng (Nanghin) (`PHOTO`)
 - **Anchor:** *"First comes Nanghin (Kaifeng)... its name preserves the historic Jin 'Southern Capital'"*

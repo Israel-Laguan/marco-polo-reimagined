@@ -50,7 +50,7 @@ Now walk round behind the main market squares. Ten colossal markets—each half 
 
 Pepper carries a ledger all its own. On the quay, a customs officer swears to Marco that Kinsay alone absorbs forty-three loads of black pepper every single day, each load weighing two hundred and twenty-three pounds [33]. Do the quick kitchen arithmetic in your head for a second: nearly ten thousand pounds of black spice emptying onto city docks between sunrise and supper. A sharp harbour clerk certainly knows how to count spice sacks. Yet a merchant who ships wholesale knows the real question to ask next: how many of those sacks stayed in Kinsay’s cooking pots, and how many rode right back out on canal barges?
 
-![Dried black peppercorns (*Piper nigrum*) in trade sacks. The Book’s forty-three loads a day is Ramusio-only and likely reflects regional redistribution.](../assets/field-guide/II-13d-dried-black-peppercorns-piper.jpg){#fig-ii-13d width=65%}
+![Dried black peppercorns (*Piper nigrum*). The Book’s forty-three loads a day is Ramusio-only and likely reflects regional redistribution.](../assets/field-guide/II-13d-dried-black-peppercorns-piper.jpg){#fig-ii-13d width=65%}
 
 Once market shutters close, wealth heads out onto the West Lake. Pleasure barges decked in timber carry furnished cabins seating tables and chairs for twenty guests. Crews pole them smoothly from the flat roof overhead while diners slide open painted windows to watch lakeside gardens and monasteries drift past [34]. On shore, six-seat curtained carriages roll down broad avenues to lakeside pavilions until dusk [35]. Anyone with silver to spare sees the City of Heaven from almost every angle except that of the sweating boatman poling overhead.
 

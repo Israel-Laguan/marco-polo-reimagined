@@ -31,7 +31,7 @@
 ### `II-9c` — Tree-bark cloth (bast / paper-mulberry summer fabric) of Fungul (`ARTIFACT`)
 - **Anchor:** *"At Fungul... locals weave cool, crisp summer garments out of tree bark"*
 - **Target:** `manuscript/assets/public-domain/II-9c-tree-bark-cloth-bast.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia/museum photo of southwestern bast/bark summer cloth. **Caution:** Fungul’s site is disputed (Notes 17–18).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows later Yi waistcoats of hemp and fireweed fibre, not tree-bark cloth, and the caption says so (replaced 2026-12-24). **Caution:** Fungul’s site is disputed (Notes 17–18).
 
 ### `II-9d` — Full-body dragon, lion, and bird tattooing in Caugigu (`GEN`)
 - **Anchor:** *"Nearly the whole population wears lions, dragons, and birds pricked permanently into face, neck, chest, arms"*

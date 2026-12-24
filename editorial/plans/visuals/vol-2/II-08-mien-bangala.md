@@ -37,7 +37,7 @@
 ### `II-8d` — Galingale (*Alpinia galanga*) and Himalayan spikenard of Bangala (`PHOTO`)
 - **Anchor:** *"Cotton drives a trade all its own, flanked by ginger, galingale, spikenard, and cane sugar"*
 - **Target:** `manuscript/assets/field-guide/II-8d-galingale-alpinia-galanga-and.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC botanical photo of galangal rhizomes or spikenard. **Caution:** Yule doubted Polo ever visited Bengal (Note 27).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows galangal rhizomes (replaced 2026-12-24); it does not show spikenard. **Caution:** Yule doubted Polo ever visited Bengal (Note 27).
 
 ### `II-8e` — Capturing stampeded war elephants with Mien mahouts (`GEN`)
 - **Anchor:** *"Mongol troopers fell heavy trees to block the forest paths, yet they still need the king’s captured elephant-drivers to... calm them"*
