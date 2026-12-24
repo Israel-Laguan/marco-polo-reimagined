@@ -170,6 +170,9 @@ local function Inlines(ils)
       if pre ~= '' then out:insert(pandoc.Str(pre))
       elseif #out > 0 and out[#out].t == 'Space' then out:remove() end
       out:insert(rawi(linked and ('\\notemark{%d}{%s}'):format(chap, n) or '\\textsuperscript{' .. n .. '}'))
+      if post:sub(1, 3) == '—' then -- TeX finds no line break in "[29]—leading"
+        out:insert(rawi('---\\allowbreak{}')); post = post:sub(4)
+      end
       if post ~= '' then out:insert(pandoc.Str(post)) end
     elseif not linked and el.t == 'Str' and MARKS[el.text] then
       out:insert(rawi('\\mk{' .. MARKS[el.text] .. '}')) -- the box explains the markers: same glyphs as the Notes
@@ -183,6 +186,16 @@ end
 -- 3. Block structure: chapter heads, tag line, epigraph, asides, box, scene breaks, Notes.
 local function Pandoc(doc)
   local out, blocks = pandoc.List(), doc.blocks
+  -- The copyright page prints on the back of the title page (book.latex).
+  for i, b in ipairs(blocks) do
+    if b.t == 'Header' and b.identifier == 'copyright' then
+      blocks:remove(i)
+      local page = pandoc.List()
+      while blocks[i] and blocks[i].t ~= 'Header' do page:insert(blocks:remove(i)) end
+      doc.meta.copyright = pandoc.MetaBlocks(page)
+      break
+    end
+  end
   local put = function(x) out:insert(x:walk({ Inlines = Inlines })) end
   local in_notes, first_rule, front_maps = false, false, false
   local function close_notes()
@@ -269,6 +282,10 @@ local function Pandoc(doc)
         for _, x in ipairs(panel.content) do put(x) end
       end
       put(raw('\\end{minipage}\\end{paralleltext}'))
+    elseif b.t == 'Div' and b.classes:includes('imagecredits') then
+      put(raw('\\begin{imagecredits}'))
+      for _, x in ipairs(b.content) do put(x) end
+      put(raw('\\end{imagecredits}'))
     elseif b.t == 'Div' and b.classes:includes('howto') then
       put(raw('\\begin{howto}')); linked = false
       for _, x in ipairs(b.content) do put(x) end

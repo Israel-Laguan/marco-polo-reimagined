@@ -32,7 +32,7 @@
 ### `III-3c` — Traditional palm-toddy tapping (`PHOTO`)
 - **Anchor:** *"a tapper slices a green bough and hangs an earthen jar beneath the wound"*
 - **Target:** `manuscript/assets/field-guide/III-3c-traditional-palm-toddy-tapping.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of Southeast Asian palm-sap tapping. **Caution:** Medical praise against dropsy/consumption/spleen is Ramusio-only (n. 18).
+- **Sourcing / Style & Caution:** The placed image is an early-19th-c. Indian painting of a sugar palm (*Borassus flabellifer*), not a tapper at work, and the caption says so (corrected 2026-12-24). **Caution:** Medical praise against dropsy/consumption/spleen is Ramusio-only (n. 18).
 
 ### `III-3d` — Asian sappanwood (*Biancaea sappan*, "brazilwood") (`PHOTO`)
 - **Anchor:** *"orderly fields of red brazilwood (Asian sappanwood)… packed a pouch of that red dyewood seed home to Venice"*
@@ -42,7 +42,7 @@
 ### `III-3e` — Sago palm trunk splitting & starch washing (*Metroxylon sagu*) (`PHOTO`)
 - **Anchor:** *"split the tall trunks down the centre, and scoop out massive cores stuffed with fibrous white pith… crisp flat loaves"*
 - **Target:** `manuscript/assets/field-guide/III-3e-sago-palm-trunk-splitting.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of sago pith extraction/washing in Indonesia (first-person plural camp experience in F, nn. 30–31).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows sago palm fruit, not pith washing, and the caption says so (corrected 2026-12-24; first-person plural camp experience in F, nn. 30–31).
 
 ## Completion Checklist
 

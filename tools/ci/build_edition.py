@@ -63,6 +63,14 @@ def check_latex(name):
                for line in (OUTPUT / f"{name}.chktex.log").read_text().splitlines())
 
 
+def check_fonts(pdf):
+    rows = command("pdffonts", pdf, text=True, stdout=subprocess.PIPE).stdout.splitlines()[2:]
+    # columns end: emb sub uni object-number generation
+    loose = [row.split()[0] for row in rows if row.split()[-5] != "yes"]
+    if not rows or loose:
+        raise ValueError(f"{pdf}: fonts not embedded: {', '.join(loose) or 'no fonts found'}")
+
+
 def build_epub(name, check):
     command(BUILD, "epub", name)
     epub = OUTPUT / f"{name}.epub"
@@ -76,13 +84,18 @@ def build_epub(name, check):
 def build_volume(name, grammar):
     command(BUILD, name, env={**os.environ, "BOOK_STRICT": "1"})
     command(BUILD, "txt", name)
+    command(BUILD, "cover", name)
     pdf = OUTPUT / f"{name}.pdf"
+    cover = OUTPUT / f"{name}-cover.pdf"
+    check_fonts(pdf)
+    check_fonts(cover)
     text = OUTPUT / f"{name}.txt"
     result = fingerprint(pdf)
     page_info = command("pdfinfo", pdf, text=True, stdout=subprocess.PIPE).stdout
     if "432 x 648 pts" not in page_info:
         raise ValueError(f"{pdf}: expected 6 × 9 inch trim")
     result["txt_sha256"] = sha256(text)
+    result["cover_visual_sha256"] = fingerprint(cover)["visual_sha256"]
     result["epub_sha256"] = build_epub(name, check=grammar)
     result["layout_warnings"] = sum(
         "Overfull " in line for line in (OUTPUT / f"{name}.log").read_text(errors="replace").splitlines()
@@ -107,7 +120,8 @@ def recorded_assets(name):
                 yield path
 
 
-def pack_latex(destination, names):
+def pack_latex(destination, volumes):
+    names = [f"{name}{part}" for name in volumes for part in ("", "-cover")]
     files = {
         str(path.relative_to(ROOT)): path
         for path in {BIBLIOGRAPHY, ASSETS / "ATTRIBUTIONS.md", ROOT / "LICENSE"}
@@ -124,9 +138,10 @@ def pack_latex(destination, names):
         archive.writestr(
             readme,
             "Build from this directory with latexmk -lualatex -halt-on-error vol1.tex.\n"
-            "Repeat for vol2.tex and vol3.tex. The build uses LuaLaTeX, latexmk, Biber,\n"
+            "Repeat for vol2.tex and vol3.tex, and for the covers (vol1-cover.tex). The build uses LuaLaTeX, latexmk, Biber,\n"
             "biblatex-chicago, Noto Serif, Noto Serif CJK SC and DejaVu Sans.\n"
-            "Image credits are in manuscript/assets/ATTRIBUTIONS.md.\n",
+            "The text of the book is licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).\n"
+            "Image credits are in manuscript/assets/ATTRIBUTIONS.md. LICENSE covers the code.\n",
         )
 
 
@@ -155,8 +170,8 @@ def release_files(version, volumes):
     directory.mkdir(exist_ok=True)
     prefix = f"the-book-of-the-million-v{version}"
     for name in volumes:
-        for suffix in ("pdf", "txt", "epub"):
-            shutil.copyfile(OUTPUT / f"{name}.{suffix}", directory / f"{prefix}-{name}.{suffix}")
+        for suffix in (".pdf", "-cover.pdf", ".txt", ".epub"):
+            shutil.copyfile(OUTPUT / f"{name}{suffix}", directory / f"{prefix}-{name}{suffix}")
     pack_latex(directory / f"{prefix}-latex.zip", volumes)
     assets = sorted(p for p in directory.iterdir() if p.name != "SHA256SUMS")
     (directory / "SHA256SUMS").write_text("".join(f"{sha256(p)}  {p.name}\n" for p in assets))
@@ -205,7 +220,7 @@ def main():
                     proof["volumes"] = data["volumes"]
                     break
     for name, result in results.items():
-        metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256")
+        metrics = ("pages", "visual_sha256", "text_sha256", "txt_sha256", "cover_visual_sha256")
         if any(result[key] != proof["volumes"][name][key] for key in metrics):
             raise SystemExit(f"{name}: release build differs from the approved proof")
     if version != proof["version"]:

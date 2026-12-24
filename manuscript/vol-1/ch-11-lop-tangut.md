@@ -2,8 +2,6 @@
 ## Charchan, Lop, Tangut, Camul: Desert Voices and the Edge of Cathay
 
 > *“Even in the day-time one hears those spirits talking. And sometimes you shall hear the sound of a variety of musical instruments, and still more commonly the sound of drums.”*
-
-![The Singing Sand Dunes of Mingsha Shan near Dunhuang. The booming sound of shifting sand is the natural phenomenon behind the spirit drums of the Lop desert.](../assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg){#fig-i-11a width=65%}
 > — Marco Polo, Book 1, ch. 39 (Yule–Cordier)
 
 ---
@@ -18,6 +16,8 @@ Five days across sand bring the caravan to Lop (Charklik), where sweet water flo
 
 Picture it at night. A rider lags behind the caravan to tighten a girth and suddenly hears someone call him by his own name. It is the exact sound he has been straining to hear. Ahead of his comrades, a straggler might halt and wait; behind them in the pitch dark, every instinct tells him to spur toward the voice. By the time he realises there is no lantern ahead, he has wandered too far from the column to find his way back. Spirits haunt these dunes, the Book warns—filling even broad daylight with *"the sound of a variety of musical instruments, and still more commonly the sound of drums"* [5]. One vivid telling even has a lost rider hear an entire ghostly cavalcade thunder past, follow it till dawn, and wake alone in the sand [6]. Centuries earlier, Buddhist pilgrims crossing these same dunes also dreaded phantom voices and goblins in the dark [7]. When a man loses his bearings on shifting sand, desert folklore fastens straight onto whatever he strains hardest to hear.
 
+![Singing sand dunes near Mesaieed, Qatar. Sliding sand can hum or boom, which offers one natural explanation for the drums travellers heard in the Desert of Lop.](../assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg){#fig-i-11a width=65%}
+
 ![A straggler hears spirit voices in the Lop desert. The ghostly cavalcade follows Ramusio’s version of the tale. The traveller and landscape are imagined. *(Modern illustration in the manner of Dunhuang wall painting. Not a historical artifact. This edition.)*](../assets/plates/I-11-lop-spirits.png){#fig-i-11-lop-spirits}
 
 Experienced guides carry practical insurance before stepping onto the dunes: hang brass bells on every pack-animal’s neck, keep tight formation, and plant a wooden marker at each night’s camp pointing the morning’s course [8]. A bell answers a rider’s ear; a signpost answers his eye. Both are worth remembering in a chapter that opens with a man led astray by his own name. When wind rises over the dunes, a brass bell and a wooden stake are worth all the courage in the caravan.
@@ -26,7 +26,7 @@ Experienced guides carry practical insurance before stepping onto the dunes: han
 
 Out of the dunes, the road reaches Sachiu (Dunhuang) in Tangut, where Buddhists, Nestorian Christians, and Muslims share the oasis [9]. Close by stand the painted caves of Mogao, preserving centuries of Buddhist devotion, though the Book leaves no record of Marco stepping inside a single shrine [10]. After thirty days of sand, the sight of irrigated fields and monastery roofs tells a rider he has crossed into another world.
 
-![The cliff face of the Mogao Caves near Dunhuang. The Book mentions Buddhist houses at Sachiu but does not record a personal visit to Mogao.](../assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg){#fig-i-11b width=65%}
+![Musicians in a wall painting of the mid-Tang period, in Cave 159 of the Mogao Caves near Dunhuang. The Book mentions Buddhist houses at Sachiu but does not record a personal visit to Mogao.](../assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg){#fig-i-11b width=65%}
 
 When a family here seeks a blessing for its children, it brings a fattened sheep to the temple feast. Cooked and laid before the image while prayers go up, the meat is carried home to be shared among kinsfolk [11]—while the priests receive the head, feet, entrails, skin, and a generous share of the meat [12]. Someone has fed that lamb for months; the children watch it pass from the family pen to the altar and back to the supper table.
 

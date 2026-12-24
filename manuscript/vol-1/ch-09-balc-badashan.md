@@ -38,7 +38,7 @@ Pause beside that mine mouth for a moment, because it is one of the sharpest eco
 
 A second mountain yields veins of blue like ore—the finest lapis lazuli in the world [17]. A painter grinding ultramarine in a European workshop rarely pictures the pickaxe work in these freezing cliffs, where miners chip blue stone by lamplight beside silver veins and carry it down narrow tracks while winter cold waits on the pass. Think of the blue robes of the Virgin in an Italian fresco: the pigment that lit up a church wall in Padua or Florence began in a freezing Badashan gallery half a world away.
 
-![Raw Badakhshan lapis lazuli with flecks of pyrite, beside ground ultramarine pigment. The Book’s “azure” is the pigment ground from this stone.](../assets/public-domain/I-9c-raw-sar-e-sang.jpg){#fig-i-9c width=65%}
+![Raw lapis lazuli from Sar-e-Sang in Badakhshan, with pale calcite and brassy flecks of pyrite. The Book’s “azure” is the pigment ground from this stone.](../assets/public-domain/I-9c-raw-sar-e-sang.jpg){#fig-i-9c width=65%}
 
 Unshod horses gallop across these rocky tracks without splitting a hoof, tearing downhill at a pace no lowland charger could survive [18]. Local lore tells of a royal breed marked on the forehead and descended from Bucephalus. When the king coveted the stud and killed their owner for refusing to sell, the widow destroyed every horse in the stable [19]. The finest bloodline in the kingdom became priceless the moment nobody was left to breed or sell it—a grim reminder that even a king’s greed cannot command what a defiant household chooses to erase.
 

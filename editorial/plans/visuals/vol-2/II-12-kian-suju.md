@@ -32,12 +32,12 @@
 ### `II-12c` — High-arched granite canal bridge in Suzhou (Suju) (`PHOTO`)
 - **Anchor:** *"white granite arches lofty enough for a sea galley... grey sandstone steps hollowed smooth"*
 - **Target:** `manuscript/assets/field-guide/II-12c-high-arched-granite-canal.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a stepped high-arched stone bridge in Suzhou. **Caution:** Surviving spans are mostly Ming/Qing rebuildings in Song–Yuan style (Notes 29–30).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the long, low Precious Belt Bridge south of Suzhou, not a high-arched stepped bridge, and the caption says so (corrected 2026-12-24). **Caution:** Surviving spans are mostly Ming/Qing rebuildings in Song–Yuan style (Notes 29–30).
 
 ### `II-12d` — Fresh green ginger (*Zingiber officinale*) rhizomes of Jiangnan (`PHOTO`)
 - **Anchor:** *"true medicinal rhubarb and fresh green ginger flourish across neighbouring hills"*
 - **Target:** `manuscript/assets/field-guide/II-12d-fresh-green-ginger-zingiber.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC botanical photo of fresh ginger rhizomes (distinct from `I-11d`'s rhubarb). **Caution:** Note 31 flags medicinal rhubarb did not grow near Suzhou—likely confusing Suzhou with Gansu Sukchur.
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the leafy shoots, not the rhizomes, and the caption says so (corrected 2026-12-24). **Caution:** Note 31 flags medicinal rhubarb did not grow near Suzhou—likely confusing Suzhou with Gansu Sukchur.
 
 ### `II-12e` — Silk folders packing oiled-paper bolts onto mule pack-frames at Changan (Jiaxing) (`GEN`)
 - **Anchor:** *"Silk folders lay shimmering cloth inside oiled paper against damp autumn fog and strap fresh bales onto narrow wooden pack-frames"*

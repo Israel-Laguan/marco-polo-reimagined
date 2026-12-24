@@ -26,7 +26,7 @@ At the first inhabited stretch beyond the forest, a traveller’s ring buys a cu
 
 For wares a merchant can weigh on a balance, turn to Tebet’s musk. Trained dogs hunt the small deer the Book names *Gudderi*. At market, salt serves where the Kaan’s paper notes pass elsewhere [6]. Polo credits Tebet with eight kingdoms, rivers yielding gold dust, fine woollens, and cinnamon. Coral fetches a handsome price from buyers who hang it around women’s necks and sacred images [7]. A merchant riding west from the plains who packed coral beads in his saddlebag finds eager buyers long before he sees another silver mint. Even a handful of red Mediterranean coral buys mountain provisions faster than coin.
 
-![A Tibetan necklace of red coral and turquoise. The ornament is a later museum piece, not a thirteenth-century object, and shows coral worn at the neck as the Book describes.](../assets/public-domain/II-7c-traditional-tibetan-red-coral.jpg){#fig-ii-7c width=65%}
+![Ani Chokyi, a Tibetan-Sikkimese businesswoman of Darjeeling, on a hand-coloured postcard titled “Tibetan Lady”, from a studio photograph of the 1890s. Her jewellery is far later than Polo, but it shows coral worn at the neck as the Book describes.](../assets/public-domain/II-7c-traditional-tibetan-red-coral.jpg){#fig-ii-7c width=65%}
 
 Mastiffs the size of donkeys prowl through the tale, bold enough to hunt a fierce wild ox called *Beyamini* alongside mountain sakers and lanner falcons [8]. Astrologers and enchanters work feats Polo refuses to describe on the grounds that no good can come of telling them. At the same time, he asserts that Tebet and every province ahead obey the Great Kaan [9]. A distant court that claims authority over hills like these needs something valuable inside them to justify sending tax collectors up the pass.
 
@@ -44,7 +44,7 @@ At table, Caindu serves lake fish alongside wine brewed from wheat, rice, and sp
 
 Ten days’ riding past scattered villages brings the road to the Brius (Jinsha River crossing). Gold dust glitters in the sand, and cinnamon spices the riverbanks [17]. Across that water stretches Carajan (Yunnan), divided into seven kingdoms under Sentemur (Esen-Temür). Introduced here as Cublay (Kublai)’s son, Sentemur appears later—more accurately, at Vochan (Baoshan)—as his grandson [18]. Watching those princes shift across the pages helps date the reports to the late 1270s or early 1280s. The information reads like knowledge gathered on an imperial errand or picked up from officials serving in the south-west.
 
-![The Jinsha River gorge, which the Book calls the Brius, in Yunnan, with the Dali (Talifu) basin to the west. The photograph is modern.](../assets/field-guide/II-7e-jinsha-river-brius-gorge.jpg){#fig-ii-7e width=65%}
+![The Jinsha River, which the Book calls the Brius, where the Yalong joins it at Panzhihua in Sichuan. The photograph is modern, and so are the bridges.](../assets/field-guide/II-7e-jinsha-river-brius-gorge.jpg){#fig-ii-7e width=65%}
 
 ---
 
@@ -52,7 +52,7 @@ Five days past the crossing, farms give way to the bustling markets of Yachi (Ku
 
 Salt wells feed boiling pans and fill the governor’s purse [21]. In the market square, eighty white cowrie shells count out one weight of silver, worth two Venetian groats, and eight weights of silver buy one of gold [22]. A European listener who has never seen a cowrie shell might recognize the shiny white shell sewn onto a hound’s collar. Marco gets him from a dog-collar ornament to a working exchange rate in a single breath.
 
-![A Yunnan bronze cowrie container filled with cowrie shells (*Monetaria moneta*) from the Dian tradition. The silver-to-gold ratios of eight to one and six to one are Polo’s own reports.](../assets/public-domain/II-7b-yunnan-bronze-cowrie-shell.jpg){#fig-ii-7b width=65%}
+![Bronze oxen on the lid of a cowrie container from the Dian culture of Yunnan, Western Han period, more than a thousand years before Polo. The silver-to-gold ratios of eight to one and six to one are Polo’s own reports.](../assets/public-domain/II-7b-yunnan-bronze-cowrie-shell.jpg){#fig-ii-7b width=65%}
 
 Ten days farther west stands Talifu (Dali), a second capital sharing Carajan’s name and governed by Cogachin (Hügechi), a true son of the Kaan [23]. Gold washes down in river grains and comes in heavier nuggets from the hills. Here six weights of silver buy one of gold, and the cowries arrive up trade paths from India [24]. Watch those bullion scales tilt as we ride west: eight silver for one gold at Yachi, six for one at Talifu—and an even sharper bargain waiting five days ahead.
 

@@ -32,7 +32,7 @@
 ### `III-1c` — 1281 Takashima Wreck Artifact (*Tetsuhau* Bomb or Stone Anchor) (`ARTIFACT`)
 - **Anchor:** *"Divers working the seabed off Takashima… raised Chinese-framed hull timbers"*
 - **Target:** `manuscript/assets/public-domain/III-1c-1281-takashima-wreck-artifact.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum/Wikimedia photo of recovered 1281 Yuan *tetsuhau* ceramic bomb or stone anchor stock from Imari Bay. **Caution:** Book conflates 1274 and 1281 into "1279" (nn. 40–45).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a memorial stone to the Mongol invasions at Takashima, not a wreck find, and the caption says so (corrected 2026-12-24). **Caution:** Book conflates 1274 and 1281 into "1279" (nn. 40–45).
 
 ### `III-1d` — Kamakura-period Thousand-Armed Avalokiteśvara (Senju Kannon) Statue (`ARTIFACT`)
 - **Anchor:** *"Gilded statues glare down with clustered heads and whole thickets of arms—four, ten, even a thousand hands"*

@@ -40,7 +40,7 @@ In the autumn of 1298, a Venetian merchant named Marco Polo sat in a Genoese pri
 | **II** | *The Realm of Kublai* | 15 chapters · Kublai’s court, Cambaluc, paper money, Kinsay, Zayton, and the Mongol horizon | [Volume II index](manuscript/vol-2/README.md) |
 | **III** | *Seas, Return, and After* | 12 chapters · Chipangu, the Indian Ocean, Princess Cocachin’s return, Venice, and a closing reliability essay | [Volume III index](manuscript/vol-3/README.md) |
 
-- **Download formatted editions:** Print-ready 6×9 in PDFs, UTF-8 plain-text editions, and buildable LaTeX source packages are published on [GitHub Releases](https://github.com/Israel-Laguan/marco-polo-reimagined/releases).
+- **Download formatted editions:** Print-ready 6×9 in PDFs with separate wraparound covers, UTF-8 plain-text editions, and buildable LaTeX source packages are published on [GitHub Releases](https://github.com/Israel-Laguan/marco-polo-reimagined/releases).
 - **Current status:** See [Series Status](editorial/SERIES-STATUS.md) and the [volume outline](editorial/outline-summary.md).
 
 ---
@@ -186,4 +186,4 @@ All build outputs are written to the ignored `build/` directory. To enable autom
 
 ## Licence
 
-The project’s own text and code use the [Apache 2.0 licence](LICENSE). Images and quoted sources retain their individual terms. See the [media credits](manuscript/assets/ATTRIBUTIONS.md) and [reference texts](research/refs/).
+The text of the book, in [`manuscript/`](manuscript/), is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The code and the project’s other text use the [Apache 2.0 licence](LICENSE). Images and quoted sources retain their individual terms. See the [media credits](manuscript/assets/ATTRIBUTIONS.md) and [reference texts](research/refs/).

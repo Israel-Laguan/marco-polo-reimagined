@@ -32,7 +32,7 @@
 ### `I-9c` — Raw Sar-e-Sang lapis lazuli specimen and ground ultramarine pigment (`ARTIFACT`)
 - **Anchor:** *"veins of blue like ore—the finest lapis lazuli in the world ... church wall in Padua or Florence"*
 - **Target:** `manuscript/assets/public-domain/I-9c-raw-sar-e-sang.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of raw Badakhshan lapis lazuli with pyrite flecks alongside ultramarine powder (Note 17).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows a raw Sar-e-Sang specimen only, with no ground pigment (Note 17), and the caption says so (corrected 2026-12-24).
 
 ### `I-9d` — Raw Mediterranean red coral (*Corallium rubrum*) branches (`ARTIFACT`)
 - **Anchor:** *"Keshimur pays handsomely for red coral"*

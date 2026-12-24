@@ -27,7 +27,7 @@
 ### `I-3b` — Medieval Levantine glass oil ampulla or rock-crystal vessel (`ARTIFACT`)
 - **Anchor:** *"small glass flask of oil"* / *"delicate crystal vessels as papal gifts"*
 - **Target:** `manuscript/assets/public-domain/I-3b-medieval-levantine-glass-oil.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Museum CC0 photo (Met / British Museum) of a 12th–13th-c. Crusader/Syrian blown-glass ampulla or rock-crystal flask.
+- **Sourcing / Style & Caution:** The placed Met photo shows a Byzantine rock-crystal flask with a cross (10th–12th c.), not a glass ampulla, and the caption says so (corrected 2026-12-24).
 
 ### `I-3c` — The two Dominican friars turn back at Layas under Templar escort (`GEN`)
 - **Anchor:** *"handed their papal credentials and crystal gifts over to the Polos, and hurried straight back aboard ship"*
@@ -37,7 +37,7 @@
 ### `I-3d` — Six-script Yuan imperial inscription (Cloud Platform, Juyong Pass) (`ARTIFACT`)
 - **Anchor:** *"imperial decrees and stone gates spoke in ’Phags-pa Mongol, Uighur, Arabic, Persian, Chinese, and Tibetan"*
 - **Target:** `manuscript/assets/public-domain/I-3d-six-script-yuan-imperial.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the 1345 Juyongguan multi-script carving. **Caution:** Later Yuan (1345) comparandum; Prologue never names which four scripts Marco claimed to master (Notes 19–20).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the six-script inscription on the east wall of the Cloud Platform (replaced 2026-12-24; the earlier photo showed a modern protection stone). **Caution:** Later Yuan (1342–45) comparandum; Prologue never names which four scripts Marco claimed to master (Notes 19–20).
 
 ### `I-3e` — Palazzo dei Papi (Papal Palace), Viterbo (`PHOTO`)
 - **Anchor:** *"Behind locked doors at Viterbo, the cardinals were still stalling"*

@@ -1,12 +1,20 @@
 {
   "version": "1.0.0-rc.3",
   "title": "The Book of the Million: A Formal Retelling of Marco Polo",
+  "author": "Israel Antonio Rosales Laguan",
+  "author_url": "https://github.com/Israel-Laguan",
+  "rights": "© 2026 Israel Antonio Rosales Laguan. Text licensed under CC BY-NC-SA 4.0.",
   "volumes": [
     {
       "id": "vol1",
       "directory": "vol-1",
       "number": "I",
       "title": "From Venice to the Khan",
+      "cover": {
+        "image": "plates/I-1-genoa-dictation.png",
+        "colour": "A8432B",
+        "credit": "Marco Polo dictating to Rustichello in Genoa. Modern illustration in the manner of Italian Gothic illumination."
+      },
       "files": [
         "front-01-world-before-the-road.md",
         "front-02-maps-outbound.md",
@@ -32,6 +40,11 @@
       "directory": "vol-2",
       "number": "II",
       "title": "The Realm of Kublai",
+      "cover": {
+        "image": "public-domain/II-front_npm-yuan-album-khubilai.jpg",
+        "colour": "8A6414",
+        "credit": "Kublai Khan, from the album of Yuan emperors, National Palace Museum, Taipei."
+      },
       "files": [
         "front-01-yuan-china-context.md",
         "front-02-maps-cathay-manzi.md",
@@ -59,6 +72,11 @@
       "directory": "vol-3",
       "number": "III",
       "title": "Seas, Return, and After",
+      "cover": {
+        "image": "plates/III-10-tartar-coat-jewels.png",
+        "colour": "1F5A85",
+        "credit": "The Polos uncover the jewels in their coats. Modern illustration in the manner of Venetian Gothic."
+      },
       "files": [
         "front-01-indian-ocean-world.md",
         "front-02-maps-seas-and-return.md",

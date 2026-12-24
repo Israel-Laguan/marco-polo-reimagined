@@ -27,7 +27,7 @@
 ### `I-7b` — Persian fat-tailed sheep (or white humped zebu ox) (`PHOTO`)
 - **Anchor:** *"white humped ox ... sheep as big as asses, dragging fat tails weighing thirty pounds"*
 - **Target:** `manuscript/assets/field-guide/I-7b-persian-fat-tailed-sheep.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of an Iranian fat-tailed sheep (Lori/Bakhtiari breed). **Caution:** Fat-tailed sheep are real; "thirty pounds" is an extreme specimen (Notes 10–11).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows fat-tailed sheep in Afghanistan in 1976, not Iran, and the caption says so (corrected 2026-12-24). **Caution:** Fat-tailed sheep are real; "thirty pounds" is an extreme specimen (Notes 10–11).
 
 ### `I-7c` — Black francolin (*Francolinus francolinus*) of southern Iran (`PHOTO`)
 - **Anchor:** *"red-beaked, red-legged francolins strut through the scrub"*

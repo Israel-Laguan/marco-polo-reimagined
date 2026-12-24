@@ -10,6 +10,7 @@
 \directlua{luaotfload.add_fallback("bookfallback",
   {"DejaVu Sans:mode=harf;", "Noto Serif CJK SC:mode=harf;"})}
 \setmainfont{Noto Serif}[RawFeature={fallback=bookfallback}]
+\setmonofont{Noto Serif} % inline code is only chapter tags and quoted spellings
 \newfontfamily\markerfont{DejaVu Sans}[Scale=0.9]
 \usepackage[final]{microtype}
 \setlength{\emergencystretch}{1.5em} % narrow measure: Notes carry long names and keys
@@ -41,6 +42,9 @@ $for(bibliography)$
 $endfor$
 
 \usepackage[hidelinks]{hyperref}
+$if(author)$
+\hypersetup{pdftitle={$series$. $volume$: $title$},pdfauthor={$author$}}
+$endif$
 \counterwithout{figure}{chapter}
 \renewcommand\figurename{Plate}
 \renewcommand\figureautorefname{Plate}
@@ -88,6 +92,9 @@ $endif$
   left=6pt,right=6pt,top=4pt,bottom=4pt,fontupper=\small}
 \newtcolorbox{paralleltext}{colback=white,colframe=black!55,boxrule=0.4pt,arc=0pt,
   left=6pt,right=6pt,top=6pt,bottom=6pt,fontupper=\small}
+% ::: imagecredits (credits.py)
+\newenvironment{imagecredits}{\par\medskip\footnotesize\RaggedRight\setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.35em}}{\par}
 % an image the build could not place (see book.lua)
 \newcommand\figplaceholder[2]{\fbox{\parbox[c][0.3\textheight][c]{0.95\linewidth}{\centering\footnotesize
   \texttt{#1}\\[0.5ex] #2}}}
@@ -123,7 +130,10 @@ $if(volume)$
 % BLD.T2: half-title, then title page (titles from outline-volumes.md)
 {\pagestyle{empty}\vspace*{0.3\textheight}{\centering\Large $series$\par}\cleardoublepage
 \vspace*{0.2\textheight}{\centering{\LARGE $series$\par}\vspace{3\baselineskip}
-{\scshape $volume$\par}\vspace{\baselineskip}{\Large\itshape $title$\par}}\cleardoublepage}
+{\scshape $volume$\par}\vspace{\baselineskip}{\Large\itshape $title$\par}
+\vfill {\large $author$\par}\smallskip{\small\href{$author-url$}{$author-link$}\par}}\clearpage
+\vspace*{\fill}{\footnotesize\RaggedRight\setlength{\parindent}{0pt}\setlength{\parskip}{0.7em}
+$copyright$\par}\cleardoublepage}
 $endif$
 \tableofcontents
 \printbiblist[heading=abbreviations,title={Abbreviations}]{shorthand}

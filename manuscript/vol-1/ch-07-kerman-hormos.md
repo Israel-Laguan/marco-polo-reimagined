@@ -28,7 +28,7 @@ At Camadi (Qamādin, near Jiroft), repeated raids have battered what was once a 
 
 Here stands a white humped ox waiting for its pack. It kneels like a camel while the driver hoists bales over its hump, then rises smoothly to its feet [10]. Beside the cattle graze sheep as big as asses, dragging fat tails weighing thirty pounds [11]—carrying their own cooking grease and lamp-tallow right behind them on the hoof. Stand beside a shepherd’s pen on the plain of Reobarles and you see why a traveller remembers the livestock: cattle that kneel like camels save half a morning’s labour when loading heavy bales, and fat-tailed sheep carry their own kitchen lard into camp.
 
-![A fat-tailed sheep of the Iranian highlands. Such breeds are real, but the Book’s thirty-pound tail describes an extreme specimen.](../assets/field-guide/I-7b-persian-fat-tailed-sheep.jpg){#fig-i-7b width=65%}
+![Fat-tailed sheep grazing beside two herdsmen in Afghanistan in 1976. Such breeds are real, but the Book’s thirty-pound tail describes an extreme specimen.](../assets/field-guide/I-7b-persian-fat-tailed-sheep.jpg){#fig-i-7b width=65%}
 
 Now climb a mud village wall and scan the plain. That earthen rampart is high enough to be worth spurring for. The bands known as Caraonas (Qaraunas) sweep across open country, sometimes ten thousand strong, bringing a darkness so thick a rider loses sight of the comrade at his elbow. The Book blames sorcery; anyone caught outside the walls is killed or carried off for ransom or sale [12]. A desert dust-storm needs no magic to hide a troop of horse, and it explains why merchants listen so nervously for hooves pounding toward the gate.
 

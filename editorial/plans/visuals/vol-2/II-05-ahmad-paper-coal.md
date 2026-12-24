@@ -27,7 +27,7 @@
 ### `II-5b` — Paper mulberry (*Broussonetia papyrifera*) bark and leaves (`PHOTO`)
 - **Anchor:** *"strip the pale inner bast from between the wood and rough bark of the mulberry tree"*
 - **Target:** `manuscript/assets/field-guide/II-5b-paper-mulberry-broussonetia-papyrifera.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC botanical photo of *Broussonetia papyrifera*. **Caution:** Note 13 clarifies papermakers used paper mulberry, distinct from silkworm white mulberry (*Morus alba*).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the fruits and leaves, not the bark, and the caption says so (corrected 2026-12-24). **Caution:** Note 13 clarifies papermakers used paper mulberry, distinct from silkworm white mulberry (*Morus alba*).
 
 ### `II-5c` — North China anthracite coal ("black burning stones") (`PHOTO`)
 - **Anchor:** *"dig black stones out of the mountains and lay them on their hearths"*
@@ -37,7 +37,7 @@
 ### `II-5d` — Yuan printed almanac (*Tacuin*) or Guo Shoujing astronomical instrument (`ARTIFACT`)
 - **Anchor:** *"a single Venetian groat buys a little printed Tacuin weather-almanac"*
 - **Target:** `manuscript/assets/public-domain/II-5d-yuan-printed-almanac-tacuin.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a Yuan Khara-Khoto/Dunhuang printed calendar fragment or Song–Yuan armillary sphere (flag if Ming copy). **Caution:** *Tacuin* passage and 5,000 astrologers are Ramusio-only (Note 35).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the 1276 Gaocheng observatory, not a printed almanac, and the caption says so (replaced 2026-12-24; the earlier photo showed a modern bust of Guo Shoujing). **Caution:** *Tacuin* passage and 5,000 astrologers are Ramusio-only (Note 35).
 
 ### `II-5e` — Midnight assassination of Ahmad Fanakati (*Achmath*) in Dadu (`GEN`)
 - **Anchor:** *"Inside the great hall, lamps blaze round a figure seated high on the dais... Chenchu swings a sword"*

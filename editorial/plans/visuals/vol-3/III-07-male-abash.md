@@ -37,12 +37,12 @@
 ### `III-7d` — Reticulated giraffe & Somali black-headed white sheep (`PHOTO`)
 - **Anchor:** *"white-bodied sheep crowned cleanly with pitch-black heads… quiet roadside sketch of the giraffe"*
 - **Target:** `manuscript/assets/field-guide/III-7d-reticulated-giraffe-somali-black.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photos of *Ovis aries steatopyga* and/or *Giraffa reticulata*—accurate coastal zoology contrasting with the chapter’s fictional African war-elephants (nn. 23–24, 26–27).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows two male reticulated giraffes at San Francisco Zoo, with no sheep (nn. 23–24, 26–27), and the caption says so (corrected 2026-12-24).
 
 ### `III-7e` — Ethiopian highland rock-hewn church (Lalibela/Tigray) or 13th–14th c. gospel leaf (`ARTIFACT`)
 - **Anchor:** *"Step ashore at last upon the cool plateau of Abash (Ethiopian highlands)"*
 - **Target:** `manuscript/assets/public-domain/III-7e-ethiopian-highland-rock-hewn.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of a medieval Ethiopian church or illuminated gospel leaf. **Caution:** "Baptism with fire" conflates scarification with religious rites; 1288 Aden war is unverified (nn. 29–31, 35, 38).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the Church of Saint George, Lalibela, and the caption says so (corrected 2026-12-24). **Caution:** "Baptism with fire" conflates scarification with religious rites; 1288 Aden war is unverified (nn. 29–31, 35, 38).
 
 ## Completion Checklist
 

@@ -8,6 +8,7 @@
 local SIGLA = { yc = 'YC', ycadd = 'YC Add.' }
 local stringify = pandoc.utils.stringify
 local used = {}
+local volume_id
 
 local function siglum(c)
   local pre, loc = stringify(c.prefix), stringify(c.suffix):gsub('^,?%s*', '')
@@ -112,12 +113,21 @@ local function Image(img)
   return img
 end
 
+local plate = 0
 local function Figure(fig)
-  if not FORMAT:match('^epub') or fig.identifier == '' then return nil end
+  -- Number the plates of a volume as print does; the image credits refer to these numbers.
+  local caption = fig.caption.long[1]
+  if volume_id and caption and caption.content then
+    plate = plate + 1
+    caption.content:insert(1, pandoc.Str(('Plate %s.%d: '):format(volume_id, plate)))
+  end
+  if not FORMAT:match('^epub') or fig.identifier == '' then return fig end
   -- The EPUB writer resolves links across chapters for Div IDs, but misses Figure IDs.
   local id = fig.identifier
   fig.identifier = ''
   return pandoc.Div({ fig }, pandoc.Attr(id))
 end
 
-return { { Cite = Cite, Span = Span, Image = Image, Figure = Figure }, { Pandoc = Pandoc } }
+local function Meta(meta) volume_id = meta['volume-id'] and stringify(meta['volume-id']) end
+
+return { { Meta = Meta }, { Cite = Cite, Span = Span, Image = Image, Figure = Figure }, { Pandoc = Pandoc } }

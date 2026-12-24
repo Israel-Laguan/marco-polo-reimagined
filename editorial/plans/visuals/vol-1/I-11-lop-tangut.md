@@ -22,12 +22,12 @@
 ### `I-11a` — Singing Sand Dunes (Mingsha Shan) near Dunhuang (`PHOTO`)
 - **Anchor:** *"filling even broad daylight with 'the sound of a variety of musical instruments, and still more commonly the sound of drums'"*
 - **Target:** `manuscript/assets/field-guide/I-11a-singing-sand-dunes-mingsha.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of Mingsha Shan, Dunhuang, Gansu. Shows the acoustic dune phenomenon behind the Lop spirit-drums (Notes 5, 7).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows singing dunes near Mesaieed, Qatar, not Mingsha Shan, and the caption says so (corrected 2026-12-24). Shows the acoustic dune phenomenon behind the Lop spirit-drums (Notes 5, 7).
 
 ### `I-11b` — Cliffside Buddhist cave-temples of Mogao near Dunhuang (Sachiu) (`PHOTO`)
 - **Anchor:** *"Close by stand the painted caves of Mogao, preserving centuries of Buddhist devotion"*
 - **Target:** `manuscript/assets/field-guide/I-11b-cliffside-buddhist-cave-temples.jpg` (`width=65%`, min ≥ 878 px wide)
-- **Sourcing / Style & Caution:** Wikimedia CC photo of the Mogao Caves cliff facade (UNESCO). **Caution:** Book mentions Buddhist houses at Sachiu without recording a personal visit to Mogao (Note 10).
+- **Sourcing / Style & Caution:** The placed Wikimedia photo shows the mid-Tang musicians mural in Mogao Cave 159, not the cliff facade, and the caption says so (corrected 2026-12-24). **Caution:** Book mentions Buddhist houses at Sachiu without recording a personal visit to Mogao (Note 10).
 
 ### `I-11c` — Fibrous natural asbestos mineral veins ("salamander" fibre) (`ARTIFACT`)
 - **Anchor:** *"Once the rocky fibres are separated, beaten, and spun, the resulting napkin comes out of a blazing hearth whiter"*
