@@ -217,7 +217,9 @@ def c_length(doc, ctx):
     words = sum(nwords(re.sub(r"\[\d+\]", "", p)) for _, p in doc.paras)
     ctx["words"] = words
     lo, hi = RULES["length"][doc.kind]
-    if not lo <= words <= hi:
+    if not words and lo:
+        yield RULES["length"].get("unwritten", "error"), None, "not written yet"
+    elif not lo <= words <= hi:
         yield "error", None, f"narrative {words} words (outside {lo}–{hi})"
 
 

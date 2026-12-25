@@ -25,6 +25,7 @@ from rules import RULES
 PEOPLE = REG / "characters.yaml"
 CARDS = REG / "character-cards.yaml"
 FIELDS = "id book_name aliases also gloss born died dates group role relations book_says verify chapters".split()
+NAME_FIELDS = FIELDS[:5]   # enough for the lint; a book that sets character groups in rules.yaml fills in all of them
 # The book's own vocabulary, in editorial/rules.yaml.
 GROUPS, REGIONS, TRADITIONS = (set(RULES.get("characters", {}).get(key, []))
                                for key in ("groups", "regions", "traditions"))
@@ -49,6 +50,8 @@ def load():
 
 
 def load_cards():
+    if not CARDS.exists():
+        return {"cards": [], "itinerary": {}, "scenes": []}
     return yaml.safe_load(CARDS.read_text(encoding="utf-8"))
 
 
@@ -67,11 +70,16 @@ def cmd_check():
     errs, ids = [], set()
     for p in people:
         i = p.get("id", "?")
-        if list(p) != FIELDS:
-            errs.append(f"{i}: fields differ from {FIELDS}")
+        fields = FIELDS if GROUPS else NAME_FIELDS
+        if list(p) != fields:
+            errs.append(f"{i}: fields differ from {fields}")
         if i in ids or not re.fullmatch(r"[a-z0-9-]+", i):
             errs.append(f"{i}: bad or duplicate id")
         ids.add(i)
+        if p["book_name"] in p["aliases"] or p["book_name"] in p["also"]:
+            errs.append(f"{i}: book_name repeated in aliases/also")
+        if not GROUPS or list(p) != fields:
+            continue
         if p["group"] not in GROUPS:
             errs.append(f"{i}: group {p['group']!r}")
         for k in ("born", "died"):
@@ -84,8 +92,6 @@ def cmd_check():
         for s in p["verify"]:
             if not SPIKES.fullmatch(s):
                 errs.append(f"{i}: verify {s!r} is not a spike id")
-        if p["book_name"] in p["aliases"] or p["book_name"] in p["also"]:
-            errs.append(f"{i}: book_name repeated in aliases/also")
     forms = defaultdict(set)
     for p in people:
         for f in [p["book_name"]] + p["aliases"] + p["also"]:
