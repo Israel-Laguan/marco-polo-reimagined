@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Schematics (DIA C*): diagrams/C*.tex (a tikzpicture body) -> timeline.tex preamble -> media/diagrams/<name>.pdf + .svg.
+"""Schematics: materials/figures/diagrams/C*.tex (a tikzpicture body) -> timeline.tex preamble -> manuscript/assets/diagrams/<name>.pdf + .svg.
 
   python3 tools/media/diagram.py             all schematics (needs lualatex and pdftocairo)
   python3 tools/media/diagram.py C3 C8       just these (file name prefix)
@@ -7,7 +7,7 @@
 
 A body draws at final size in cm (x right, y DOWN, as in the timelines) and starts with
 `\\path (0,0) -- (11.43,0);` so every figure is the 4.5 in measure. Colours: ink, inksoft,
-vI/vII/vIII (style.yaml volumes) and k<kind> (event kinds). Each body's header comment names its sources.
+vI, vII and so on (style.yaml volumes) and k<kind> (event kinds). Each body's header comment names its sources.
 """
 import shutil
 import subprocess

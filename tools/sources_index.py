@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Write plans/registry/sources.md from plans/registry/bibliography.bib (S-12).
+"""Write research/registry/sources.md from manuscript/bibliography.bib.
 
 One row per entry: key, citation, status (from the % comment block directly above
 the entry), access link (url or DOI), and the manuscript files that cite the key.
-Run from book/:  python3 tools/sources_index.py
+Run it after any change to the bibliography:  python3 tools/sources_index.py
 """
 import re
 from collections import Counter
 from pathlib import Path
 
+from edition import roman
 from paths import BIBLIOGRAPHY as BIB, MANUSCRIPT as BOOK, REGISTRY, ROOT
 
 OUT = REGISTRY / "sources.md"
@@ -51,7 +52,7 @@ def chapter_ids():
     for p in sorted(BOOK.glob("vol-*/*.md")):
         m = re.match(r"(ch|front|back)-(\d+)", p.name)
         if m:
-            v = "I" * int(p.parent.name[-1])
+            v = roman(int(p.parent.name.removeprefix("vol-")))
             ids[p] = f"{v}-" + (m.group(2) if m.group(1) == "ch" else m.group(1)[0].upper() + str(int(m.group(2))))
     return ids
 
@@ -85,11 +86,11 @@ def main():
     keys = re.findall(r"^@\w+\{([^,\s]+),", text, re.M)
     assert len(rows) == len(keys), f"parsed {len(rows)} of {len(keys)} entries"
     head = ["# Sources", "",
-            "Generated from `registry/bibliography.bib` by `tools/sources_index.py`; do not edit by hand. "
-            "Rerun after any change to the `.bib` (run from `book/`).", "",
+            "Generated from `manuscript/bibliography.bib` by `tools/sources_index.py`; do not edit by hand. "
+            "Rerun after any change to the `.bib`.", "",
             "Status is the comment above each entry: **confirmed** (a record was opened: catalogue, DOI, publisher page or the text), "
             "**unconfirmed** (claimed, not checked), **known** (standard work, no record opened). "
-            "Trust rules: `research/README.md`. Name → key map: `registry/name-keys.csv`.", "",
+            "Trust rules: `research/investigations/README.md`. Name → key map: `research/registry/name-keys.csv`.", "",
             "Totals: " + " · ".join(f"{k} {v}" for k, v in sorted(counts.items())) + f" · **{len(rows)} entries**", "",
             "| Key | Citation | Status | Access | Cited in |", "|---|---|---|---|---|"]
     OUT.write_text("\n".join(head + sorted(rows)) + "\n", encoding="utf-8")

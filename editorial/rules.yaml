@@ -15,6 +15,9 @@ checks:
   frontback: [verbatim, first_person, archaism, you_must_know, quote_verify, length, scaffolding, citations, markers,
               tags, names, captions, headings, cite_keys, roman_locators, epigraph_credit, unkeyed_scholars]
 
+# tools/pre-commit always stops a new error of these checks, whatever the baseline allows.
+critical: [scaffolding, citations, cite_keys, roman_locators, epigraph_credit, unkeyed_scholars, quotes, quote_verify]
+
 # Never allowed outside quotation marks. Each entry is a check of its own; {} in the message is the match.
 banned:
   first_person:
@@ -133,5 +136,29 @@ names:
   # Files where a person's form means something else: I-12's *Argons* are a people of Tenduc, not the Ilkhan.
   people_not_in:
     arghun: [vol-1/ch-12]
+  # Legends: their glossary entries don't say "No fixed modern identification".
+  not_on_a_map: [prester-john]
+  # The `leg` column of the gazetteer, and the place tables of each volume's front matter
+  # (tools/gazetteer.py tables). A place goes to the table that lists its id, else to the first
+  # one whose leg and last sequence number (`up_to`) fit.
+  legs: [prologue, outbound, china, maritime, return, other]
+  place_tables:
+    1:
+      - {heading: prologue and Black Sea / Volga hinge, leg: prologue}
+      - {heading: outbound from Acre into Persia, up_to: 400}
+      - {heading: 'deserts, high valleys, Tarim, Tangut, court'}
+    2:
+      - {heading: capital approaches and west / southwest circuit, up_to: 1070}
+      - {heading: Manzi corridor to the haven, ids: [manzi]}
+      - {heading: other places in the Book, ids: [rosia, cauly, chorcha, cachar-modun]}
+    3:
+      - {heading: island and Southeast Asian road, up_to: 1670}
+      - {heading: 'India, west shores, return hinge'}
   # Scholars' surnames that are also common words.
   ambiguous_scholars: [Hall]
+
+# Words used in research/registry/characters.yaml and character-cards.yaml.
+characters:
+  groups: [polo, venice, church, levant, mongol, yuan, song, ilkhanate, golden-horde, legend, reception]
+  regions: [europe, levant, golden-horde, central-asia, ilkhanate, china, sea]
+  traditions: [gothic, ldm, ilkhanid, yuan, song]

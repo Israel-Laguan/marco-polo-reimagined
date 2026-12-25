@@ -1,4 +1,4 @@
-"""BLD.T6: lint rules for the build conventions (captions, opening headings)."""
+"""Lint rules for the build conventions (captions, opening headings)."""
 
 import shutil
 import subprocess
@@ -58,8 +58,8 @@ See [the map](ch-04-next.md#map-of-the-road).
     @unittest.skipUnless(shutil.which("pandoc"), "requires Pandoc")
     def test_small_facsimile_warns_only_at_full_width(self):
         asset = "../assets/photos/small.jpg"
-        text = (f"![Inset]({asset}){{#fig-omont width=60%}}\n\n"
-                f"See [the inset](ch-02-house-of-polo.md#fig-omont).\n\n"
+        text = (f"![Inset]({asset}){{#fig-inset width=60%}}\n\n"
+                f"See [the inset](ch-02-next.md#fig-inset).\n\n"
                 f"![Full width]({asset})\n")
         with TemporaryDirectory() as tmp:
             photos = Path(tmp, "manuscript/assets/photos")
@@ -72,7 +72,7 @@ See [the map](ch-04-next.md#map-of-the-road).
             )
         self.assertEqual(result.stderr.count("px wide"), 1)
         self.assertIn("print needs 1350 px", result.stderr)
-        self.assertIn(r"\hyperref[fig-omont]", result.stdout)
+        self.assertIn(r"\hyperref[fig-inset]", result.stdout)
 
 
 if __name__ == "__main__":

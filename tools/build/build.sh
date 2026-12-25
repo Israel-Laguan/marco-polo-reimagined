@@ -15,10 +15,6 @@ if [[ ${1:-} == media ]]; then
     python3 tools/media/timeline.py
     exit
 fi
-if [[ $# == 0 ]]; then
-    set -- sample manuscript/vol-2/ch-02-person-palace.md manuscript/vol-2/ch-05-ahmad-paper-coal.md \
-        manuscript/vol-1/front-02-maps-outbound.md tools/build/samples/conventions.md
-fi
 
 format=latex
 case "$1" in
@@ -152,11 +148,5 @@ fi
 if [[ ${BOOK_STRICT:-0} == 1 ]] && grep -E 'placeholder for|px wide' "$out/$name.pandoc.log"; then
     echo "$out/$name: unusable print assets" >&2
     exit 1
-fi
-if [[ $name == sample ]]; then
-    for macro in bookchapter chaptertag 'begin{epigraphq}' 'begin{aside}' 'begin{howto}' \
-        scenebreak notemark noteitem 'mk{' figplaceholder includegraphics 'begin{longtable}' autocite; do
-        grep -Fq "$macro" "$out/$name.tex" || { echo "Sample check failed for $macro" >&2; exit 1; }
-    done
 fi
 echo "$out/$name.pdf"

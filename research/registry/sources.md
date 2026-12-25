@@ -1,13 +1,14 @@
 # Sources
 
-Generated from `registry/bibliography.bib` by `tools/sources_index.py`; do not edit by hand. Rerun after any change to the `.bib` (run from `book/`).
+Generated from `manuscript/bibliography.bib` by `tools/sources_index.py`; do not edit by hand. Rerun after any change to the `.bib`.
 
-Status is the comment above each entry: **confirmed** (a record was opened: catalogue, DOI, publisher page or the text), **unconfirmed** (claimed, not checked), **known** (standard work, no record opened). Trust rules: `research/README.md`. Name → key map: `registry/name-keys.csv`.
+Status is the comment above each entry: **confirmed** (a record was opened: catalogue, DOI, publisher page or the text), **unconfirmed** (claimed, not checked), **known** (standard work, no record opened). Trust rules: `research/investigations/README.md`. Name → key map: `research/registry/name-keys.csv`.
 
-Totals: confirmed 279 · known 11 · see note 64 · unconfirmed 39 · **393 entries**
+Totals: confirmed 279 · known 11 · see note 65 · unconfirmed 39 · **394 entries**
 
 | Key | Citation | Status | Access | Cited in |
 |---|---|---|---|---|
+| `academiasinica_pingjiang` | Museum of the Institute of History; Philology, Academia Sinica. n.d.. *Pingjiang Tu (Map of Suzhou City)*. | **see note** · (group note) confirmed (S-20 intake) | [link](https://museum.sinica.edu.tw/en/collection/5/item/390/) | II-12 |
 | `agazzi2024casa` | Agazzi, Michela; Cester, Rossella. 2024. *La casa di Marco Polo: Le indagini archeologiche e i documenti. Una ricostruzione*. | **see note** · University repository abstract read; full chapter not available. | [link](https://iris.unive.it/handle/10278/5056800) | III-10 |
 | `alam1994tree` | Alam, Houshang. 1994. *Tree*. In *Encyclopaedia Iranica*. | **see note** · (group note) S-16 second research pass: inspected passages and access notes in S-16-second-research.md. | [link](https://www.iranicaonline.org/articles/derakt/) | — |
 | `allsen1997commodity` | Allsen, Thomas T. 1997. *Commodity and Exchange in the Mongol Empire: A Cultural History of Islamic Textiles*. Cambridge: Cambridge University Press. | **confirmed** |  | I-12, II-03, II-F1 |

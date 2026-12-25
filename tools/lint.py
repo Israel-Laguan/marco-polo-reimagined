@@ -237,7 +237,7 @@ def c_scaffolding(doc, ctx):
 
 
 def c_captions(doc, ctx):
-    """BLD.T6: the caption goes in the image brackets (markdown-conventions.md), not a *Caption:* paragraph."""
+    """The caption goes in the image brackets (markdown-conventions.md), not a *Caption:* paragraph."""
     prev = ""
     for i, l in enumerate(doc.lines):
         if l.startswith("*Caption:*") and prev.startswith("!["):
@@ -246,7 +246,7 @@ def c_captions(doc, ctx):
 
 
 def c_headings(doc, ctx):
-    """BLD.T6: first two headings are `# Chapter …` / `# Front Matter …` / `# Back Matter …` + `## Title`."""
+    """The first two headings are `# Chapter …` / `# Front Matter …` / `# Back Matter …` + `## Title`."""
     hs = [(i + 1, l) for i, l in enumerate(doc.lines) if l.startswith("#")][:2]
     if not (len(hs) == 2 and re.match(r"# (Chapter|Front Matter|Back Matter) \S", hs[0][1])
             and re.match(r"## \S", hs[1][1])):
@@ -340,9 +340,9 @@ def c_name_policy(doc, ctx):
         for alias, book in characters.bare_variants(t, doc.rel):
             if (alias, ln) not in reported:
                 reported.add((alias, ln))
-                yield "error", ln, f"“{alias}” used bare; the book form for this person is “{book}” (S-05)"
+                yield "error", ln, f"“{alias}” used bare; the book form for this person is “{book}”"
     for ln, person in characters.missing_glosses(doc.rel, paragraphs):
-        yield "error", ln, f"first mention of “{person['book_name']}” has no gloss ({person['gloss']}) (S-05)"
+        yield "error", ln, f"first mention of “{person['book_name']}” has no gloss ({person['gloss']})"
 
 
 CHECKS = {name: banned(rule) for name, rule in RULES.get("banned", {}).items()}

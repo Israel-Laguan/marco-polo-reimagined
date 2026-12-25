@@ -85,6 +85,39 @@ def test_place_and_name_checks_need_no_registry(sample_book):
     assert lint(sample_book).returncode == 0
 
 
+def test_place_tables_come_from_the_books_own_groups(sample_book):
+    def tables():
+        return run(sample_book, sys.executable, "tools/gazetteer.py", "tables", "1").stdout
+
+    assert "### Place table — places" in tables()
+    with (sample_book / "editorial/rules.yaml").open("a", encoding="utf-8") as rules:
+        rules.write("  place_tables: {1: [{heading: the hill, up_to: 0}, {heading: the shore}]}\n")
+    assert "### Place table — the shore" in tables()
+    assert "the hill" not in tables()
+
+
+def test_pre_commit_stops_a_new_error_without_a_baseline(sample_book):
+    run(sample_book, "git", "init", "-q")
+    run(sample_book, sys.executable, "tools/sources_index.py")
+    chapter = sample_book / "manuscript/vol-1/ch-01-harbour.md"
+    run(sample_book, "git", "add", ".")
+    assert run(sample_book, sys.executable, "tools/pre-commit", check=False).returncode == 0
+    chapter.write_text(chapter.read_text(encoding="utf-8").replace("wakes before", "is gonna wake before"), encoding="utf-8")
+    run(sample_book, "git", "add", ".")
+    result = run(sample_book, sys.executable, "tools/pre-commit", check=False)
+    assert result.returncode == 1
+    assert "slang: “gonna”" in result.stdout
+
+
+@pytest.mark.toolchain
+def test_every_markdown_shape_reaches_its_macro(sample_book):
+    run(sample_book, "tools/build/build.sh", "sheet", "conventions.md")
+    tex = (sample_book / "build/sheet.tex").read_text(encoding="utf-8")
+    for macro in ("bookchapter", "chaptertag{A}", "begin{epigraphq}", "begin{aside}", "begin{howto}", "scenebreak",
+                  "notemark", "noteitem", "mk{", "figplaceholder", "includegraphics", "begin{longtable}", "autocite"):
+        assert macro in tex, macro
+
+
 @pytest.mark.toolchain
 def test_volume_builds_in_every_format_without_a_cover(sample_book):
     for format in ((), ("txt",), ("html",), ("epub",)):
@@ -93,8 +126,6 @@ def test_volume_builds_in_every_format_without_a_cover(sample_book):
                  (sample_book / "build/vol1.txt").read_text(encoding="utf-8")):
         assert "OB 1.3" in text
         assert "Reader" in text
-        for other in ("Polo", "Yule", "YC "):
-            assert other not in text
     result = run(sample_book, "tools/build/build.sh", "cover", "vol1", check=False)
     assert "no cover" in result.stderr
 

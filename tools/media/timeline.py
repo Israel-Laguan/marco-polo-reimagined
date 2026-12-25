@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Timelines from data/B*.yaml -> TikZ (timeline.tex template) -> media/timelines/<file>.pdf + .svg.
+"""Timelines from materials/figures/data/B*.yaml -> TikZ (timeline.tex template) -> manuscript/assets/timelines/<file>.pdf + .svg.
 
   python3 tools/media/timeline.py            all timelines (needs lualatex; pdftocairo for the SVG)
   python3 tools/media/timeline.py B5         just this one
   python3 tools/media/timeline.py --test     self-check of the layout (no TeX needed)
 
-Timeline YAML (see data/B5.yaml):
+Timeline YAML (one per file):
   id, file
   axis: {segments: [[y0, y1], ...] (a break between segments), length_cm, tick (years)}
   events: [{date | from+to, kind (style.yaml event_kind), label, note?, date_label?, fact}]

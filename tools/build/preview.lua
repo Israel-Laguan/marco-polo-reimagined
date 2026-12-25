@@ -1,11 +1,11 @@
--- preview.lua: HTML / EPUB citations like the print build (BLD.T9). Runs citeproc itself:
+-- preview.lua: HTML / EPUB citations like the print build: it runs citeproc itself:
 -- use it instead of --citeproc, with --bibliography and --csl as usual.
 -- Pandoc's biblatex reader drops `shorthand`, so no CSL can print "YC": the sigla are read from
 -- the `shorthand` fields of the bibliography, and cites of them are written here as "YC 1.61" /
 -- "YC Add. on 2.23" inside the same parentheses as any other key in the group, the keys go to
 -- nocite (Works cited still lists them), and the Abbreviations page (manuscript/abbreviations.md,
 -- as in book.latex) goes first. Their Works cited entries lead with the siglum,
--- "YC (Polo, Marco, and Rustichello da Pisa). 1903. …", as biblatex prints them.
+-- "YC (Author, Name). 1903. …", as biblatex prints them.
 local SIGLA = {} -- citation key -> siglum
 local stringify = pandoc.utils.stringify
 local used = {}
@@ -88,7 +88,7 @@ local function Pandoc(doc)
 end
 
 local function Span(span)
-  -- The manuscript's comparative quotation source is for tools/local/comparanda.py.
+  -- `src` names the edition a quotation comes from, for a book's own checks in tools/local/.
   -- A literal src attribute on an HTML span is invalid in the EPUB output.
   if span.attributes.src then
     span.attributes.src = nil

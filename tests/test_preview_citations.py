@@ -1,4 +1,4 @@
-"""BLD.T9: HTML / EPUB citations print the sigla like the PDF (tools/build/preview.lua)."""
+"""HTML / EPUB citations print the sigla like the PDF (tools/build/preview.lua)."""
 
 import io
 import re

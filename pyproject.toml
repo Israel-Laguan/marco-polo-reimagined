@@ -1,7 +1,7 @@
 [project]
 name = "marco-polo-reimagined"
 version = "0.0.0"
-description = "Build and check the three-volume Book of the Million"
+description = "Build and check The Book of the Million"
 requires-python = ">=3.11"
 dependencies = [
     "pillow>=10",

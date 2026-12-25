@@ -1,4 +1,4 @@
-"""Generate plate candidates (S-10). Stdlib only.
+"""Generate plate candidates. Stdlib only.
 
 usage: python3 tools/plate_gen.py PROMPT_FILE --scale 4:3 --n 4 --out build/artwork/<plate> [--provider akool|klein]
 

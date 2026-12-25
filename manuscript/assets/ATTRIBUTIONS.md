@@ -428,7 +428,7 @@ These generated working references were prepared on 2026-11-21 for editorial rev
 
 ## Endpapers
 
-Drawn by [`endpaper_maps.py`](../../tools/media/endpaper_maps.py) from [`materials/figures/data/E1–E6.yaml`](../../materials/figures/data/). Each file names its painted scenes; their tools and prompts are in the plate, place and character tables above.
+Drawn by [`endpaper_maps.py`](../../tools/local/endpaper_maps.py) from [`materials/figures/data/E1–E6.yaml`](../../materials/figures/data/). Each file names its painted scenes; their tools and prompts are in the plate, place and character tables above.
 
 | File | Credit |
 |---|---|

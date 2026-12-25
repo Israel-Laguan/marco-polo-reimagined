@@ -3,7 +3,7 @@
 usage: python3 tools/gazetteer.py check              validate gazetteer.csv (schema, enums, ranges)
        python3 tools/gazetteer.py chapters           rewrite the `chapters` column from the manuscript
        python3 tools/gazetteer.py report [--md]      name-usage diff: non-canonical forms used per chapter
-       python3 tools/gazetteer.py tables <1|2|3>     print the front-matter place tables for one volume
+       python3 tools/gazetteer.py tables <volume>    print the front-matter place tables for one volume, such as 1
 
 Policy (gazetteer-readme.md): `book_name` is the form the chapters use; every other spelling lives in
 `aliases`. In prose the book form is used throughout; a modern or alternate form may appear only as a gloss
@@ -16,40 +16,24 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from edition import load as load_edition, roman
 from paths import MANUSCRIPT as BOOK, RESEARCH
 from rules import RULES
 
 GAZ = RESEARCH / "gazetteer.csv"
 COLUMNS = ("id,book_name,aliases,modern_name,latitude,longitude,volume,sequence,leg,reliability,"
            "id_confidence,coord_check,wikipedia,chapters,notes").split(",")
-LEGS = {"prologue", "outbound", "china", "maritime", "return", "other"}
 RELIABILITY = {"visited", "likely_visited", "reported_only", "uncertain", "legendary"}
 ID_CONFIDENCE = {"firm", "probable", "disputed", "unfixed"}
 COORD_CHECK = {"wikipedia", "region", "approximate", "none"}
-
-TABLE_GROUPS = {
-    "1": (
-        "prologue and Black Sea / Volga hinge",
-        "outbound from Acre into Persia",
-        "deserts, high valleys, Tarim, Tangut, court",
-    ),
-    "2": (
-        "capital approaches and west / southwest circuit",
-        "Manzi corridor to the haven",
-        "other places in the Book",
-    ),
-    "3": (
-        "island and Southeast Asian road",
-        "India, west shores, return hinge",
-    ),
-}
-ROMAN_VOLUMES = {"1": "I", "2": "II", "3": "III"}
 
 # Which rows apply where, and which forms need no gloss: `names` in editorial/rules.yaml.
 _NAMES = RULES.get("names", {})
 SCOPE = {row: tuple(files) for row, files in _NAMES.get("only_in", {}).items()}
 SKIP_GLOSS = set(_NAMES.get("no_gloss", []))
 NOT_A_VARIANT = set(_NAMES.get("not_variants", []))
+LEGS = set(_NAMES.get("legs", []))
+PLACE_TABLES = _NAMES.get("place_tables", {})
 
 
 def load():
@@ -79,11 +63,10 @@ def in_place_scope(row, rel):
 def chapter_id(rel):
     """vol-2/ch-12-kian-suju.md -> II-12; front-01 -> II-F1; back-01 -> II-B1."""
     vol, name = rel.split("/", 1)
-    roman = ROMAN_VOLUMES[vol[-1]]
     m = re.match(r"(ch|front|back)-(\d+)", name)
     kind, n = m.groups()
     tail = n if kind == "ch" else ("F" if kind == "front" else "B") + str(int(n))
-    return f"{roman}-{tail}"
+    return f"{roman(int(vol.removeprefix('vol-')))}-{tail}"
 
 
 def manuscript():
@@ -276,18 +259,18 @@ def bare_alias_matches(text, alias, book):
 
 # ---------------------------------------------------------------- commands
 
-def table_group(row):
-    if row["volume"] == "1":
-        if row["leg"] == "prologue":
-            return 0
-        return 1 if int(row["sequence"]) <= 400 else 2
-    if row["volume"] == "2":
-        if row["id"] in {"rosia", "cauly", "chorcha", "cachar-modun"}:
-            return 2
-        if row["id"] == "manzi":
-            return 1
-        return 0 if int(row["sequence"]) <= 1070 else 1
-    return 0 if int(row["sequence"]) <= 1670 else 1
+def volume_numbers():
+    return [volume["id"].removeprefix("vol") for volume in load_edition()["volumes"]]
+
+
+def table_group(row, groups):
+    """The table that names the row's id, else the first one whose leg and last sequence number fit."""
+    for n, group in enumerate(groups):
+        if row["id"] in group.get("ids", []):
+            return n
+    return next((n for n, group in enumerate(groups)
+                 if group.get("leg", row["leg"]) == row["leg"]
+                 and int(row["sequence"]) <= group.get("up_to", int(row["sequence"]))), len(groups) - 1)
 
 
 def place_table_row(row):
@@ -303,13 +286,14 @@ def cmd_tables(volume):
     rows = sorted((row for row in load() if row["volume"] == volume),
                   key=lambda row: int(row["sequence"]))
     blocks = []
-    for group, heading in enumerate(TABLE_GROUPS[volume]):
-        entries = [place_table_row(row) for row in rows if row["latitude"] and table_group(row) == group]
+    groups = PLACE_TABLES.get(int(volume), [{"heading": "places"}])
+    for n, group in enumerate(groups):
+        entries = [place_table_row(row) for row in rows if row["latitude"] and table_group(row, groups) == n]
         if entries:
             blocks.append("\n".join([
-                f"### Place table — {heading}",
+                f"### Place table — {group['heading']}",
                 "",
-                f"| Book name | Modern | Role in Vol. {ROMAN_VOLUMES[volume]} |",
+                f"| Book name | Modern | Role in Vol. {roman(int(volume))} |",
                 "|-----------------|-------------------------|----------------------------------------|",
                 *entries,
             ]))
@@ -327,7 +311,7 @@ def cmd_check():
         return 1
     if list(rows[0].keys()) != COLUMNS:
         errs.append(f"columns differ: {list(rows[0].keys())}")
-    seen, seqs = set(), set()
+    seen, seqs, volumes = set(), set(), volume_numbers()
     for r in rows:
         if None in r or None in r.values():
             errs.append(f"{r['id']}: wrong number of columns")
@@ -336,7 +320,7 @@ def cmd_check():
         if i in seen or not re.fullmatch(r"[a-z0-9-]+", i):
             errs.append(f"{i}: bad or duplicate id")
         seen.add(i)
-        if r["leg"] not in LEGS:
+        if LEGS and r["leg"] not in LEGS:
             errs.append(f"{i}: leg {r['leg']!r}")
         if r["reliability"] not in RELIABILITY:
             errs.append(f"{i}: reliability {r['reliability']!r}")
@@ -348,7 +332,7 @@ def cmd_check():
             errs.append(f"{i}: coord_check 'none' must match blank coordinates")
         if r["wikipedia"] and not r["wikipedia"].startswith("https://en.wikipedia.org/wiki/"):
             errs.append(f"{i}: wikipedia is not an English Wikipedia URL")
-        if r["volume"] not in {"1", "2", "3"}:
+        if r["volume"] not in volumes:
             errs.append(f"{i}: volume {r['volume']!r}")
         if r["sequence"] in seqs or not r["sequence"].isdigit():
             errs.append(f"{i}: bad or duplicate sequence")
@@ -431,7 +415,7 @@ def cmd_report(md):
     use = usage(rows)
     unused = [r["book_name"] for r in rows if not use.get(r["id"])]
     if md:
-        print("# Name-usage diff (S-04)\n")
+        print("# Name-usage diff\n")
         print("`python3 tools/gazetteer.py report --md` · prose only (Notes, quotations, tables excluded). "
               "A *bare variant* is a non-canonical form used outside a gloss beside the book form.\n")
         print(f"**{rows_with_bare} places** have bare variants in the chapters (**{bare_total}** occurrences). "
@@ -443,7 +427,7 @@ def cmd_report(md):
         g = defaultdict(list)
         for b, c in no_gloss:
             g[c].append(b)
-        for c, bs in sorted(g.items(), key=lambda x: (x[0].split('-')[0].replace('III', '3').replace('II', '2').replace('I', '1'), x[0])):
+        for c, bs in g.items():  # in reading order, as manuscript() lists the files
             print(f"- **{c}:** {', '.join(sorted(set(bs)))}")
         print(f"\n## Rows no chapter uses\n\n{', '.join(unused) or 'none'}")
     else:
@@ -462,8 +446,8 @@ def main(argv):
     if argv[0] == "chapters":
         return cmd_chapters()
     if argv[0] == "tables":
-        if len(argv) != 2 or argv[1] not in TABLE_GROUPS:
-            print("usage: gazetteer.py tables <1|2|3>", file=sys.stderr)
+        if len(argv) != 2 or argv[1] not in volume_numbers():
+            print(f"usage: gazetteer.py tables <{'|'.join(volume_numbers())}>", file=sys.stderr)
             return 2
         return cmd_tables(argv[1])
     return cmd_report("--md" in argv)
