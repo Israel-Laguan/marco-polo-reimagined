@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Illustrated endpaper maps: true geography and typeset names, with painted scenes from the project.
 
-  tools/media/.venv/bin/python tools/media/endpaper_maps.py [E1 ...]   materials/figures/data/E*.yaml
+  tools/media/.venv/bin/python tools/local/endpaper_maps.py [E1 ...]   materials/figures/data/E*.yaml
       -> manuscript/assets/endpapers/<file>.jpg (10.6 x 7.8 in at 300 ppi, for tools/build/endpapers.py)
 
 Data: centre [lon, lat] and width_km of the view, projection (plate | albers); places (gazetteer id or
@@ -18,7 +18,7 @@ import numpy as np
 import yaml
 from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "media"))
 import map as base
 
 PPI, SIZE = 300, (3180, 2340)

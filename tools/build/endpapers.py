@@ -2,7 +2,7 @@
 
 Usage: endpapers.py vol1|vol2|... OUT.pdf
 Each page is a 12 x 9 in spread with 0.125 in bleed at 300 ppi: the map named under `endpapers` in
-edition.json, framed in the volume's cover colour. tools/media/endpaper_maps.py draws the maps.
+edition.json, framed in the volume's cover colour.
 """
 
 import sys

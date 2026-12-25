@@ -1,5 +1,5 @@
-% book.latex: pandoc template for the print build (S-08). One PDF per volume.
-% Trim 6 x 9 in; text block 4.5 x 7.2 in (plate sizes in illustration-style-guide.md depend on it).
+% book.latex: pandoc template for the print build. One PDF per volume.
+% Trim 6 x 9 in; text block 4.5 x 7.2 in (figure widths and the 1,350 px minimum depend on it).
 \documentclass[11pt,twoside,openright]{book}
 \usepackage[paperwidth=6in,paperheight=9in,textwidth=4.5in,textheight=7.2in,
   inner=0.75in,top=0.8in,headsep=0.25in,footskip=0.4in]{geometry}
@@ -17,7 +17,7 @@
 
 \usepackage{graphicx}
 % figures at natural size, shrunk only to fit: generated maps and diagrams are made at final
-% size (S-09); a raster's natural size comes from its dpi tag
+% size; a raster's natural size comes from its dpi tag
 \makeatletter
 \def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
 \def\maxheight{\ifdim\Gin@nat@height>0.75\textheight 0.75\textheight\else\Gin@nat@height\fi}
@@ -33,7 +33,7 @@
 % Repeat author names in Works cited, following Chicago 18.
 \usepackage[authordate,backend=biber,noibid,isbn=false,doi=false,url=false,dashed=false]{biblatex-chicago}
 % base text: the siglum stands alone and takes its locator after a space, "(YC 2.8)",
-% "(YC Intro. § 54)", not "(YC 1903, 2.8)" (S-24)
+% "(YC Intro. § 54)", not "(YC 1903, 2.8)"
 \AtEveryCitekey{\iffieldundef{shorthand}{}{\togglefalse{cms@los}}}
 \let\cmspostnotedelim\postnotedelim
 \renewcommand*{\postnotedelim}{\iffieldundef{shorthand}{\cmspostnotedelim}{\setunit{\addspace}}}
@@ -56,7 +56,7 @@ $endif$
 \pagestyle{myheadings}
 \usepackage[fit]{truncate}
 
-% ---- conventions (see plans/registry/markdown-conventions.md) ----
+% ---- conventions (see editorial/plans/registry/markdown-conventions.md) ----
 % # Chapter II-2 + ## Title {short="…"}
 \newsavebox\bookheadbox
 \newcommand\bookrunninghead[2]{%
@@ -118,7 +118,7 @@ $endif$
 \begin{document}
 \frontmatter
 $if(volume)$
-% BLD.T2: half-title, then title page (titles from outline-volumes.md)
+% half-title, then title page (titles from manuscript/edition.json)
 {\pagestyle{empty}\vspace*{0.3\textheight}{\centering\Large $series$\par}\cleardoublepage
 \vspace*{0.2\textheight}{\centering{\LARGE $series$\par}\vspace{3\baselineskip}
 {\scshape $volume$\par}\vspace{\baselineskip}{\Large\itshape $title$\par}
@@ -128,7 +128,7 @@ $copyright$\par}\cleardoublepage}
 $endif$
 \tableofcontents
 \printbiblist[heading=abbreviations,title={Abbreviations}]{shorthand}
-% \mainmatter comes from book.lua, before the first # Chapter: F1/F2 stay in the front matter
+% \mainmatter comes from book.lua, before the first # Chapter: front files stay in the front matter
 $body$
 \clearpage
 {\pagestyle{empty}\cleardoublepage}

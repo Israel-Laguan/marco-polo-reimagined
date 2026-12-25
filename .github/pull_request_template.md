@@ -8,7 +8,7 @@ Describe what changed, why, and which volumes, registries, media assets, or tool
 
 Link the relevant primary/scholarly sources, spikes, or proof pages supporting this change.
 
-- [ ] `make lint` passes locally (`52/52` manuscript files)
+- [ ] `make lint` passes locally
 - [ ] `make test` passes locally (`pytest -m "not toolchain"`)
 - [ ] If `manuscript/bibliography.bib` changed, ran `python3 tools/sources_index.py` and staged `research/registry/sources.md`
 - [ ] If `manuscript/assets/` changed, updated `manuscript/assets/ATTRIBUTIONS.md` with source and licence details

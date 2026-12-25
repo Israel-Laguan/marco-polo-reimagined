@@ -46,7 +46,7 @@ class PlaceNamingTest(unittest.TestCase):
     def findings(self, text, path="vol-1/ch-06-tauris-persia.md"):
         doc = lint.Doc(path, text)
         return [(severity, message) for severity, _, message in
-                lint.c_name_policy(doc, {"gaz_rows": gazetteer.load()}) if "(S-05)" not in message]
+                lint.c_name_policy(doc, {"gaz_rows": gazetteer.load()}) if "this person" not in message and "has no gloss" not in message]
 
     def test_bare_and_unglossed_forms_are_errors(self):
         findings = self.findings("Tauris stood ahead. They reached Tabriz that night.")

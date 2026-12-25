@@ -1,4 +1,4 @@
-"""Render the three manuscript glossaries from the editorial review checklist."""
+"""Render each volume's glossary from the editorial review checklist."""
 
 import argparse
 import re
@@ -8,11 +8,14 @@ import characters
 import gazetteer
 
 BOOK = gazetteer.BOOK
+from edition import load as load_edition
 from paths import REGISTRY
+from rules import RULES
 
 CHECKLIST = REGISTRY / "glossary-review.md"
 KINDS = {"place", "person", "term"}
-VOLUMES = gazetteer.ROMAN_VOLUMES
+VOLUMES = {volume["directory"]: volume["number"] for volume in load_edition()["volumes"]}
+NOT_ON_A_MAP = RULES.get("names", {}).get("not_on_a_map", [])
 
 
 def checklist_rows():
@@ -53,7 +56,7 @@ def read_entries():
             if kind == "place":
                 link = row["wikipedia"]
                 confidence = row["id_confidence"]
-                if confidence == "unfixed" and not modern and ident != "prester-john":
+                if confidence == "unfixed" and not modern and ident not in NOT_ON_A_MAP:
                     modern = "No fixed modern identification"
                 elif confidence == "disputed":
                     gloss = f"{gloss} Identification disputed." if modern else gloss
@@ -114,8 +117,8 @@ def main():
     args = parser.parse_args()
     entries = list(read_entries())
     stale = []
-    for number, volume in VOLUMES.items():
-        path = BOOK / f"vol-{number}" / "back-02-glossary.md"
+    for directory, volume in VOLUMES.items():
+        path = BOOK / directory / "back-02-glossary.md"
         expected = render(volume, entries)
         if args.write:
             path.write_text(expected, encoding="utf-8")

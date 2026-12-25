@@ -2,7 +2,7 @@
 
 Every manuscript file (`vol-*/ch-*.md`, `front-*.md`, `back-*.md`) is converted to LaTeX by `tools/build/book.lua` with no hand work. The filter recognises each element by **one fixed Markdown shape**. Anything written another way prints as plain text, or breaks the build.
 
-From `book/`, run `tools/build/build.sh` for the S-08 sample or `tools/build/build.sh vol2` for a full volume. PDFs are written to the ignored `build/` directory. The sample checks that each shape below still reaches its LaTeX macro.
+Run `tools/build/build.sh vol2` for a full volume. PDFs are written to the ignored `build/` directory. `make test-toolchain` builds a [test sheet](../../../tests/sample-book/conventions.md) and checks that each shape below still reaches its LaTeX macro.
 
 **Lint** column: **yes** = `tools/lint.py` enforces it already; **add** = to add (`BLD.T6`); **build** = the build reports it; **no** = not worth a rule.
 

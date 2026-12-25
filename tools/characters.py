@@ -1,4 +1,4 @@
-"""Character registry tooling (spike S-05): schema check, ages and co-presence per plate, prompt cues, the
+"""Character registry tooling: schema check, ages and co-presence per plate, prompt cues, the
 chapters field, the name-usage report, and the lint name rule for people.
 
 usage: python3 tools/characters.py check             validate characters.yaml and character-cards.yaml
@@ -7,8 +7,7 @@ usage: python3 tools/characters.py check             validate characters.yaml an
        python3 tools/characters.py chapters          rewrite each person's `chapters` field from the manuscript
        python3 tools/characters.py report [--md]     name usage: non-canonical forms of people per chapter
 
-Policy (plans/registry/characters.md): `book_name` is the form the prose uses (Yule's form where Polo names the
-person, else the modern English form). Variants in `aliases` appear only as a gloss beside the book form, once per
+Policy (research/registry/characters.md): `book_name` is the form the prose uses. Variants in `aliases` appear only as a gloss beside the book form, once per
 chapter; `also` holds legitimate other names and titles, which are never flagged.
 """
 import re
@@ -26,10 +25,9 @@ from rules import RULES
 PEOPLE = REG / "characters.yaml"
 CARDS = REG / "character-cards.yaml"
 FIELDS = "id book_name aliases also gloss born died dates group role relations book_says verify chapters".split()
-GROUPS = {"polo", "venice", "church", "levant", "mongol", "yuan", "song", "ilkhanate", "golden-horde", "legend",
-          "reception"}
-REGIONS = {"europe", "levant", "golden-horde", "central-asia", "ilkhanate", "china", "sea"}
-TRADITIONS = {"gothic", "ldm", "ilkhanid", "yuan", "song"}
+# The book's own vocabulary, in editorial/rules.yaml.
+GROUPS, REGIONS, TRADITIONS = (set(RULES.get("characters", {}).get(key, []))
+                               for key in ("groups", "regions", "traditions"))
 REF_KEYS = ["cue", "source", "use", "seen", "for"]
 REF_USES = {"own sheet", "edit OK", "look only", "not saved", "text"}
 ATTACHABLE = {"own sheet", "edit OK"}
@@ -127,10 +125,10 @@ def cmd_check():
 
 
 def ref_errors(c):
-    """CHR.T8: every card lists its references; a saved file (own sheet, edit OK, look only) must exist under media/."""
+    """Every card lists its references; a saved file (own sheet, edit OK, look only) must exist."""
     refs, out = c.get("references"), []
     if not refs:
-        return [f"card {c['id']}: no references (CHR.T8)"]
+        return [f"card {c['id']}: no references"]
     for r in refs:
         if list(r) != REF_KEYS:
             out.append(f"card {c['id']}: reference keys {list(r)} != {REF_KEYS}")
@@ -317,9 +315,9 @@ def cmd_report(md):
             rows.append((p, agg))
     total = sum(n for _, agg in rows for fs in agg.values() for _, n in fs)
     if md:
-        print("# Character name-usage diff (S-05)\n")
-        print("`python3 tools/characters.py report --md` · prose of the narrative chapters (III-10 to III-12, "
-              "front and back matter excluded; Notes, quotations and tables excluded). A *bare variant* is a "
+        print("# Character name-usage diff\n")
+        print("`python3 tools/characters.py report --md` · prose of the narrative chapters (the chapters under "
+              "`skip_chapters` in rules.yaml, front and back matter excluded; Notes, quotations and tables excluded). A *bare variant* is a "
               "non-canonical form used outside a gloss beside the book form.\n")
         print(f"**{len(rows)} people** have bare variants (**{total}** occurrences). "
               f"The sweep found **{len(no_gloss)}** missing first-mention glosses.\n")
@@ -347,7 +345,7 @@ def cmd_report(md):
 
 def long_spans(t):
     """Spans of every multi-word form of every person in `t`, so a short form inside a longer one
-    ("Ahmad" in "Ahmad Tegüder", "Acomat" in "Acomat Soldan") is not counted on its own."""
+    ("Anna" in "Anna of Oldport") is not counted on its own."""
     if "long" not in _CACHE:
         _CACHE["long"] = [(f, gazetteer.form_re(f)) for p in load() for f in forms_of(p) if " " in f]
     return [(m.start(), m.end(), f) for f, rx in _CACHE["long"] for m in rx.finditer(t)]
@@ -372,7 +370,7 @@ def bare_variants(p, rel=""):
 
 def glossed_at(t, m, person):
     """True when a gloss bracket or dash follows the book form, or a title form that starts with it
-    ("Acomat Soldan (Ahmad Tegüder)")."""
+    ("Anna the Keeper (Johanna)")."""
     end = max([m.start() + len(f) for f in person["also"] if t.startswith(f, m.start())] + [m.end()])
     return bool(re.match(r"\s*[(—–]", t[end:end + 6]))
 

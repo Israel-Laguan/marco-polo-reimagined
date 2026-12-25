@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Maps from gazetteer.csv + one YAML per map -> media/maps/<file>.pdf (LaTeX) and .svg (Markdown).
 
-  tools/media/.venv/bin/python tools/media/map.py              all maps in tools/media/data/A*.yaml
+  tools/media/.venv/bin/python tools/media/map.py              all maps in materials/figures/data/A*.yaml
   tools/media/.venv/bin/python tools/media/map.py A16 A1       just these
   tools/media/.venv/bin/python tools/media/map.py --test       self-check (no drawing)
 
-Map YAML (see data/A16.yaml):
+Map YAML (materials/figures/data/A16.yaml, for example):
   id, file, width (inches, default 4.5; height follows the extent), extent [lon0, lon1, lat0, lat1], centre [lon, lat],
   projection (lambert | equal_earth, for spans over ~60 degrees of longitude),
   scale (Natural Earth resolution, 10m|50m), graticule (degrees or false), scale_km, scale_at [lon, lat]
   basemap: false                   omit Natural Earth for historical city plans
-  routes: [{vol: I|II|III, style: stated|inferred|reported, path: [gazetteer id | [lat, lon], ...], arrow}]
+  routes: [{vol: I|II|..., style: stated|inferred|reported, path: [gazetteer id | [lat, lon], ...], arrow}]
           path ids get a marker; [lat, lon] pairs are unmarked sea/land waypoints.
   label:  {id: pos | {pos, text, offset, marker, dispute, reliability}}  offset in pt; reliability is map-specific
   places: [id, ...]                 off-route places: marker + label (default pos e)
@@ -21,7 +21,7 @@ Map YAML (see data/A16.yaml):
   features: [{kind: wall|reconstructed|water|gate|site, path: [[lat, lon], ...], source}]
   insets: [{bounds: [left, bottom, width, height], map: {...} | profile: {source, stops: [[x, y, label], ...]}}]
           bounds are fractions of the figure. A separate map inset may use file instead of bounds.
-  layout: strip                    strip: {source, coast: [id, ...], book: [id, ...]}
+  layout: strip                    strip: {source, vol, note, coast: [id, ...], book: [id, ...]}
           coast lists ordered reference points; book lists the narrative sequence, including unfixed names.
 """
 import csv
@@ -137,11 +137,11 @@ def validate(spec, gaz, *, panel=False):
     if spec.get("layout") == "strip":
         strip = spec["strip"]
         coast, book = strip["coast"], strip["book"]
-        if (not strip.get("source") or not coast or len(set(coast)) != len(coast)
+        if (not strip.get("source") or not strip.get("note") or strip.get("vol") not in STYLE["volume"] or not coast or len(set(coast)) != len(coast)
                 or len(set(book)) != len(book) or not set(coast) <= set(book)
                 or not all(p in gaz and plottable(gaz[p]) for p in coast)
                 or not all(p in gaz for p in book)):
-            raise ValueError("strip requires sourced, distinct gazetteer IDs in coast and book order")
+            raise ValueError("strip requires a note, a volume, and sourced, distinct gazetteer IDs in coast and book order")
         return
     west, east, south, north = spec["extent"]
     if not (-180 <= west < east <= 180 and -90 <= south < north <= 90):
@@ -391,10 +391,10 @@ def draw_strip(spec, gaz):
         bend = min(1.65, 0.25 + abs(right - left) * 0.19)
         ax.annotate("", xy=(right, 0.16), xytext=(left, 0.16),
                     arrowprops={"arrowstyle": "->", "connectionstyle": f"arc3,rad={-bend if right > left else bend}",
-                                "color": STYLE["volume"]["III"], "lw": 0.75, "shrinkA": 2, "shrinkB": 2})
+                                "color": STYLE["volume"][strip["vol"]], "lw": 0.75, "shrinkA": 2, "shrinkB": 2})
     ax.text(0.01, 0.98, "Numbers and arrows follow the Book", transform=ax.transAxes,
             va="top", fontsize=size["note"], color=colour["ink"])
-    ax.text(0.01, 0.14, "Coastal order · east coast, around Cape Comorin, up the west coast",
+    ax.text(0.01, 0.14, strip["note"],
             transform=ax.transAxes, fontsize=size["note"], color=colour["ink"])
     unplaced = [f"{numbers[pid]} {gaz[pid]['book_name']}" for pid in book if pid not in positions]
     if unplaced:
@@ -497,7 +497,7 @@ def self_test():
               "insets": [{"profile": {"source": "Figure 2", "stops": [[0, 0, "A"], [1, 1, "B"]]},
                           "bounds": [0.1, 0.1, 0.4, 0.3]}]}, gaz)
     validate({"id": "strip", "file": "strip", "layout": "strip",
-              "strip": {"coast": ["a"], "book": ["u", "a"], "source": "Chapter 1"}}, gaz)
+              "strip": {"coast": ["a"], "book": ["u", "a"], "source": "Chapter 1", "vol": "I", "note": "Order"}}, gaz)
     for invalid in (
         {"areas": [{"path": [[1, 1], [1, 2], [2, 2], [1, 1]]}]},
         {"areas": [{"path": [[1, 1], [1, 2], [1, 3], [1, 1]], "source": "Figure 1"}]},

@@ -1,10 +1,13 @@
--- book.lua: the Markdown conventions (plans/registry/markdown-conventions.md) -> LaTeX macros
+-- book.lua: the Markdown conventions (editorial/plans/registry/markdown-conventions.md) -> LaTeX macros
 -- defined in book.latex. Mechanical by design: each element has one fixed Markdown shape.
 local stringify = pandoc.utils.stringify
 local function raw(s) return pandoc.RawBlock('latex', s) end
 local function rawi(s) return pandoc.RawInline('latex', s) end
 
-local TAGS = { ['[V]'] = 'V', ['[R]'] = 'R', ['[M]'] = 'M', ['[reception]'] = 'reception' }
+-- A paragraph that is only **[word]** is a chapter tag; rules.yaml lists the words the lint allows.
+local function tag(b)
+  return b.t == 'Para' and #b.content == 1 and b.content[1].t == 'Strong' and stringify(b):match('^%[(%a+)%]$')
+end
 -- Note markers -> code points; ~ prints as U+223C so it never reads as a raised tilde.
 local MARKS = { ['✓'] = '"2713', ['✗'] = '"2717', ['◇'] = '"25C7', ['?'] = '"003F', ['~'] = '"223C' }
 
@@ -50,8 +53,8 @@ end
 
 local function is_notes(b) return b.t == 'Header' and stringify(b) == 'Notes' end
 
--- Map headings travel with their figures. Fold in any legacy caption paragraph
--- while the manuscript's F2 media tasks migrate captions into the image brackets.
+-- Map headings travel with their figures. Fold in a separate caption paragraph,
+-- which the captions lint rejects.
 local function map_caption(figure, heading, next_block)
   local long = figure.caption.long
   local caption = long[1] and long[1].content or pandoc.List()
@@ -96,7 +99,7 @@ local function sniff(path)
   return 'unknown'
 end
 
-local PRINT_PX = 1350 -- 4.5 in measure at 300 dpi (illustration-style-guide.md, Technical spec)
+local PRINT_PX = 1350 -- 4.5 in measure at 300 dpi
 
 -- Pandoc expresses the edition's smaller raster placements as a percentage
 -- of the text measure. Unspecified widths use the full-width check.
@@ -105,7 +108,7 @@ local function print_width_px(img)
   return percent and math.ceil(PRINT_PX * tonumber(percent) / 100) or PRINT_PX
 end
 
--- 1. Figures: ../media/x.jpg -> media/x.jpg (paths are relative to book/); prefer a vector x.pdf.
+-- 1. Figures: ../assets/x.jpg -> manuscript/assets/x.jpg; prefer a vector x.pdf.
 -- A file LaTeX cannot place (missing, wrong extension, GIF/SVG) becomes a labelled placeholder
 -- so the rest of the build still runs; a raster under 300 dpi at full width is a warning.
 local function Image(img)
@@ -259,8 +262,8 @@ local function Pandoc(doc)
       local nxt = blocks[i + 1]
       if first_rule or (nxt and is_notes(nxt)) then first_rule = false
       else put(raw('\\scenebreak')) end
-    elseif b.t == 'Para' and #b.content == 1 and b.content[1].t == 'Strong' and TAGS[stringify(b)] then
-      put(raw('\\chaptertag{' .. TAGS[stringify(b)] .. '}'))
+    elseif tag(b) then
+      put(raw('\\chaptertag{' .. tag(b) .. '}'))
     elseif b.t == 'BlockQuote' and epigraph(b) then
       local body, credit = epigraph(b)
       put(raw('\\begin{epigraphq}')); for _, x in ipairs(body) do put(x) end

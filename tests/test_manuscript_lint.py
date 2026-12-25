@@ -10,7 +10,7 @@ class NoteLintTests(unittest.TestCase):
     def test_inline_anchor_pairs_with_one_note(self):
         doc = lint.Doc("vol-2/ch-04-hunt.md", text=(
             "The hawk wears a leg label [1] with two names.\n\n"
-            "## Notes\n\n[1] ✓ Polo describes labels naming both the keeper and the owner."
+            "## Notes\n\n[1] ✓ The author describes labels naming both the keeper and the owner."
         ))
         self.assertEqual(list(lint.c_citations(doc, {})), [])
 
@@ -21,8 +21,8 @@ class NoteLintTests(unittest.TestCase):
     def test_orphaned_and_duplicate_numbers_are_errors(self):
         doc = lint.Doc("vol-2/ch-04-hunt.md", text=(
             "The hawk wears a label [1] with two names [1].\n\n## Notes\n\n"
-            "[1] ✓ Polo describes labels naming both the keeper and the owner.\n"
-            "[1] ✓ Polo describes labels naming both the keeper and the owner.\n"
+            "[1] ✓ The author describes labels naming both the keeper and the owner.\n"
+            "[1] ✓ The author describes labels naming both the keeper and the owner.\n"
             "[2] ~ The source leaves the material of the label unspecified."
         ))
         errors = [message for severity, _, message in lint.c_citations(doc, {}) if severity == "error"]

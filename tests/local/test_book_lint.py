@@ -19,7 +19,7 @@ class CharacterNameLintTests(unittest.TestCase):
 
         bare = lint.Doc(rel, text="Baibars marched into Armenia.")
         self.assertEqual(list(lint.c_name_policy(bare, ctx)), [
-            ("error", 1, "“Baibars” used bare; the book form for this person is “Bundukdar” (S-05)"),
+            ("error", 1, "“Baibars” used bare; the book form for this person is “Bundukdar”"),
         ])
 
     def test_missing_first_gloss_is_an_error_even_when_supplied_later(self):
@@ -27,7 +27,7 @@ class CharacterNameLintTests(unittest.TestCase):
             "Bundukdar led the army.\n\nBundukdar (Baibars) marched into Armenia."
         ))
         self.assertEqual(list(lint.c_name_policy(doc, {"gaz_rows": []})), [
-            ("error", 1, "first mention of “Bundukdar” has no gloss (Baibars) (S-05)"),
+            ("error", 1, "first mention of “Bundukdar” has no gloss (Baibars)"),
         ])
 
 

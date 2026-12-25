@@ -1,5 +1,5 @@
 name: Build a book proof
-description: Check and build the three-volume book proof and upload its reports
+description: Check and build the proof of every volume and upload its reports
 runs:
   using: composite
   steps:
@@ -9,7 +9,7 @@ runs:
       run: python3 tools/ci/github_release.py prepare
       env:
         GH_TOKEN: ${{ github.token }}
-    - name: Build and check the three volumes
+    - name: Build and check every volume
       shell: bash
       run: tools/ci/run.sh proof
       env:
