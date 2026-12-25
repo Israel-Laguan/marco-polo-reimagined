@@ -71,6 +71,30 @@ def test_every_engine_check_fires_from_the_books_own_rules(sample_book):
     assert [i["check"] for i in issues] == ["length", "sentence"]
 
 
+def test_a_chapter_with_only_its_headings_can_be_allowed(sample_book):
+    chapter = sample_book / "manuscript/vol-1/ch-02-later.md"
+    chapter.write_text("# Chapter I-2\n## Later\n", encoding="utf-8")
+
+    def length():
+        issues = json.loads(lint(sample_book, str(chapter)).stdout)["files"][0]["issues"]
+        return [(i["severity"], i["message"]) for i in issues if i["check"] == "length"]
+
+    assert length() == [("error", "not written yet")]
+    rules = sample_book / "editorial/rules.yaml"
+    rules.write_text(rules.read_text(encoding="utf-8").replace("length:\n", "length:\n  unwritten: warning\n"), encoding="utf-8")
+    assert length() == [("warning", "not written yet")]
+
+
+def test_a_cast_needs_only_its_names(sample_book):
+    def check():
+        return run(sample_book, sys.executable, "tools/characters.py", "check", check=False)
+
+    assert check().stdout == "1 people, 0 cards, 0 scenes, 0 problems\n"
+    with (sample_book / "editorial/rules.yaml").open("a", encoding="utf-8") as rules:
+        rules.write("characters: {groups: [keepers]}\n")
+    assert "anna: fields differ from" in check().stdout
+
+
 def test_unknown_check_is_named(sample_book):
     rules = sample_book / "editorial/rules.yaml"
     rules.write_text(rules.read_text(encoding="utf-8").replace("essay: [slang,", "essay: [slnag,"), encoding="utf-8")
